@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-11-29T10:59:48Z</updated>
+  <updated>2026-11-29T20:57:01Z</updated>
   <entry>
     <title>Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483714"/>
@@ -191,13 +191,6 @@
     <id>urn:jobwatch:1eea2b8d5377</id>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>[permanent] ACTREC Navi Mumbai · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>BRIC-NIPGR Research Associate-II Recruitment 2026 – Apply Now, India</title>
-    <link href="https://researchersjob.com/bric-nipgr-research-associate-ii-recruitment/"/>
-    <id>urn:jobwatch:d10c13e4865f</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-11-29 · score 44</summary>
   </entry>
   <entry>
     <title>Featured Academic &amp; Research</title>
@@ -690,20 +683,6 @@
     <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Fellowship in Wearable Data Science, University of Copenhagen, Denmark</title>
-    <link href="https://researchersjob.com/postdoctoral-fellowship-in-wearable-data-science/"/>
-    <id>urn:jobwatch:ceef68fd4b97</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Denmark · Deadline 2026-11-29 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in computational modelling of infectious diseases</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480775"/>
-    <id>urn:jobwatch:81ee47d0d168</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-11-29 · score 59</summary>
-  </entry>
-  <entry>
     <title>Research Associate/Fellow (Fixed term)</title>
     <link href="https://www.jobs.ac.uk/job/DTR034/research-associate-fellow-fixed-term"/>
     <id>urn:jobwatch:8bc4fc1223bc</id>
@@ -865,13 +844,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
-    <title>Research Fellow - Bioinformatics and Data Sciences University of Surrey · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/b8664d40-7c9e-4227-a8de-331a994b0569"/>
-    <id>urn:jobwatch:b96b57c2fa80</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-11-29 · score 75</summary>
-  </entry>
-  <entry>
     <title>Senior Research Associate in Evolutionary Genomics University of East Anglia · United Kingdom ·</title>
     <link href="https://www.openpostdoc.org/position/1cfd2b90-9929-457c-9c03-1f06d1e55f38"/>
     <id>urn:jobwatch:7946538acfde</id>
@@ -1012,13 +984,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Researcher in AI Modeling of Cellular Dynamics, Alpha Cell Program Karolinska Institutet</title>
-    <link href="https://www.scilifelab.se/career/postdoctoral-researcher-in-ai-modeling-of-cellular-dynamics-alpha-cell-program-2/"/>
-    <id>urn:jobwatch:83e09d5c4683</id>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2026-11-29 · score 59</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Positions in Bioinformatics at University of Ostrava and University of Wrocław, Poland</title>
     <link href="https://researchersjob.com/postdoctoral-positions-in-bioinformatics/"/>
     <id>urn:jobwatch:956a77063e6f</id>
@@ -1052,5 +1017,40 @@
     <id>urn:jobwatch:33463027f206</id>
     <updated>2026-11-10T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-07 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·</title>
+    <link href="https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1"/>
+    <id>urn:jobwatch:db849834882b</id>
+    <updated>2026-11-10T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Canada · Deadline 2026-12-15 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow in Genetic Epidemiology</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/417486/research-fellow-in-genetic-epidemiology/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:7b92d533432f</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2026-12-04 · score 87</summary>
+  </entry>
+  <entry>
+    <title>Earn Upto 2,45,410/Month as Research Scientist at BRIC-CDFD | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/11/cdfd-scientist-recruitment-2026/"/>
+    <id>urn:jobwatch:29ba7023938b</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 67</summary>
+  </entry>
+  <entry>
+    <title>Faculty Positions in Systems Hub, HKUST (GZ)</title>
+    <link href="https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:0c0b47cf757d</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · Hong Kong · Deadline 2027-01-08 · score 54</summary>
+  </entry>
+  <entry>
+    <title>MEDIculous REMeDy MSCA Doctoral Network Scholarships in Precision Medicine</title>
+    <link href="https://researchersjob.com/mediculous-remedy-msca-doctoral-network/"/>
+    <id>urn:jobwatch:b33ec153477c</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>[fellowship] Researchersjob.com · abroad · Deadline 2027-01-10 · score 40</summary>
   </entry>
 </feed>
