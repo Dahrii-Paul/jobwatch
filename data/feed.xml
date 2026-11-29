@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-11-28T10:53:57Z</updated>
+  <updated>2026-11-29T10:59:48Z</updated>
   <entry>
-    <title>Faculty positions Department-wise Specialization</title>
-    <link href="https://zoombio.org/jobs/faculty-positions-department-wise-specialization-iit-dhanbad-ism-dhanbad-c1fapqn"/>
-    <id>urn:jobwatch:ff3df377508b</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-11-28 · score 73</summary>
+    <title>Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483714"/>
+    <id>urn:jobwatch:75a20947cdc6</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-18 · score 50</summary>
+  </entry>
+  <entry>
+    <title>PhD Position in Molecular Microbiology at LMU Munich, Germany</title>
+    <link href="https://researchersjob.com/phd-position-in-molecular-microbiology-3/"/>
+    <id>urn:jobwatch:b2aed09548bb</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[phd] Researchersjob.com · Germany · Deadline 2026-12-20 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483850"/>
+    <id>urn:jobwatch:8734c19893db</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-23 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Artificial Intelligence, Digital Methods and Social Science</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483851"/>
+    <id>urn:jobwatch:c4b566a9c117</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-03 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Regular Faculty Position at IISER Berhampur, Odisha, India</title>
+    <link href="https://researchersjob.com/faculty-position-at-iiser-berhampur/"/>
+    <id>urn:jobwatch:6b460d9445ad</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[permanent] Researchersjob.com · India · Deadline 2027-01-07 · score 63</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Associate – Geeleher Lab (Dry Lab) at St. Jude Children’s Research Hospital, USA</title>
+    <link href="https://researchersjob.com/postdoctoral-research-associate-geeleher-lab/"/>
+    <id>urn:jobwatch:181db611e2ad</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 55</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral studies in developmental lineage tracing of the brain and choroid plexus (scholarship)</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:988606/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:c77c5c1c5417</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
   </entry>
   <entry>
     <title>Tata Memorial Centre HBCH Muzaffarpur Walk-In for Project Research Scientist (Bioinformatics) | M.Sc Life Sciences on 4 Dec</title>
@@ -219,20 +261,6 @@
     <id>urn:jobwatch:96ebe0e1516b</id>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>[postdoc] IIT Hyderabad · India · Deadline: see advert · score 59</summary>
-  </entry>
-  <entry>
-    <title>Life Sciences Job Vacancy at BRIC-National Institute of Plant Genome Research with fellowship of Rs 61,000 /- pm</title>
-    <link href="https://www.biotecnika.org/2026/11/nipgr-research-associate-job-2026/"/>
-    <id>urn:jobwatch:8b8bb834bbc8</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-11-28 · score 54</summary>
-  </entry>
-  <entry>
-    <title>Earn Rs. 46,990/Month with a Life Science Research Job at KVAFSU Bengaluru | Attend Walk In</title>
-    <link href="https://www.biotecnika.org/2026/11/kvafsu-jrf-recruitment-2026/"/>
-    <id>urn:jobwatch:ddee6028dc9f</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-11-28 · score 54</summary>
   </entry>
   <entry>
     <title>Postdoctoral researcher in aquatic microbial ecology and environmental genomics Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:33463027f206</id>
     <updated>2026-11-10T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-07 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·</title>
-    <link href="https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1"/>
-    <id>urn:jobwatch:db849834882b</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Canada · Deadline 2026-12-15 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Genetic Epidemiology</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/417486/research-fellow-in-genetic-epidemiology/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:7b92d533432f</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2026-12-04 · score 87</summary>
-  </entry>
-  <entry>
-    <title>Earn Upto 2,45,410/Month as Research Scientist at BRIC-CDFD | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/11/cdfd-scientist-recruitment-2026/"/>
-    <id>urn:jobwatch:29ba7023938b</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 67</summary>
-  </entry>
-  <entry>
-    <title>Faculty Positions in Systems Hub, HKUST (GZ)</title>
-    <link href="https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:0c0b47cf757d</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · Hong Kong · Deadline 2027-01-08 · score 54</summary>
   </entry>
 </feed>
