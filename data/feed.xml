@@ -2,7 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-11-29T20:57:01Z</updated>
+  <updated>2026-11-30T12:20:21Z</updated>
+  <entry>
+    <title>JCMR Thrissur PhD Admissions 2027 | Biochemistry, Cell &amp; Molecular Biology, Genomics – JRF Holders Apply by 30 Nov</title>
+    <link href="https://www.biotecnika.org/2026/11/jcmr-thrissur-phd-admissions-2027/"/>
+    <id>urn:jobwatch:46ea46447eb1</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[junior] Biotecnika (life-science job news) · India · Deadline 2026-11-30 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Corrigendum (English)</title>
+    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796024305_corrigendum_signed_last_date_extension.pdf"/>
+    <id>urn:jobwatch:82a7abf4bd14</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2026-12-08 · score 40</summary>
+  </entry>
+  <entry>
+    <title>IISc Bangalore Gates Foundation Project Jobs 2026 | Project Associate II, Postdoc &amp; Technician Posts in Iron &amp; Gut Microbiome Research – Apply by 15 Dec</title>
+    <link href="https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc/"/>
+    <id>urn:jobwatch:0c118c7b4221</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 55</summary>
+  </entry>
+  <entry>
+    <title>Multiple Govt Job Vacancies at Indian Institute of Science, Bengaluru | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc-2/"/>
+    <id>urn:jobwatch:b12fd1e41d69</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctor in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History</title>
+    <link href="https://www.scilifelab.se/career/postdoctor-in-ai-for-transposable-elements-tes-genome-evolution-and-biodiversity/"/>
+    <id>urn:jobwatch:0be7b2916688</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-12 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Post-Doctoral Associate in the Division Science (Biology) - Dr. Kenichiro Kamei</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418148/post-doctoral-associate-in-the-division-science-biology-dr-kenichiro-kamei/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:a6c03a5c7a18</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · United Arab Emirates · Deadline 2027-01-29 · score 88</summary>
+  </entry>
+  <entry>
+    <title>LAURELS TO THE JIPMER BIOSTATISTICS DEPARTMENT - BIOSTATISTICS FACULTY SELECTED FOR THE VERY PRESTIGIOUS NATIONAL FELLOWSHIP - FSMS</title>
+    <link href="https://jipmer.edu.in/announcement/laurels-jipmer-biostatistics-department-biostatistics-faculty-selected-very-prestigious"/>
+    <id>urn:jobwatch:e8cfe03a206b</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>[permanent] JIPMER Puducherry · India · Deadline: see advert · score 40</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483714"/>
@@ -921,18 +970,18 @@
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-11-30 · score 79</summary>
   </entry>
   <entry>
-    <title>Advertisement (Hindi) ( 646.73 KB) View</title>
-    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1794468216_notificationforthepostsofdirectorsaticmrinstitutes-hindi.pdf"/>
-    <id>urn:jobwatch:8961a19fa613</id>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2026-11-30 · score 40</summary>
-  </entry>
-  <entry>
     <title>Postdoc in Computational Genomics at Aarhus University, Denmark</title>
     <link href="https://researchersjob.com/postdoc-in-computational-genomics/"/>
     <id>urn:jobwatch:209ef9625529</id>
     <updated>2026-11-12T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · Denmark · Deadline 2026-12-01 · score 55</summary>
+  </entry>
+  <entry>
+    <title>Advertisement (Hindi) ( 646.73 KB) View</title>
+    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1794468216_notificationforthepostsofdirectorsaticmrinstitutes-hindi.pdf"/>
+    <id>urn:jobwatch:8961a19fa613</id>
+    <updated>2026-11-12T00:00:00Z</updated>
+    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2026-12-08 · score 40</summary>
   </entry>
   <entry>
     <title>Research Fellow in Computational Biology</title>
@@ -1003,54 +1052,5 @@
     <id>urn:jobwatch:a8d465137a7e</id>
     <updated>2026-11-11T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-06-30 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Researcher in cellular and molecular biology and cryo-electron microscopy (M/F)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/479125"/>
-    <id>urn:jobwatch:f63915525e24</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <summary>[other] EURAXESS (EU-wide) · Europe · Deadline 2026-11-30 · score 43</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate in Spatial Transcriptomics</title>
-    <link href="https://www.jobs.ac.uk/job/DTO894/postdoctoral-research-associate-in-spatial-transcriptomics"/>
-    <id>urn:jobwatch:33463027f206</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-07 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·</title>
-    <link href="https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1"/>
-    <id>urn:jobwatch:db849834882b</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Canada · Deadline 2026-12-15 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Genetic Epidemiology</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/417486/research-fellow-in-genetic-epidemiology/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:7b92d533432f</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2026-12-04 · score 87</summary>
-  </entry>
-  <entry>
-    <title>Earn Upto 2,45,410/Month as Research Scientist at BRIC-CDFD | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/11/cdfd-scientist-recruitment-2026/"/>
-    <id>urn:jobwatch:29ba7023938b</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 67</summary>
-  </entry>
-  <entry>
-    <title>Faculty Positions in Systems Hub, HKUST (GZ)</title>
-    <link href="https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:0c0b47cf757d</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · Hong Kong · Deadline 2027-01-08 · score 54</summary>
-  </entry>
-  <entry>
-    <title>MEDIculous REMeDy MSCA Doctoral Network Scholarships in Precision Medicine</title>
-    <link href="https://researchersjob.com/mediculous-remedy-msca-doctoral-network/"/>
-    <id>urn:jobwatch:b33ec153477c</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>[fellowship] Researchersjob.com · abroad · Deadline 2027-01-10 · score 40</summary>
   </entry>
 </feed>
