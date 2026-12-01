@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-11-30 17:50
+## Live stats · updated 2026-12-01 08:44
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **408** |
-| 🏛️ Permanent posts — India | **88** |
-| 🔬 Postdocs / fellowships — India | **20** |
-| ✈️ Postdocs / fellowships — abroad | **189** |
+| 🎯 Open matches | **397** |
+| 🏛️ Permanent posts — India | **84** |
+| 🔬 Postdocs / fellowships — India | **22** |
+| ✈️ Postdocs / fellowships — abroad | **186** |
 | 🌍 Permanent / faculty — abroad | **43** |
-| ⏰ Closing within 14 days | **96** |
-| 🆕 New this run | **7** |
+| ⏰ Closing within 14 days | **81** |
+| 🆕 New this run | **13** |
 | 📡 Sources working | **167 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2026-11-30 |
-| 🔴 **0d** | [Data Scientist or Biomolecular Scientist for Data and AI-Driven Molecular Medicine Researc](https://www.timeshighereducation.com/unijobs/listing/417240/data-scientist-or-biomolecular-scientist-for-data-and-ai-driven-molecular-medicine-research-program/?LinkSource=PremiumListing) | permanent | Finland | 2026-11-30 |
-| 🔴 **0d** | [Lecturer in Bioinformatics in the School of Biomedical Sciences](https://www.timeshighereducation.com/unijobs/listing/416859/lecturer-in-bioinformatics-in-the-school-of-biomedical-sciences/?LinkSource=PremiumListing) | permanent | Hong Kong | 2026-11-30 |
-| 🔴 **0d** | [Senior Research Associate in Evolutionary Genomics](https://www.jobs.ac.uk/job/DTP958/senior-research-associate-in-evolutionary-genomics) | postdoc | United Kingdom | 2026-11-30 |
-| 🔴 **0d** | [Post-doctoral Fellow in the Department of Clinical Oncology, School of Clinical Medicine](https://www.timeshighereducation.com/unijobs/listing/417306/post-doctoral-fellow-in-the-department-of-clinical-oncology-school-of-clinical-medicine/?LinkSource=PremiumListing) | postdoc | Hong Kong | 2026-11-30 |
-| 🔴 **0d** | [Senior Research Associate in Evolutionary Genomics University of East Anglia · United King](https://www.openpostdoc.org/position/1cfd2b90-9929-457c-9c03-1f06d1e55f38) | postdoc | United Kingdom | 2026-11-30 |
-| 🔴 **0d** | [Postdoc in Cancer Genomics Linköping University](https://www.scilifelab.se/career/postdoc-in-cancer-genomics/) | postdoc | Sweden | 2026-11-30 |
-| 🔴 **0d** | [Postdoctoral Researcher in Primate Genomics](https://www.timeshighereducation.com/unijobs/listing/416456/postdoctoral-researcher-in-primate-genomics/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2026-11-30 |
-| 🔴 **0d** | [Recruitment of Scientist at NIAB, Govt. of India: Apply by 30 November 2026](https://researchersjob.com/recruitment-of-scientist-at-niab/) | permanent | India | 2026-11-30 |
-| 🔴 **0d** | [Advertisement - ACTREC Ph.D JRF 2027 admissions.](https://zoombio.org/jobs/advertisement-actrec-ph-d-jrf-2027-admissions-actrec-tata-memorial-centre-tmc-mumbai-b9hj2fy) | junior | India | 2026-11-30 |
-| 🔴 **0d** | [Postdoctoral Associate Duke University, Social Science Research Institute · Durham, NC ·](https://www.openpostdoc.org/position/99f3e43e-87ab-4895-82ae-7175c6dd349c) | postdoc | United States | 2026-11-30 |
-| 🔴 **0d** | [Research Associate/Fellow (Fixed term)](https://www.jobs.ac.uk/job/DTR034/research-associate-fellow-fixed-term) | postdoc | United Kingdom | 2026-11-30 |
-| 🔴 **0d** | [Post-doctoral Fellow in the Department of Obstetrics and Gynaecology, School of Clinical M](https://www.timeshighereducation.com/unijobs/listing/417270/post-doctoral-fellow-in-the-department-of-obstetrics-and-gynaecology-school-of-clinical-medicine/?LinkSource=PremiumListing) | postdoc | Hong Kong | 2026-11-30 |
-| 🔴 **0d** | [BRIC-NIAB Recruitment 2026: Scientist-C and Scientist-D Positions in Animal Biotechnology,](https://researchersjob.com/bric-niab-recruitment-2026/) | permanent | India | 2026-11-30 |
-| 🔴 **0d** | [Scientific & Technology Project Manager – Core Technologies at CRG, Barcelona, Spain](https://researchersjob.com/scientific-technology-project-manager/) | project | Spain | 2026-11-30 |
+| 🔴 **0d** | [Postdoc in Bioinformatics and Adipose Tissue Biology – KTH Royal Institute of Technology, ](https://researchersjob.com/postdoc-in-bioinformatics-and-adipose-tissue-biology/) | postdoc | Sweden | 2026-12-01 |
+| 🔴 **0d** | [Postdoctoral Position in Bioinformatics and Plant Paleogenomics – University of Bern, Swit](https://researchersjob.com/postdoctoral-position-in-bioinformatics-and-plant-paleogenomics-2/) | postdoc | Switzerland | 2026-12-01 |
+| 🔴 **0d** | [Post-Doctoral Position in Ancient Pathogen Genomics – Max Planck Institute (MPI EVA), Germ](https://researchersjob.com/post-doctoral-position-in-ancient-pathogen-genomics/) | postdoc | Germany | 2026-12-01 |
+| 🔴 **0d** | [Postdoc Position: Statistical Genetics in Plant Breeding (Wheat Cultivar Mixtures) – Aarhu](https://researchersjob.com/postdoc-position-statistical-genetics/) | postdoc | Denmark | 2026-12-01 |
+| 🔴 **0d** | [Postdoctoral Fellow Computational Biology - Lung Cancer Initiation & Progression The Franc](https://www.openpostdoc.org/position/0f6a0bab-8053-46d1-b784-cbf029fb82c1) | postdoc | United Kingdom | 2026-12-01 |
+| 🔴 **0d** | [Postdoctoral Researcher Duke University, Biology · Durham, NC ·](https://www.openpostdoc.org/position/6edd71f6-f798-4c97-b586-57b05ab8c8aa) | postdoc | United States | 2026-12-01 |
+| 🔴 **0d** | [Postdoctoral Position in Bioinformatics and Plant Paleogenomics – University of Bern, Swit](https://researchersjob.com/postdoctoral-position-in-bioinformatics-and-plant-paleogenomics/) | postdoc | Switzerland | 2026-12-01 |
+| 🔴 **0d** | [Postdoc in Computational Genomics at Aarhus University, Denmark](https://researchersjob.com/postdoc-in-computational-genomics/) | postdoc | Denmark | 2026-12-01 |
+| 🔴 **0d** | [Sanger Institute 4-Year PhD Programme: Fully Funded Studentships, UK](https://researchersjob.com/sanger-institute-4-year-phd-programme/) | phd | United Kingdom | 2026-12-01 |
+| 🔴 **1d** | [Post-Doctoral Research Associate or Research Assistant](https://www.jobs.ac.uk/job/DTS669/post-doctoral-research-associate-or-research-assistant) | postdoc | United Kingdom | 2026-12-02 |
+| 🔴 **1d** | [Assistant/Associate Project Scientist – Microbial Genetics and Microbiome Engineering – In](https://www.openpostdoc.org/position/253ebb3b-3831-41d4-ac6a-56726be29bb7) | project | International | 2026-12-02 |
+| 🔴 **1d** | [Postdoctoral Fellow - Feixiong Cheng Lab Cleveland Clinic Lerner Research Institute · Unit](https://www.openpostdoc.org/position/b1cd9b85-22ee-4d1c-b577-2658837beba1) | postdoc | United States | 2026-12-02 |
+| 🔴 **1d** | [Postdoctoral Fellow - Ying Ni Lab Cleveland Clinic Lerner Research Institute · United Stat](https://www.openpostdoc.org/position/be6a504e-4a07-4a27-bb31-c0666cbd0e64) | postdoc | United States | 2026-12-02 |
+| 🔴 **1d** | [Postdoctoral Fellow University of Oxford · United Kingdom ·](https://www.openpostdoc.org/position/ef252c8a-4a4b-42de-a336-853df68f6318) | postdoc | United Kingdom | 2026-12-02 |
+| 🔴 **1d** | [Post-Doctoral Associate in the Center for Interdisciplinary Data Science and Artificial In](https://euraxess.ec.europa.eu/jobs/476979) | postdoc | Europe | 2026-12-02 |
 <!-- STATS:END -->
 
 ---
