@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-01T19:55:53Z</updated>
+  <updated>2026-12-02T11:21:43Z</updated>
   <entry>
     <title>Research Associate (Fixed Term)</title>
     <link href="https://www.jobs.ac.uk/job/DTU611/research-associate-fixed-term"/>
@@ -32,6 +32,20 @@
     <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2026-12-16 · score 88</summary>
   </entry>
   <entry>
+    <title>Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:16e8203550b7</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2026-12-22 · score 92</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:8aed6bb246dc</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2026-12-22 · score 87</summary>
+  </entry>
+  <entry>
     <title>Adv. 27/2026 :Project Research Scientist-II (Non-Medical)</title>
     <link href="https://rgcb.res.in/adv-2026-27"/>
     <id>urn:jobwatch:e9f2361abc44</id>
@@ -53,11 +67,46 @@
     <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2026-12-31 · score 62</summary>
   </entry>
   <entry>
+    <title>COLCOM - Postdoctoral Researcher in Genomic Language Models for Bacterial Genomes</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418222/colcom-postdoctoral-researcher-in-genomic-language-models-for-bacterial-genomes/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:620b7b0835b3</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2027-01-01 · score 88</summary>
+  </entry>
+  <entry>
+    <title>Advertisement (English) ( 537.80 KB) View</title>
+    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf"/>
+    <id>urn:jobwatch:53042426bebc</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2027-01-04 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Stem Cell Research for Parkinson’s Disease at Amsterdam UMC</title>
+    <link href="https://researchersjob.com/postdoctoral-researcher-in-stem-cell-research/"/>
+    <id>urn:jobwatch:5459921a9d1c</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · abroad · Deadline 2027-01-08 · score 55</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Molecular Aging and Somatic Mutations</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:987307/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:488362a1329b</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 67</summary>
+  </entry>
+  <entry>
     <title>Postdoctoral Position in Bioinformatics and Gene Regulation Ashwin Woodhoo - CiMUS USC · Spain · rolling</title>
     <link href="https://www.openpostdoc.org/position/05eb63ab-c46c-439d-b157-f78c904f5074"/>
     <id>urn:jobwatch:f03c89ce247c</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · Spain · Deadline: see advert · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in multi-omics modelling of neuroinflammation</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:990200/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:65746cb99757</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 55</summary>
   </entry>
   <entry>
     <title>Postdoctoral studies in Heart Regeneration (scholarship)</title>
@@ -79,6 +128,13 @@
     <id>urn:jobwatch:f97696242da4</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>CSIR-CCMB scientists find a new protein that keeps the TB bacterium’s armour intact 02-12-2026 Press Note</title>
+    <link href="https://www.ccmb.res.in/csir-ccmb-scientists-find-a-new-protein-that-keeps-the-tb-bacteriums-armour-intact/"/>
+    <id>urn:jobwatch:0bb716669a8d</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>[permanent] CSIR-CCMB Hyderabad · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Associate</title>
@@ -781,13 +837,6 @@
     <summary>[project] OpenPostdoc — bioinformatics · International · Deadline 2026-12-02 · score 75</summary>
   </entry>
   <entry>
-    <title>PhD position: Visualization and comparison of pangenomes You will be employed for four years to work on a new project, “Comparative genomics and structural variant visualization in pangenome graphs of animal species”.</title>
-    <link href="https://www.academictransfer.com/en/jobs/365736/phd-position-visualization-and-comparison-of-pangenomes/"/>
-    <id>urn:jobwatch:3087b79dd432</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[phd] AcademicTransfer (Netherlands) · Netherlands · Deadline 2026-12-03 · score 40</summary>
-  </entry>
-  <entry>
     <title>ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply</title>
     <link href="https://www.biotecnika.org/2026/11/icrisat-research-associate-job-pigeonpea-genomics/"/>
     <id>urn:jobwatch:cf9260ea09f7</id>
@@ -1003,54 +1052,5 @@
     <id>urn:jobwatch:958d8b6b304a</id>
     <updated>2026-11-14T00:00:00Z</updated>
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate in Immuno-oncology and Autoimmunology</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:985313/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:1bb04b60c86c</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow University of Birmingham · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/186c7092-308d-4e05-bb9e-9eeb24471e61"/>
-    <id>urn:jobwatch:1d638620ad70</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-06 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate in Spatial Transcriptomics Queen Mary University of London · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/823dc6b0-31d6-4d05-abd4-d873994d53f2"/>
-    <id>urn:jobwatch:63f3e0c3b186</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-07 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Computational Biology University of Southampton · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/976a3dac-b3f9-4400-be49-db7e951d1890"/>
-    <id>urn:jobwatch:04b482f8713f</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-10 · score 65</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Investigating Bacterial Control of Viral Machines in Marine Environments, UK</title>
-    <link href="https://researchersjob.com/phd-studentship-investigating-bacterial-control/"/>
-    <id>urn:jobwatch:6f67632624cb</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[phd] Researchersjob.com · United Kingdom · Deadline 2026-12-16 · score 42</summary>
-  </entry>
-  <entry>
-    <title>Bioinformatician – Long-Read Genomics, Pangenomics and Precision Medicine</title>
-    <link href="https://www.nature.com/naturecareers/job/12866718/bioinformatician-long-read-genomics-pangenomics-and-precision-medicine/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:cdbc7e47ec23</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[other] Nature Careers · Qatar · Deadline 2027-02-10 · score 100</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Non-Target Screening - PARC Project</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480130"/>
-    <id>urn:jobwatch:95ca18a265a4</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-11-12 · score 69</summary>
   </entry>
 </feed>

@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-02 01:25
+## Live stats · updated 2026-12-02 16:51
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **399** |
-| 🏛️ Permanent posts — India | **85** |
+| 🎯 Open matches | **406** |
+| 🏛️ Permanent posts — India | **87** |
 | 🔬 Postdocs / fellowships — India | **22** |
-| ✈️ Postdocs / fellowships — abroad | **184** |
+| ✈️ Postdocs / fellowships — abroad | **190** |
 | 🌍 Permanent / faculty — abroad | **44** |
-| ⏰ Closing within 14 days | **81** |
-| 🆕 New this run | **11** |
-| 📡 Sources working | **167 / 209** |
+| ⏰ Closing within 14 days | **80** |
+| 🆕 New this run | **8** |
+| 📡 Sources working | **165 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -36,8 +36,8 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **1d** | [Postdoctoral Scholar - Computational Multi-Omics, Translational Oncology & Liquid Biopsy U](https://www.openpostdoc.org/position/54d86aa6-81f7-47f2-9db7-9e8d45be7c61) | postdoc | International | 2026-12-03 |
 | 🔴 **1d** | [Postdoctoral Researcher in Molecular Biology at CRG, Barcelona, Spain](https://researchersjob.com/postdoctoral-researcher-in-molecular-biology-at-crg/) | postdoc | Spain | 2026-12-03 |
 | 🔴 **1d** | [Lecturer in Artificial Intelligence](https://euraxess.ec.europa.eu/jobs/482072) | permanent | Netherlands | 2026-12-03 |
-| 🔴 **1d** | [PhD position: Visualization and comparison of pangenomes You will be employed for four yea](https://www.academictransfer.com/en/jobs/365736/phd-position-visualization-and-comparison-of-pangenomes/) | phd | Netherlands | 2026-12-03 |
 | 🔴 **2d** | [AGC - Postdoctoral Fellow on Bioinformatics/Microbial Genomics](https://www.timeshighereducation.com/unijobs/listing/417348/agc-postdoctoral-fellow-on-bioinformatics-microbial-genomics/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
+| 🔴 **2d** | [Postdoctoral Researcher in Molecular Aging and Somatic Mutations](https://euraxess.ec.europa.eu/jobs/480571) | postdoc | Sweden | 2026-12-04 |
 <!-- STATS:END -->
 
 ---
