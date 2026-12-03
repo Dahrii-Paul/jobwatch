@@ -2,7 +2,84 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-02T11:21:43Z</updated>
+  <updated>2026-12-03T01:05:08Z</updated>
+  <entry>
+    <title>IIT Hyderabad Research Associate-I Job 2026 | PhD Bioinformatics / Computational Biology | DBT ALS Genomics Project | Apply by 4 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iit-hyderabad-research-associate-i-job-2026/"/>
+    <id>urn:jobwatch:b836f49d1f68</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-04 · score 70</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Computational Biology at BRIGHT Biofoundry – DTU</title>
+    <link href="https://researchersjob.com/postdoc-in-computational-biology-7/"/>
+    <id>urn:jobwatch:fc1a21fe4f9a</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Denmark · Deadline 2026-12-08 · score 70</summary>
+  </entry>
+  <entry>
+    <title>Research Associate (Fixed Term)</title>
+    <link href="https://www.jobs.ac.uk/job/DTV440/research-associate-fixed-term"/>
+    <id>urn:jobwatch:1310f1504be3</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-08 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/484627"/>
+    <id>urn:jobwatch:b41c71e5cd88</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-27 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Post-doctoral researcher in vascular signal transduction</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/484628"/>
+    <id>urn:jobwatch:1d2b43c62667</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 62</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Fellow in Microbial Evolution Stockholm University</title>
+    <link href="https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution-2/"/>
+    <id>urn:jobwatch:d584abd1b83d</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-08 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in AI for protein structure prediction Linköping University</title>
+    <link href="https://www.scilifelab.se/career/postdoc-in-ai-for-protein-structure-prediction/"/>
+    <id>urn:jobwatch:ac18c123dc74</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-18 · score 52</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral researcher in women’s mental health and psychiatric epidemiology</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:992413/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:b86c13a91adc</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 69</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Associate Duke University, NSOE-ENS &amp; ECS · United States · rolling</title>
+    <link href="https://www.openpostdoc.org/position/0e96acec-bae8-4333-844d-c67fb175ab47"/>
+    <id>urn:jobwatch:a66637eb601b</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral studies in Thymic regeneration and anti cancer immunity (scholarship)</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:992109/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:e2845ae54746</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 59</summary>
+  </entry>
+  <entry>
+    <title>Trillion-Dollar AI Giant Anthropic Bets Big on Biology: Is AI/ML the Next Big Career for Biologists?</title>
+    <link href="https://www.biotecnika.org/2026/12/ai-careers-in-biotechnology/"/>
+    <id>urn:jobwatch:de20cbe8d010</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 42</summary>
+  </entry>
   <entry>
     <title>Research Associate (Fixed Term)</title>
     <link href="https://www.jobs.ac.uk/job/DTU611/research-associate-fixed-term"/>
@@ -317,13 +394,6 @@
     <id>urn:jobwatch:c77c5c1c5417</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
-  </entry>
-  <entry>
-    <title>Tata Memorial Centre HBCH Muzaffarpur Walk-In for Project Research Scientist (Bioinformatics) | M.Sc Life Sciences on 4 Dec</title>
-    <link href="https://www.biotecnika.org/2026/11/tata-memorial-centre-bioinformatics-job-2026/"/>
-    <id>urn:jobwatch:79ef9a2d497a</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-02 · score 50</summary>
   </entry>
   <entry>
     <title>Gujarat Biotechnology University Project Associate-I Job 2026 | M.Sc Bioinformatics, Genetics, Biotech, DBT Pharmacogenomics Project</title>
@@ -669,20 +739,6 @@
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 100</summary>
   </entry>
   <entry>
-    <title>Post-Doctoral Research Associate or Research Assistant</title>
-    <link href="https://www.jobs.ac.uk/job/DTS669/post-doctoral-research-associate-or-research-assistant"/>
-    <id>urn:jobwatch:132f45503869</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-02 · score 92</summary>
-  </entry>
-  <entry>
-    <title>Post-Doctoral Research Associate or Research Assistant Keele University · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/26f38b23-9ccb-4cc0-9a19-a77ffa55fc54"/>
-    <id>urn:jobwatch:f93b0ff14abe</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-02 · score 50</summary>
-  </entry>
-  <entry>
     <title>Lecturer in Artificial Intelligence</title>
     <link href="https://euraxess.ec.europa.eu/jobs/482072"/>
     <id>urn:jobwatch:aa2238434960</id>
@@ -828,13 +884,6 @@
     <id>urn:jobwatch:497900c760e6</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <summary>[permanent] INSA · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Assistant/Associate Project Scientist – Microbial Genetics and Microbiome Engineering – Innovative Genomics Institute University of California, Berkeley · Berkeley ·</title>
-    <link href="https://www.openpostdoc.org/position/253ebb3b-3831-41d4-ac6a-56726be29bb7"/>
-    <id>urn:jobwatch:09990b08944c</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[project] OpenPostdoc — bioinformatics · International · Deadline 2026-12-02 · score 75</summary>
   </entry>
   <entry>
     <title>ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply</title>
@@ -1003,54 +1052,5 @@
     <id>urn:jobwatch:07c188259882</id>
     <updated>2026-11-15T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-11 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Assistant Professor Recruitment: Molecular Information Pathology at Okayama University, Japan</title>
-    <link href="https://researchersjob.com/assistant-professor-recruitment-molecular-information-pathology/"/>
-    <id>urn:jobwatch:ccc052c784d2</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <summary>[permanent] Researchersjob.com · Japan · Deadline 2028-03-31 · score 67</summary>
-  </entry>
-  <entry>
-    <title>🎯 Match Fellowships by Qualification Enter your degree (B.Sc / M.Sc / PhD / Postdoc) &amp; exam to find eligible fellowships MATCHER</title>
-    <link href="https://zoombio.org/fellowship-matcher"/>
-    <id>urn:jobwatch:0cc6709ca9c4</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <summary>[postdoc] Zoombio — bioinformatics jobs India · India · Deadline: see advert · score 77</summary>
-  </entry>
-  <entry>
-    <title>Research Assistant in Molecular Skin Wound Healing and Single-Cell Genomics</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:982749/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:4c550313a2c4</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <summary>[junior] Karolinska Institutet · Sweden · Deadline: see advert · score 49</summary>
-  </entry>
-  <entry>
-    <title>Senior Computational Biologist - AI &amp; Rare Disease Digital Twins</title>
-    <link href="https://www.jobs.ac.uk/job/DTQ538/senior-computational-biologist-ai-and-rare-disease-digital-twins"/>
-    <id>urn:jobwatch:69e18aed6b25</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>[other] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-06 · score 70</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in population genomics – adaptation in landrace rye</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480463"/>
-    <id>urn:jobwatch:a04ca2444969</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-07 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in population genomics – adaptation in landrace rye Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
-    <link href="https://www.openpostdoc.org/position/0c8caf4f-2363-4e73-894d-d08658743afa"/>
-    <id>urn:jobwatch:0171b316bd9e</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-07 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher in liver disease epidemiology and biostatistics</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:967378/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:958d8b6b304a</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 65</summary>
   </entry>
 </feed>

@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-02 16:51
+## Live stats · updated 2026-12-03 06:35
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **406** |
+| 🎯 Open matches | **409** |
 | 🏛️ Permanent posts — India | **87** |
-| 🔬 Postdocs / fellowships — India | **22** |
-| ✈️ Postdocs / fellowships — abroad | **190** |
+| 🔬 Postdocs / fellowships — India | **23** |
+| ✈️ Postdocs / fellowships — abroad | **193** |
 | 🌍 Permanent / faculty — abroad | **44** |
-| ⏰ Closing within 14 days | **80** |
-| 🆕 New this run | **8** |
-| 📡 Sources working | **165 / 209** |
+| ⏰ Closing within 14 days | **75** |
+| 🆕 New this run | **11** |
+| 📡 Sources working | **166 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Post-Doctoral Research Associate or Research Assistant](https://www.jobs.ac.uk/job/DTS669/post-doctoral-research-associate-or-research-assistant) | postdoc | United Kingdom | 2026-12-02 |
-| 🔴 **0d** | [Assistant/Associate Project Scientist – Microbial Genetics and Microbiome Engineering – In](https://www.openpostdoc.org/position/253ebb3b-3831-41d4-ac6a-56726be29bb7) | project | International | 2026-12-02 |
-| 🔴 **0d** | [Postdoctoral Fellow - Feixiong Cheng Lab Cleveland Clinic Lerner Research Institute · Unit](https://www.openpostdoc.org/position/b1cd9b85-22ee-4d1c-b577-2658837beba1) | postdoc | United States | 2026-12-02 |
-| 🔴 **0d** | [Postdoctoral Fellow - Ying Ni Lab Cleveland Clinic Lerner Research Institute · United Stat](https://www.openpostdoc.org/position/be6a504e-4a07-4a27-bb31-c0666cbd0e64) | postdoc | United States | 2026-12-02 |
-| 🔴 **0d** | [Postdoctoral Fellow University of Oxford · United Kingdom ·](https://www.openpostdoc.org/position/ef252c8a-4a4b-42de-a336-853df68f6318) | postdoc | United Kingdom | 2026-12-02 |
-| 🔴 **0d** | [Post-Doctoral Associate in the Center for Interdisciplinary Data Science and Artificial In](https://euraxess.ec.europa.eu/jobs/476979) | postdoc | Europe | 2026-12-02 |
-| 🔴 **0d** | [Post-Doctoral Research Associate or Research Assistant Keele University · United Kingdom ·](https://www.openpostdoc.org/position/26f38b23-9ccb-4cc0-9a19-a77ffa55fc54) | postdoc | United Kingdom | 2026-12-02 |
-| 🔴 **0d** | [Tata Memorial Centre HBCH Muzaffarpur Walk-In for Project Research Scientist (Bioinformati](https://www.biotecnika.org/2026/11/tata-memorial-centre-bioinformatics-job-2026/) | project | India | 2026-12-02 |
-| 🔴 **1d** | [Research Fellow in Genetic Epidemiology and Data Science](https://euraxess.ec.europa.eu/jobs/478686) | postdoc | Europe | 2026-12-03 |
-| 🔴 **1d** | [Postdoctoral Research Fellow (Bioinformatics & Research Software Engineering)](https://www.nature.com/naturecareers/job/12866371/postdoctoral-research-fellow-bioinformatics-and-research-software-engineering-/) | postdoc | International | 2026-12-03 |
-| 🔴 **1d** | [Postdoctoral Scholar - Computational Multi-Omics, Translational Oncology & Liquid Biopsy U](https://www.openpostdoc.org/position/54d86aa6-81f7-47f2-9db7-9e8d45be7c61) | postdoc | International | 2026-12-03 |
-| 🔴 **1d** | [Postdoctoral Researcher in Molecular Biology at CRG, Barcelona, Spain](https://researchersjob.com/postdoctoral-researcher-in-molecular-biology-at-crg/) | postdoc | Spain | 2026-12-03 |
-| 🔴 **1d** | [Lecturer in Artificial Intelligence](https://euraxess.ec.europa.eu/jobs/482072) | permanent | Netherlands | 2026-12-03 |
-| 🔴 **2d** | [AGC - Postdoctoral Fellow on Bioinformatics/Microbial Genomics](https://www.timeshighereducation.com/unijobs/listing/417348/agc-postdoctoral-fellow-on-bioinformatics-microbial-genomics/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
-| 🔴 **2d** | [Postdoctoral Researcher in Molecular Aging and Somatic Mutations](https://euraxess.ec.europa.eu/jobs/480571) | postdoc | Sweden | 2026-12-04 |
+| 🔴 **0d** | [Research Fellow in Genetic Epidemiology and Data Science](https://euraxess.ec.europa.eu/jobs/478686) | postdoc | Europe | 2026-12-03 |
+| 🔴 **0d** | [Postdoctoral Research Fellow (Bioinformatics & Research Software Engineering)](https://www.nature.com/naturecareers/job/12866371/postdoctoral-research-fellow-bioinformatics-and-research-software-engineering-/) | postdoc | International | 2026-12-03 |
+| 🔴 **0d** | [Postdoctoral Scholar - Computational Multi-Omics, Translational Oncology & Liquid Biopsy U](https://www.openpostdoc.org/position/54d86aa6-81f7-47f2-9db7-9e8d45be7c61) | postdoc | International | 2026-12-03 |
+| 🔴 **0d** | [Postdoctoral Researcher in Molecular Biology at CRG, Barcelona, Spain](https://researchersjob.com/postdoctoral-researcher-in-molecular-biology-at-crg/) | postdoc | Spain | 2026-12-03 |
+| 🔴 **0d** | [Lecturer in Artificial Intelligence](https://euraxess.ec.europa.eu/jobs/482072) | permanent | Netherlands | 2026-12-03 |
+| 🔴 **1d** | [AGC - Postdoctoral Fellow on Bioinformatics/Microbial Genomics](https://www.timeshighereducation.com/unijobs/listing/417348/agc-postdoctoral-fellow-on-bioinformatics-microbial-genomics/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
+| 🔴 **1d** | [Postdoctoral Researcher in Molecular Aging and Somatic Mutations](https://euraxess.ec.europa.eu/jobs/480571) | postdoc | Sweden | 2026-12-04 |
+| 🔴 **1d** | [Research Fellow in Genetic Epidemiology](https://www.timeshighereducation.com/unijobs/listing/417486/research-fellow-in-genetic-epidemiology/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2026-12-04 |
+| 🔴 **1d** | [Gujarat Biotechnology University Project Associate-I Job 2026 / M.Sc Bioinformatics, Genet](https://www.biotecnika.org/2026/11/gujarat-biotechnology-university-jobs-2026/) | project | India | 2026-12-04 |
+| 🔴 **1d** | [Postdoctoral researcher on the project "The role of kynurenine metabolism in immune-mediat](https://euraxess.ec.europa.eu/jobs/478036) | postdoc | Europe | 2026-12-04 |
+| 🔴 **1d** | [COLCOM - Postdoctoral Fellow Position in Omics and Soil Microbiome Research](https://www.timeshighereducation.com/unijobs/listing/417343/colcom-postdoctoral-fellow-position-in-omics-and-soil-microbiome-research/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
+| 🔴 **1d** | [Postdoctoral Research Associate The University of Edinburgh · United Kingdom ·](https://www.openpostdoc.org/position/ccd1019b-2180-43d9-9ce2-d19f15daa33a) | postdoc | United Kingdom | 2026-12-04 |
+| 🔴 **1d** | [Senior Postdoctoral Researcher in Parkinson’s Disease Biomarkers and α-Synuclein Seeding U](https://www.openpostdoc.org/position/745f6a34-36cf-49f0-a1ef-2e8810ada1e6) | postdoc | International | 2026-12-04 |
+| 🔴 **1d** | [Postdoctoral Research Fellow (Bioinformatics & Research Software Engineering) The Universi](https://www.openpostdoc.org/position/1cd8a125-0259-4164-abe2-2b47c166e3b8) | postdoc | International | 2026-12-04 |
+| 🔴 **1d** | [Postdoctoral Research Fellow (Metabolism & Multi-omics Integration) The University of Quee](https://www.openpostdoc.org/position/2933895b-1b19-4a1a-b858-2357b1ca2f0d) | postdoc | International | 2026-12-04 |
 <!-- STATS:END -->
 
 ---
