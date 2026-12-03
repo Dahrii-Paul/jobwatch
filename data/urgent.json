@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-03T06:35+05:30",
+  "updated": "2026-12-03T20:50+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 3790,
-   "open_matches": 409,
-   "urgent": 75,
-   "new_this_run": 11,
+   "total_indexed": 3924,
+   "open_matches": 422,
+   "urgent": 78,
+   "new_this_run": 12,
    "saved": 0,
-   "permanent_india": 87,
-   "postdoc_india": 23,
-   "postdoc_abroad": 193,
-   "permanent_abroad": 44,
-   "sources_ok": 166,
+   "permanent_india": 91,
+   "postdoc_india": 25,
+   "postdoc_abroad": 199,
+   "permanent_abroad": 45,
+   "sources_ok": 164,
    "sources_total": 209
   }
  },
@@ -360,7 +360,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4a211ac78638",
@@ -389,6 +389,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "0c241f2ba829",
+   "title": "IIT Hyderabad Recruitment 2026: Research Associate-I in DBT-Funded Project, India",
+   "url": "https://researchersjob.com/iit-hyderabad-recruitment-2026-research-associate-2/",
+   "context": "Indian Institute of Technology Hyderabad (IIT Hyderabad) invites applications from qualified and motivated Indian nationals for the position of Research Associate-I in a Department of Biotechnology (DBT) funded research project. The position is purely on a temporary basis for an initial duration of 11 months. Job Overview Particulars Details Designation Research Associate-I Number of Posts […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-03",
+   "deadline": "2026-12-04",
+   "details": "Indian Institute of Technology Hyderabad (IIT Hyderabad) invites applications from qualified and motivated Indian nationals for the position of Research Associate-I in a Department of Biotechnology (DBT) funded research project. The position is purely on a temporary basis for an initial duration of 11 months. Job Overview Particulars Details Designation Research Associate-I Number of Posts 01 (One) Project Title Identifying novel genetic variants … norms) Last Date to Apply 04 December 2026 Designation Research Associate-I (1 Post) Research Area Bioinformatics, Computational Biology, Multi-omics Data Analysis, Artificial Intelligence/Machine Learning in Healthcare, and Genomics of Neurodegenerative Diseases (Amyotrophic Lateral Sclerosis). … (awarded or thesis submitted) in Bioinformatics, Computational Biology, Computer Science, Mathematics, or Statistics from a recognized university or institute. … Experience in handling and analyzing high-volume multi-omics datasets. … Experience in designing and deploying AI/ML algorithms tailored for multi-omics data.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "0cb73a860a0d",
@@ -795,34 +825,6 @@
    "new": false
   },
   {
-   "id": "b75107e55b34",
-   "title": "Postdoctoral Research Associate",
-   "url": "https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate",
-   "context": "Postdoctoral Research Associate College of Sciences & Engineering - School of Biological Sciences The University of Edinburgh Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Date Placed: 20 Nov Closes 07 Dec Save",
-   "source_id": "jobsacuk",
-   "source_name": "jobs.ac.uk (UK)",
-   "published": null,
-   "deadline": "2026-12-07",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "United Kingdom",
-   "kw_score": 77,
-   "matched": [
-    "bioinformatic",
-    "genomic"
-   ],
-   "check_advt": false,
-   "score": 77,
-   "details": "Skip to main content Back to search results Postdoctoral Research Associate The University of Edinburgh - College of Sciences & Engineering - School of Biological Sciences Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 20th November 2026 Closes: 7th December 2026 Job Ref: 14959 Full-time: 35 hours per week Fixed-term: for 36 months The opportunity: We are looking f … This project aims to deliver a fully interoperable suite of lab protocols, open access reagents, bioinformatic pipelines and genomic epidemiological analysis tools to facilitate a universal, global approach to pathogen genomic surveillance. … The successful candidate will join Andrew Rambaut’s lab in the Institute of Ecology and Evolution, University of Edinburgh, to focus on building analytical tools for genomic epidemiology, and more generally investigating the evolution of viral pathogens to better understand to viral emergence in human populations. … Applicants must have a PhD (or to be completed in 3 months) in genomic epidemiology, e",
-   "details_checked": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
    "id": "3d149938338d",
    "title": "Doctoral Researchers in Coastal Biodiversity and Carbon Cycling",
    "url": "https://www.timeshighereducation.com/unijobs/listing/417289/doctoral-researchers-in-coastal-biodiversity-and-carbon-cycling/?LinkSource=PremiumListing",
@@ -984,7 +986,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1310f1504be3",
@@ -1012,7 +1014,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4764a7493fe8",
@@ -1669,6 +1671,32 @@
    "new": false
   },
   {
+   "id": "25d95652199b",
+   "title": "Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institute University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589",
+   "context": "Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institute University of California, Berkeley · Berkeley · closes 2026-12-15",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2026-12-15",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 95,
+   "matched": [
+    "genomics",
+    "precision medicine"
+   ],
+   "check_advt": false,
+   "score": 95,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
    "id": "b8b57b16c3e2",
    "title": "Post-Doc Position in Computational Genomics and High-Throughput Genome Editing at VIB-KU Leuven, Belgium",
    "url": "https://researchersjob.com/post-doc-position-in-computational-genomics/",
@@ -1953,6 +1981,31 @@
    "new": false
   },
   {
+   "id": "d322c3ce5872",
+   "title": "Research Associate in Bioinformatics",
+   "url": "https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics",
+   "context": "Research Associate in Bioinformatics Biology, Medicine Health - Division of Cancer Sciences - School of Medical Sciences The University of Manchester Location: Manchester Salary: £38,448 to £46,970 per annum depending on experience Date Placed: 03 Dec Closes 16 Dec Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2026-12-16",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "cb840a7107fc",
    "title": "PhD Studentship: Evolutionary Genomics of Mimicry in Neotropical Catfishes",
    "url": "https://www.jobs.ac.uk/job/DTJ423/phd-studentship-evolutionary-genomics-of-mimicry-in-neotropical-catfishes",
@@ -2082,6 +2135,34 @@
    "score": 40,
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "b75107e55b34",
+   "title": "Postdoctoral Research Associate",
+   "url": "https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate",
+   "context": "Postdoctoral Research Associate College of Sciences & Engineering - School of Biological Sciences The University of Edinburgh Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Date Placed: 20 Nov Closes 17 Dec Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2026-12-17",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 77,
+   "matched": [
+    "bioinformatic",
+    "genomic"
+   ],
+   "check_advt": false,
+   "score": 77,
+   "details": "Skip to main content Back to search results Postdoctoral Research Associate The University of Edinburgh - College of Sciences & Engineering - School of Biological Sciences Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 20th November 2026 Closes: 7th December 2026 Job Ref: 14959 Full-time: 35 hours per week Fixed-term: for 36 months The opportunity: We are looking f … This project aims to deliver a fully interoperable suite of lab protocols, open access reagents, bioinformatic pipelines and genomic epidemiological analysis tools to facilitate a universal, global approach to pathogen genomic surveillance. … The successful candidate will join Andrew Rambaut’s lab in the Institute of Ecology and Evolution, University of Edinburgh, to focus on building analytical tools for genomic epidemiology, and more generally investigating the evolution of viral pathogens to better understand to viral emergence in human populations. … Applicants must have a PhD (or to be completed in 3 months) in genomic epidemiology, e",
+   "details_checked": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
    "new": false

@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-03 06:35
+## Live stats · updated 2026-12-03 20:50
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **409** |
-| 🏛️ Permanent posts — India | **87** |
-| 🔬 Postdocs / fellowships — India | **23** |
-| ✈️ Postdocs / fellowships — abroad | **193** |
-| 🌍 Permanent / faculty — abroad | **44** |
-| ⏰ Closing within 14 days | **75** |
-| 🆕 New this run | **11** |
-| 📡 Sources working | **166 / 209** |
+| 🎯 Open matches | **422** |
+| 🏛️ Permanent posts — India | **91** |
+| 🔬 Postdocs / fellowships — India | **25** |
+| ✈️ Postdocs / fellowships — abroad | **199** |
+| 🌍 Permanent / faculty — abroad | **45** |
+| ⏰ Closing within 14 days | **78** |
+| 🆕 New this run | **12** |
+| 📡 Sources working | **164 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -34,10 +34,10 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **1d** | [Gujarat Biotechnology University Project Associate-I Job 2026 / M.Sc Bioinformatics, Genet](https://www.biotecnika.org/2026/11/gujarat-biotechnology-university-jobs-2026/) | project | India | 2026-12-04 |
 | 🔴 **1d** | [Postdoctoral researcher on the project "The role of kynurenine metabolism in immune-mediat](https://euraxess.ec.europa.eu/jobs/478036) | postdoc | Europe | 2026-12-04 |
 | 🔴 **1d** | [COLCOM - Postdoctoral Fellow Position in Omics and Soil Microbiome Research](https://www.timeshighereducation.com/unijobs/listing/417343/colcom-postdoctoral-fellow-position-in-omics-and-soil-microbiome-research/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
+| 🔴 **1d** | [IIT Hyderabad Research Associate-I Job 2026 / PhD Bioinformatics / Computational Biology /](https://www.biotecnika.org/2026/12/iit-hyderabad-research-associate-i-job-2026/) | postdoc | India | 2026-12-04 |
 | 🔴 **1d** | [Postdoctoral Research Associate The University of Edinburgh · United Kingdom ·](https://www.openpostdoc.org/position/ccd1019b-2180-43d9-9ce2-d19f15daa33a) | postdoc | United Kingdom | 2026-12-04 |
 | 🔴 **1d** | [Senior Postdoctoral Researcher in Parkinson’s Disease Biomarkers and α-Synuclein Seeding U](https://www.openpostdoc.org/position/745f6a34-36cf-49f0-a1ef-2e8810ada1e6) | postdoc | International | 2026-12-04 |
 | 🔴 **1d** | [Postdoctoral Research Fellow (Bioinformatics & Research Software Engineering) The Universi](https://www.openpostdoc.org/position/1cd8a125-0259-4164-abe2-2b47c166e3b8) | postdoc | International | 2026-12-04 |
-| 🔴 **1d** | [Postdoctoral Research Fellow (Metabolism & Multi-omics Integration) The University of Quee](https://www.openpostdoc.org/position/2933895b-1b19-4a1a-b858-2357b1ca2f0d) | postdoc | International | 2026-12-04 |
 <!-- STATS:END -->
 
 ---

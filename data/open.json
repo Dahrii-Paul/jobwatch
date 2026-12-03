@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-03T06:35+05:30",
+  "updated": "2026-12-03T20:50+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 3790,
-   "open_matches": 409,
-   "urgent": 75,
-   "new_this_run": 11,
+   "total_indexed": 3924,
+   "open_matches": 422,
+   "urgent": 78,
+   "new_this_run": 12,
    "saved": 0,
-   "permanent_india": 87,
-   "postdoc_india": 23,
-   "postdoc_abroad": 193,
-   "permanent_abroad": 44,
-   "sources_ok": 166,
+   "permanent_india": 91,
+   "postdoc_india": 25,
+   "postdoc_abroad": 199,
+   "permanent_abroad": 45,
+   "sources_ok": 164,
    "sources_total": 209
   }
  },
@@ -360,7 +360,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4a211ac78638",
@@ -389,6 +389,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "0c241f2ba829",
+   "title": "IIT Hyderabad Recruitment 2026: Research Associate-I in DBT-Funded Project, India",
+   "url": "https://researchersjob.com/iit-hyderabad-recruitment-2026-research-associate-2/",
+   "context": "Indian Institute of Technology Hyderabad (IIT Hyderabad) invites applications from qualified and motivated Indian nationals for the position of Research Associate-I in a Department of Biotechnology (DBT) funded research project. The position is purely on a temporary basis for an initial duration of 11 months. Job Overview Particulars Details Designation Research Associate-I Number of Posts […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-03",
+   "deadline": "2026-12-04",
+   "details": "Indian Institute of Technology Hyderabad (IIT Hyderabad) invites applications from qualified and motivated Indian nationals for the position of Research Associate-I in a Department of Biotechnology (DBT) funded research project. The position is purely on a temporary basis for an initial duration of 11 months. Job Overview Particulars Details Designation Research Associate-I Number of Posts 01 (One) Project Title Identifying novel genetic variants … norms) Last Date to Apply 04 December 2026 Designation Research Associate-I (1 Post) Research Area Bioinformatics, Computational Biology, Multi-omics Data Analysis, Artificial Intelligence/Machine Learning in Healthcare, and Genomics of Neurodegenerative Diseases (Amyotrophic Lateral Sclerosis). … (awarded or thesis submitted) in Bioinformatics, Computational Biology, Computer Science, Mathematics, or Statistics from a recognized university or institute. … Experience in handling and analyzing high-volume multi-omics datasets. … Experience in designing and deploying AI/ML algorithms tailored for multi-omics data.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "0cb73a860a0d",
@@ -795,34 +825,6 @@
    "new": false
   },
   {
-   "id": "b75107e55b34",
-   "title": "Postdoctoral Research Associate",
-   "url": "https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate",
-   "context": "Postdoctoral Research Associate College of Sciences & Engineering - School of Biological Sciences The University of Edinburgh Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Date Placed: 20 Nov Closes 07 Dec Save",
-   "source_id": "jobsacuk",
-   "source_name": "jobs.ac.uk (UK)",
-   "published": null,
-   "deadline": "2026-12-07",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "United Kingdom",
-   "kw_score": 77,
-   "matched": [
-    "bioinformatic",
-    "genomic"
-   ],
-   "check_advt": false,
-   "score": 77,
-   "details": "Skip to main content Back to search results Postdoctoral Research Associate The University of Edinburgh - College of Sciences & Engineering - School of Biological Sciences Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 20th November 2026 Closes: 7th December 2026 Job Ref: 14959 Full-time: 35 hours per week Fixed-term: for 36 months The opportunity: We are looking f … This project aims to deliver a fully interoperable suite of lab protocols, open access reagents, bioinformatic pipelines and genomic epidemiological analysis tools to facilitate a universal, global approach to pathogen genomic surveillance. … The successful candidate will join Andrew Rambaut’s lab in the Institute of Ecology and Evolution, University of Edinburgh, to focus on building analytical tools for genomic epidemiology, and more generally investigating the evolution of viral pathogens to better understand to viral emergence in human populations. … Applicants must have a PhD (or to be completed in 3 months) in genomic epidemiology, e",
-   "details_checked": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
    "id": "3d149938338d",
    "title": "Doctoral Researchers in Coastal Biodiversity and Carbon Cycling",
    "url": "https://www.timeshighereducation.com/unijobs/listing/417289/doctoral-researchers-in-coastal-biodiversity-and-carbon-cycling/?LinkSource=PremiumListing",
@@ -984,7 +986,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1310f1504be3",
@@ -1012,7 +1014,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4764a7493fe8",
@@ -1669,6 +1671,32 @@
    "new": false
   },
   {
+   "id": "25d95652199b",
+   "title": "Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institute University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589",
+   "context": "Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institute University of California, Berkeley · Berkeley · closes 2026-12-15",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2026-12-15",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 95,
+   "matched": [
+    "genomics",
+    "precision medicine"
+   ],
+   "check_advt": false,
+   "score": 95,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
    "id": "b8b57b16c3e2",
    "title": "Post-Doc Position in Computational Genomics and High-Throughput Genome Editing at VIB-KU Leuven, Belgium",
    "url": "https://researchersjob.com/post-doc-position-in-computational-genomics/",
@@ -1953,6 +1981,31 @@
    "new": false
   },
   {
+   "id": "d322c3ce5872",
+   "title": "Research Associate in Bioinformatics",
+   "url": "https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics",
+   "context": "Research Associate in Bioinformatics Biology, Medicine Health - Division of Cancer Sciences - School of Medical Sciences The University of Manchester Location: Manchester Salary: £38,448 to £46,970 per annum depending on experience Date Placed: 03 Dec Closes 16 Dec Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2026-12-16",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "cb840a7107fc",
    "title": "PhD Studentship: Evolutionary Genomics of Mimicry in Neotropical Catfishes",
    "url": "https://www.jobs.ac.uk/job/DTJ423/phd-studentship-evolutionary-genomics-of-mimicry-in-neotropical-catfishes",
@@ -2082,6 +2135,34 @@
    "score": 40,
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "b75107e55b34",
+   "title": "Postdoctoral Research Associate",
+   "url": "https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate",
+   "context": "Postdoctoral Research Associate College of Sciences & Engineering - School of Biological Sciences The University of Edinburgh Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Date Placed: 20 Nov Closes 17 Dec Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2026-12-17",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 77,
+   "matched": [
+    "bioinformatic",
+    "genomic"
+   ],
+   "check_advt": false,
+   "score": 77,
+   "details": "Skip to main content Back to search results Postdoctoral Research Associate The University of Edinburgh - College of Sciences & Engineering - School of Biological Sciences Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 20th November 2026 Closes: 7th December 2026 Job Ref: 14959 Full-time: 35 hours per week Fixed-term: for 36 months The opportunity: We are looking f … This project aims to deliver a fully interoperable suite of lab protocols, open access reagents, bioinformatic pipelines and genomic epidemiological analysis tools to facilitate a universal, global approach to pathogen genomic surveillance. … The successful candidate will join Andrew Rambaut’s lab in the Institute of Ecology and Evolution, University of Edinburgh, to focus on building analytical tools for genomic epidemiology, and more generally investigating the evolution of viral pathogens to better understand to viral emergence in human populations. … Applicants must have a PhD (or to be completed in 3 months) in genomic epidemiology, e",
+   "details_checked": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
    "new": false
@@ -2532,7 +2613,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4944130eb4b4",
@@ -3016,7 +3097,7 @@
    "id": "790d5d91f1ab",
    "title": "011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in",
    "url": "https://recruitment.icmr.org.in/recruitadmin/uploads/advertisement/ICMRRecttSc-D022026-RPCell.pdf",
-   "context": "Sr. No.: 1 | Post Name: Scientist-D (Non-Medical) (ICMR-NIRBI) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 31-12-2026 5:30 PM | Action: Click here to Apply",
+   "context": "Sr. No.: 4 | Post Name: Scientist-D (Non-Medical) (ICMR-NIRBI) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 31-12-2026 5:30 PM | Action: Click here to Apply",
    "source_id": "icmr-portal",
    "source_name": "ICMR online recruitment",
    "published": null,
@@ -3041,7 +3122,7 @@
    "id": "cb08d00df2de",
    "title": "Click here to",
    "url": "https://recruitment.icmr.org.in/scientist-d-nmnirbi-novts/index.php/logout",
-   "context": "Sr. No.: 1 | Post Name: Scientist-D (Non-Medical) (ICMR-NIRBI) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 31-12-2026 5:30 PM | Action: Click here to Apply",
+   "context": "Sr. No.: 4 | Post Name: Scientist-D (Non-Medical) (ICMR-NIRBI) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 31-12-2026 5:30 PM | Action: Click here to Apply",
    "source_id": "icmr-portal",
    "source_name": "ICMR online recruitment",
    "published": null,
@@ -3301,7 +3382,7 @@
    "details": "Skip to main content Back to search results Postdoctoral Research Associate University of Oxford Location: Oxford Salary: £40,178 to £46,082 per annum Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 30th November 2026 Closes: 4th January 2027 Job Ref: 189539 About the role We are seeking enthusiastic and highly motivated Postdoctoral Research Associates to join the Cho Lab at the University of Oxford. The positions are funded throu … The successful candidate will play a central role in driving forward innovative research within the MOBICODE framework, working at the intersection of molecular biology, genomics, and advanced experimental methods to decode fundamental mechanisms of transposon mobilisation. … About you The successful applicant will hold a relevant PhD or DPhil, together with relevant research experience in the plant molecular biology, genetics, and genomics. … Excellent communication skills are essential, including the proven ability to write for publication, and strong interest or experience in bioinformatics and next-generation sequencing analysis is als",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
    "new": false
@@ -3384,7 +3465,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "53042426bebc",
@@ -3410,6 +3491,31 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "b2cb147a6356",
+   "title": "011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in",
+   "url": "https://recruitment.icmr.org.in/recruitadmin/uploads/advertisement/Advertisement_Sc-C_CHAMP_iDRONE.pdf",
+   "context": "Sr. No.: 3 | Post Name: Scientist-C (NonMedical) (ICMR iDRONE Initiative, ICMR Hqrs., New Delhi) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 04-01-2027 5:30 PM | Action: Click here to Apply",
+   "source_id": "icmr-portal",
+   "source_name": "ICMR online recruitment",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 44,
+   "matched": [],
+   "check_advt": true,
+   "score": 44,
+   "details": "1 | P a g e  \n \nLAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) \n \nFor Website \nINDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI \n \nNo.ICMR/Rectt/CHAMP/01/2026-RPCell \n \nRECRUITMENT NOTICE FOR SCIENTIFIC POSITIONS \n  \n Indian Council of Medical Research (ICMR) is an Autonomous Organization, under the \nDepartment of Health Research, Ministry of Health & Family Welfare, Govt. of India. ICMR is dealing \nwith biomedical/ health research … At the time of personal discussion, the applicants working in Centre/State Government \nDepartment/ Public Sector Undertakings & Govt.",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "a78c656fadab",
@@ -3438,6 +3544,81 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "541ceab1b1bd",
+   "title": "Click here to",
+   "url": "https://recruitment.icmr.org.in/scientist-c-medchamp-dects/index.php/logout",
+   "context": "Sr. No.: 1 | Post Name: Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 04-01-2027 5:30 PM | Action: Click here to Apply",
+   "source_id": "icmr-portal",
+   "source_name": "ICMR online recruitment",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 40,
+   "matched": [],
+   "check_advt": true,
+   "score": 40,
+   "details": "ICMR Recruitment Portal Login for the post of Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) Forgot Password New User Registration",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "e80fbeb32411",
+   "title": "Click here to",
+   "url": "https://recruitment.icmr.org.in/scientist-c-nmchamp-dects/index.php/logout",
+   "context": "Sr. No.: 2 | Post Name: Scientist-C (Non-Medical) (ICMR-CHAMP, Keylong, H.P.) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 04-01-2027 5:30 PM | Action: Click here to Apply",
+   "source_id": "icmr-portal",
+   "source_name": "ICMR online recruitment",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 40,
+   "matched": [],
+   "check_advt": true,
+   "score": 40,
+   "details": "ICMR Recruitment Portal Login for the post of Scientist-C (Non-Medical) (ICMR-CHAMP, Keylong, H.P.) Forgot Password New User Registration",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "f9ab44c06f78",
+   "title": "Click here to",
+   "url": "https://recruitment.icmr.org.in/scientist-c-nmhq-dects/index.php/logout",
+   "context": "Sr. No.: 3 | Post Name: Scientist-C (NonMedical) (ICMR iDRONE Initiative, ICMR Hqrs., New Delhi) | Administrative enquiry: 011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in | Technical/ Payment enquiry: query.rpcell@icmr.gov.in | Last date: 04-01-2027 5:30 PM | Action: Click here to Apply",
+   "source_id": "icmr-portal",
+   "source_name": "ICMR online recruitment",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 40,
+   "matched": [],
+   "check_advt": true,
+   "score": 40,
+   "details": "ICMR Recruitment Portal Login for the post of Scientist-C (NonMedical) (ICMR iDRONE Initiative, ICMR Hqrs., New Delhi) Forgot Password New User Registration",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "5e155d847ad4",
@@ -3687,6 +3868,35 @@
    "new": false
   },
   {
+   "id": "24544471feab",
+   "title": "Postdoctoral researcher in Molecular Plant Pathology Are you a motivated and skilled researcher in molecular plant biology who is interested in the interaction between plants and pathogens and excited to unravel plant immune responses at the cellular level? Ar",
+   "url": "https://www.academictransfer.com/en/jobs/366087/postdoctoral-researcher-in-molecular-plant-pathology/",
+   "context": "Postdoctoral researcher in Molecular Plant Pathology Are you a motivated and skilled researcher in molecular plant biology who is interested in the interaction between plants and pathogens and excited to unravel plant immune responses at the cellular level? Are you challenged by learning and applying cutting-ed… Deadline 8 Jan ’27 Published today Amsterdam University of Amsterdam (UvA)",
+   "source_id": "academictransfer",
+   "source_name": "AcademicTransfer (Netherlands)",
+   "published": null,
+   "deadline": "2027-01-08",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 79,
+   "matched": [
+    "genomics",
+    "plant biology",
+    "single cell"
+   ],
+   "check_advt": false,
+   "score": 79,
+   "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Postdoctoral researcher in Molecular Plant Pathology Deadline 8 Jan ’27 Published today Vacancy ID 15695 Apply now 36 days remaining Save Research fields Biological sciences Job types Postdoc Education level Doctorate Weekly hours 30.4—38 hours per week Salary indication €3706—€5760 per month Location Science Park 904, 1098XH, Amsterdam View on Google Maps J … You will unravel the transcriptional responses in different cell types using single cell RNA sequencing during infection. … This is what you will do To identify cell type-specific immune responses, you will set up single cell RNA sequencing in the laboratory. … optimize sample preparation for single cell RNA sequencing (protoplasting, quality control, library preparation 10X Genomics); … optimizing sample preparation for single cell sequencing, cloning of reporter constructs, disease assays), as well as quantitative data analysis.",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "6db3843aee93",
    "title": "Research Fellow in Laboratory and Computational Systems Biology Cancer Research University of Sussex · United Kingdom ·",
    "url": "https://www.openpostdoc.org/position/9eac776a-320f-490d-bef4-0ef2138415ea",
@@ -3740,7 +3950,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "5459921a9d1c",
@@ -4188,7 +4398,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "5ac3f571efd0",
@@ -6130,6 +6340,35 @@
    "new": false
   },
   {
+   "id": "d82295486b40",
+   "title": "Computational Postdoc in Plant Regulatory Genomics at VIB-UGent Center for Plant Systems Biology, Belgium",
+   "url": "https://researchersjob.com/computational-postdoc-in-plant-regulatory-genomics/",
+   "context": "The VIB-UGent Center for Plant Systems Biology invites applications for a Computational Postdoctoral Researcher position within the Klaas Vandepoele Lab. This role focuses on exploring plant gene regulation and deciphering the cis-regulatory code in crops using advanced computational biology and machine learning approaches. Overview & Key Details Designation Computational Postdoctoral Researcher Research Area Plant Regulatory […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-03",
+   "deadline": null,
+   "details": "The VIB-UGent Center for Plant Systems Biology invites applications for a Computational Postdoctoral Researcher position within the Klaas Vandepoele Lab. This role focuses on exploring plant gene regulation and deciphering the cis-regulatory code in crops using advanced computational biology and machine learning approaches. Overview & Key Details Designation Computational Postdoctoral Researcher Research Area Plant Regulatory Genomics, Computatio … The VIB-UGent Center for Plant Systems Biology invites applications for a Computational Postdoctoral Researcher position within the Klaas Vandepoele Lab. … This role focuses on exploring plant gene regulation and deciphering the cis-regulatory code in crops using advanced computational biology and machine learning approaches. … Overview & Key Details Designation Computational Postdoctoral Researcher Research Area Plant Regulatory Genomics, Computational Biology, Machine Learning Institution VIB-UGent Center for Plant Systems Biology (Klaas Vandepoele Lab) Location Technologiepark, 9052 Ghent, Belgium Number of Positions 1 Contract Duration",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Belgium",
+   "kw_score": 89,
+   "matched": [
+    "computational biology",
+    "genomics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 89,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "431c7be2ce93",
    "title": "Postdoctoral Fellow – Computational Biology & Machine Learning, USA",
    "url": "https://researchersjob.com/postdoctoral-fellow-computational-biology-5/",
@@ -6387,10 +6626,39 @@
    "details": "← Positions Postdoctoral Research Fellow - Computational Biologist - Gillani Lab Dana-Farber Cancer Institute (DFCI) · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Dana-Farber Cancer Institute seeks a Postdoctoral Computational Biologist in the Gillani Lab in Compu … ← Positions Postdoctoral Research Fellow - Computational Biologist - Gillani Lab Dana-Farber Cancer Institute (DFCI) · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Dana-Farber Cancer Institute seeks a Postdoctoral Computational Biologist in the Gillani Lab in Computational Pediatric Cancer Research. … $72,000 - $76,385 Research topics Bioinformatics Oncology Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "f54896a38335",
+   "title": "Postdoctoral Fellow - Asthma Research Center Mass General Brigham · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/1834d43a-a9d0-4066-9d94-585a30face49",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 80,
+   "matched": [
+    "bioinformatic",
+    "multi-omics",
+    "precision medicine"
+   ],
+   "check_advt": false,
+   "score": 80,
+   "details": "← Positions Postdoctoral Fellow - Asthma Research Center Mass General Brigham · 🇺🇸 United States Medicine Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Asthma Research Center (ARC) in the Division of Pulmonary and Critical Care Medicine at Brigham and Women’s Hospital is looking for … ← Positions Postdoctoral Fellow - Asthma Research Center Mass General Brigham · 🇺🇸 United States Medicine Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Asthma Research Center (ARC) in the Division of Pulmonary and Critical Care Medicine at Brigham and Women’s Hospital is looking for an exceptional postdoctoral fellow to advance research in asthma precision medicine, with a focus on bioinformatics and multi-omics, under the supervision of ARC Director Dr. … The fellow will work on one of seve … Full description on the original postin",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "1d73f6f42c3e",
@@ -6976,7 +7244,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e0dc70c35e1e",
@@ -7148,7 +7416,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "8cd1729bba20",
@@ -7767,6 +8035,65 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
+   "new": false
+  },
+  {
+   "id": "941f5270dc60",
+   "title": "Research Scientist II – Biology of Adversity Project at Broad Institute, USA",
+   "url": "https://researchersjob.com/research-scientist-ii-biology/",
+   "context": "The Broad Institute invites applications for the position of Research Scientist II within the Biology of Adversity Project (BAP). This position will lead the generation of single-cell multi-omics and spatial transcriptomics datasets, as well as the onboarding and evaluation of cutting-edge genomic technologies aimed at discovering molecular mechanisms underlying life adversity. Field Details Designation Research […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-03",
+   "deadline": null,
+   "details": "The Broad Institute invites applications for the position of Research Scientist II within the Biology of Adversity Project (BAP). This position will lead the generation of single-cell multi-omics and spatial transcriptomics datasets, as well as the onboarding and evaluation of cutting-edge genomic technologies aimed at discovering molecular mechanisms underlying life adversity. Field Details Designation Research Scientist II Organization Broad In … This position will lead the generation of single-cell multi-omics and spatial transcriptomics datasets, as well as the onboarding and evaluation of cutting-edge genomic technologies aimed at discovering molecular mechanisms underlying life adversity. … Field Details Designation Research Scientist II Organization Broad Institute of MIT and Harvard Research Area Molecular Biology, Single-Cell Multi-Omics, Spatial Transcriptomics Location Cambridge, Massachusetts, United States (On-Site) Salary / Pay Range $100,000.00 – $140,000.00 / year Employment Type Full-time Reference Number 45315 Last Date to Apply Open until filled Designation Researc",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 59,
+   "matched": [
+    "genomic",
+    "multi-omics",
+    "single-cell",
+    "spatial transcriptomics"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "d8e6df3072a7",
+   "title": "Advertisement for the post of Research Associate-I (No. of Posts: One) in a DBT funded project at IIT Hyderabad.",
+   "url": "https://iith.ac.in/assets/files/careers/staff/Research Associate-I-26112026.pdf",
+   "context": "Start Date: 25-11-2026 | Advertisement: Advertisement for the post of Research Associate-I (No. of Posts: One) in a DBT funded project at IIT Hyderabad. | End Date: 04-12-2026",
+   "source_id": "iit-hyderabad",
+   "source_name": "IIT Hyderabad",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 59,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "details": "      Date: 25.11.2026  \n                        \nSubject: Advertisement for the post of Research Associate-I (No. of Posts: One)  \nApplications are invited from Indian nationals with excellent academic and research backgrounds for the post \nof Research Associate-I in a DBT funded project. Details are given below:  \n  \nName of the Post  Research Associate-I \nNo. of Posts  One  \nProject Title    Identifying novel genetic variants and drug targets  … Remuneration  INR 58,000/- + 27% HRA   \nRequired Qualifications    PhD (awarded or thesis submitted) in Bioinformatics/Computational Biology/Computer \nScience/Mathematics/Statistics \nEssential/Desired \nExperience  \nCandidates with prior experience in the following areas will be given preference. … • Experience in analyzing high volume of multi-omics data \n• Experience in developing AI/ML algorithms for analyzing multi-omics data \n• Experience in handling clinical records/EHR data \n• Development of bioinformatics tools/databases/web-applications \nAge Limit  Not more than 35 years as on the last day of application, relaxations for SC/ST/OBC ",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
    "new": true
   },
   {
@@ -7821,7 +8148,7 @@
    "details": "← Positions Open Positions Dartmouth College · 🇺🇸 United States Bioinformatics Microbiology Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position We are looking for postdocs in the areas of computational immunology, computational microbiology, or algorithm and data structure development. Specifically in the a … ← Positions Open Positions Dartmouth College · 🇺🇸 United States Bioinformatics Microbiology Biology ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
    "new": false
@@ -8314,6 +8641,33 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "cfe4f6652b25",
+   "title": "Postdoctoral Scientist - Zhang Lab Howard Hughes Medical Institute · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/1c7bf6fa-ee4f-4f77-9b75-bc659eecef40",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 54,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 54,
+   "details": "← Positions Postdoctoral Scientist - Zhang Lab Howard Hughes Medical Institute · 🇺🇸 United States Biology Medicine Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Primary Work Address: One Shields Avenue, Davis, CA, 95616 Current HHMI Employees, click here to apply via your Workday account. The H … ← Positions Postdoctoral Scientist - Zhang Lab Howard Hughes Medical Institute · 🇺🇸 United States Biology Medicine Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … As a biomedical research organization and philanthropy, HHMI supports a vibrant community of academic researchers, educators, students, and profession … Full description on the original posting ↗ Research topics Bioinformatics Stem Cells Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "f47cd4f01d34",
@@ -9632,7 +9986,7 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "5a6c9b42e6e9",
