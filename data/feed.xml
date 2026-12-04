@@ -2,7 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-04T03:35:42Z</updated>
+  <updated>2026-12-04T21:13:51Z</updated>
+  <entry>
+    <title>'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position.</title>
+    <link href="https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/"/>
+    <id>urn:jobwatch:d9e2ce8cf1ab</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[permanent] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-03 · score 64</summary>
+  </entry>
+  <entry>
+    <title>Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatici</title>
+    <link href="https://www.academictransfer.com/en/jobs/366129/researcher-microbiome-bioinformatician/"/>
+    <id>urn:jobwatch:1049f1c1f94e</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[other] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-04 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow / Senior Research Fellow in Translational Genomic Informatics</title>
+    <link href="https://www.jobs.ac.uk/job/DTW143/research-fellow-senior-research-fellow-in-translational-genomic-informatics"/>
+    <id>urn:jobwatch:83ca7dbed8ba</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[junior] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-22 · score 74</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow / Senior Research Fellow in Translational Genomic Informatics</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418319/research-fellow-senior-research-fellow-in-translational-genomic-informatics/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:e73846b4fcf5</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[junior] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-22 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485411"/>
+    <id>urn:jobwatch:011bfbc180b3</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2028-04-24 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Senior Lecturer in Medical Bioinformatics with a Specialization in Computational Biology (PA2026/1947)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:943434/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:a3ffdcf9db55</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 70</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in AI Driven Microscopy and Single Cell Genomics in the Korbel Lab</title>
+    <link href="https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Heidelberg/Postdoc-in-AI-Driven-Microscopy-and-Single-Cell-Genomics-in-the-Korbel-Lab_JR4934"/>
+    <id>urn:jobwatch:5817bc95b0e1</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] EMBL (incl. EMBL-EBI) · Germany · Deadline: see advert · score 70</summary>
+  </entry>
   <entry>
     <title>Post-doctoral Fellow in the Department of Microbiology, School of Clinical Medicine</title>
     <link href="https://www.timeshighereducation.com/unijobs/listing/418304/post-doctoral-fellow-in-the-department-of-microbiology-school-of-clinical-medicine/?LinkSource=PremiumListing"/>
@@ -37,20 +86,6 @@
     <id>urn:jobwatch:cbeab27cc3d9</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 45</summary>
-  </entry>
-  <entry>
-    <title>IIT Hyderabad Research Associate-I Job 2026 | PhD Bioinformatics / Computational Biology | DBT ALS Genomics Project | Apply by 4 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iit-hyderabad-research-associate-i-job-2026/"/>
-    <id>urn:jobwatch:b836f49d1f68</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-04 · score 70</summary>
-  </entry>
-  <entry>
-    <title>IIT Hyderabad Recruitment 2026: Research Associate-I in DBT-Funded Project, India</title>
-    <link href="https://researchersjob.com/iit-hyderabad-recruitment-2026-research-associate-2/"/>
-    <id>urn:jobwatch:0c241f2ba829</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-12-04 · score 67</summary>
   </entry>
   <entry>
     <title>Postdoc in Computational Biology at BRIGHT Biofoundry – DTU</title>
@@ -515,13 +550,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
   </entry>
   <entry>
-    <title>Gujarat Biotechnology University Project Associate-I Job 2026 | M.Sc Bioinformatics, Genetics, Biotech, DBT Pharmacogenomics Project</title>
-    <link href="https://www.biotecnika.org/2026/11/gujarat-biotechnology-university-jobs-2026/"/>
-    <id>urn:jobwatch:09cdb42f6e60</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-04 · score 79</summary>
-  </entry>
-  <entry>
     <title>Assistant, Associate &amp; Full Professor — Biochemical Engineering, Biotechnology &amp; Biological Sciences (Rolling Advt. AP-2 / PROF-2)</title>
     <link href="https://zoombio.org/jobs/assistant-associate-and-full-professor-biochemical-engineering-biotechnology-and-iitdbio"/>
     <id>urn:jobwatch:3fd7eb92318a</id>
@@ -844,13 +872,6 @@
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 100</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Research Associate The University of Edinburgh · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/ccd1019b-2180-43d9-9ce2-d19f15daa33a"/>
-    <id>urn:jobwatch:4a211ac78638</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-04 · score 69</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Fellow - Findlay Lab The Francis Crick Institute · United Kingdom ·</title>
     <link href="https://www.openpostdoc.org/position/12d71c5f-375f-4257-acac-4c931fb26877"/>
     <id>urn:jobwatch:c9506c6691ef</id>
@@ -905,13 +926,6 @@
     <id>urn:jobwatch:67482d8d1bd4</id>
     <updated>2026-11-21T00:00:00Z</updated>
     <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 69</summary>
-  </entry>
-  <entry>
-    <title>Translational Multiomics data analyst graduate in mathematichs+máster (Noviembre extra 9)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481869"/>
-    <id>urn:jobwatch:8da4f7ca58ce</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[other] EURAXESS (EU-wide) · Europe · Deadline 2026-12-04 · score 40</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher (m/f/d) Bioinformatics – Institute for Cardiogenetics</title>
@@ -1038,19 +1052,5 @@
     <id>urn:jobwatch:af1fcaf62541</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <summary>[postdoc] Nature Careers · International · Deadline 2027-02-15 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Dr. A Ramesh Kumar, Scientist-F, CSIR-NEERI, Presents India’s National Implementation Plan and Legacy POPs Inventory Update at the India-Norway Dialogue</title>
-    <link href="https://www.neeri.res.in/file_homes/dr-ramesh-kumar-csir-neeri-india-norway-dialogue-delhi-2026.pdf"/>
-    <id>urn:jobwatch:fb546b815b7f</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>16 October 2026 AI in Biology Postdoctoral Fellowship Program -- International Centre for Theoretical Sciences (ICTS), in collaboration with NCBS, Bangalore, is pleased to invite applications for the AI in Biology Postdoctoral Fellowship Program as part of CAL</title>
-    <link href="https://www.icts.res.in/opportunities/ltvsp-2027"/>
-    <id>urn:jobwatch:e6809bf76cdf</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <summary>[postdoc] ICTS-TIFR Bengaluru (incl. AI in Biology postdocs) · India · Deadline: see advert · score 40</summary>
   </entry>
 </feed>

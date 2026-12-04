@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-04 09:05
+## Live stats · updated 2026-12-05 02:43
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **411** |
-| 🏛️ Permanent posts — India | **87** |
-| 🔬 Postdocs / fellowships — India | **25** |
-| ✈️ Postdocs / fellowships — abroad | **195** |
-| 🌍 Permanent / faculty — abroad | **42** |
-| ⏰ Closing within 14 days | **77** |
-| 🆕 New this run | **5** |
-| 📡 Sources working | **165 / 209** |
+| 🎯 Open matches | **398** |
+| 🏛️ Permanent posts — India | **86** |
+| 🔬 Postdocs / fellowships — India | **22** |
+| ✈️ Postdocs / fellowships — abroad | **188** |
+| 🌍 Permanent / faculty — abroad | **43** |
+| ⏰ Closing within 14 days | **65** |
+| 🆕 New this run | **7** |
+| 📡 Sources working | **167 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [AGC - Postdoctoral Fellow on Bioinformatics/Microbial Genomics](https://www.timeshighereducation.com/unijobs/listing/417348/agc-postdoctoral-fellow-on-bioinformatics-microbial-genomics/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
-| 🔴 **0d** | [Postdoctoral Researcher in Molecular Aging and Somatic Mutations](https://euraxess.ec.europa.eu/jobs/480571) | postdoc | Sweden | 2026-12-04 |
-| 🔴 **0d** | [Research Fellow in Genetic Epidemiology](https://www.timeshighereducation.com/unijobs/listing/417486/research-fellow-in-genetic-epidemiology/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2026-12-04 |
-| 🔴 **0d** | [Gujarat Biotechnology University Project Associate-I Job 2026 / M.Sc Bioinformatics, Genet](https://www.biotecnika.org/2026/11/gujarat-biotechnology-university-jobs-2026/) | project | India | 2026-12-04 |
-| 🔴 **0d** | [Postdoctoral researcher on the project "The role of kynurenine metabolism in immune-mediat](https://euraxess.ec.europa.eu/jobs/478036) | postdoc | Europe | 2026-12-04 |
-| 🔴 **0d** | [COLCOM - Postdoctoral Fellow Position in Omics and Soil Microbiome Research](https://www.timeshighereducation.com/unijobs/listing/417343/colcom-postdoctoral-fellow-position-in-omics-and-soil-microbiome-research/?LinkSource=PremiumListing) | postdoc | International | 2026-12-04 |
-| 🔴 **0d** | [IIT Hyderabad Research Associate-I Job 2026 / PhD Bioinformatics / Computational Biology /](https://www.biotecnika.org/2026/12/iit-hyderabad-research-associate-i-job-2026/) | postdoc | India | 2026-12-04 |
-| 🔴 **0d** | [Postdoctoral Research Associate The University of Edinburgh · United Kingdom ·](https://www.openpostdoc.org/position/ccd1019b-2180-43d9-9ce2-d19f15daa33a) | postdoc | United Kingdom | 2026-12-04 |
-| 🔴 **0d** | [IIT Hyderabad Recruitment 2026: Research Associate-I in DBT-Funded Project, India](https://researchersjob.com/iit-hyderabad-recruitment-2026-research-associate-2/) | postdoc | India | 2026-12-04 |
-| 🔴 **0d** | [Senior Postdoctoral Researcher in Parkinson’s Disease Biomarkers and α-Synuclein Seeding U](https://www.openpostdoc.org/position/745f6a34-36cf-49f0-a1ef-2e8810ada1e6) | postdoc | International | 2026-12-04 |
-| 🔴 **0d** | [Postdoctoral Research Fellow (Bioinformatics & Research Software Engineering) The Universi](https://www.openpostdoc.org/position/1cd8a125-0259-4164-abe2-2b47c166e3b8) | postdoc | International | 2026-12-04 |
-| 🔴 **0d** | [Postdoctoral Research Fellow (Metabolism & Multi-omics Integration) The University of Quee](https://www.openpostdoc.org/position/2933895b-1b19-4a1a-b858-2357b1ca2f0d) | postdoc | International | 2026-12-04 |
-| 🔴 **0d** | [Translational Multiomics data analyst graduate in mathematichs+máster (Noviembre extra 9)](https://euraxess.ec.europa.eu/jobs/481869) | other | Europe | 2026-12-04 |
-| 🔴 **2d** | [CBS - Postdoctoral Position, Artificial Intelligence Applied to Multi-Omics Data Integrati](https://www.timeshighereducation.com/unijobs/listing/417403/cbs-postdoctoral-position-artificial-intelligence-applied-to-multi-omics-data-integration/?LinkSource=PremiumListing) | postdoc | International | 2026-12-06 |
-| 🔴 **2d** | [Academic & Research](https://www.jobs.ac.uk/job/DTN904/research-fellow-bioinformatics-and-data-sciences) | postdoc | United Kingdom | 2026-12-06 |
+| 🔴 **1d** | [CBS - Postdoctoral Position, Artificial Intelligence Applied to Multi-Omics Data Integrati](https://www.timeshighereducation.com/unijobs/listing/417403/cbs-postdoctoral-position-artificial-intelligence-applied-to-multi-omics-data-integration/?LinkSource=PremiumListing) | postdoc | International | 2026-12-06 |
+| 🔴 **1d** | [Academic & Research](https://www.jobs.ac.uk/job/DTN904/research-fellow-bioinformatics-and-data-sciences) | postdoc | United Kingdom | 2026-12-06 |
+| 🔴 **1d** | [Research Fellow University of Birmingham · United Kingdom ·](https://www.openpostdoc.org/position/186c7092-308d-4e05-bb9e-9eeb24471e61) | postdoc | United Kingdom | 2026-12-06 |
+| 🔴 **1d** | [Group Leader - Food-Microbiome Modelling and Host-Microbe Interactions](https://www.jobs.ac.uk/job/DTJ665/group-leader-food-microbiome-modelling-and-host-microbe-interactions) | permanent | United Kingdom | 2026-12-06 |
+| 🔴 **1d** | [Senior Computational Biologist - AI & Rare Disease Digital Twins](https://www.jobs.ac.uk/job/DTQ538/senior-computational-biologist-ai-and-rare-disease-digital-twins) | other | United Kingdom | 2026-12-06 |
+| 🔴 **1d** | [Advertisement (English) ( 702.00 KB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791381461_eoimrhrus.pdf) | permanent | India | 2026-12-06 |
+| 🔴 **1d** | [Advertisement (Hindi) ( 870.93 KB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791867744_expressionofinterestpdf.pdf) | permanent | India | 2026-12-06 |
+| 🔴 **1d** | [Invitation for Expression of Interest for tenure-based deployment of regular DHR/ICMR Medi](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791805428_39mrhrusinstatesuts.pdf) | permanent | India | 2026-12-06 |
+| 🔴 **1d** | [Last date extended ( 375.33 KB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1794134886_document.pdf) | permanent | India | 2026-12-06 |
+| 🔴 **2d** | [Postdoctoral Researcher Positions in Coastal Marine Science](https://www.timeshighereducation.com/unijobs/listing/417288/postdoctoral-researcher-positions-in-coastal-marine-science/?LinkSource=PremiumListing) | postdoc | Finland | 2026-12-07 |
+| 🔴 **2d** | [Research Associate (Fixed Term)](https://www.jobs.ac.uk/job/DTU611/research-associate-fixed-term) | postdoc | United Kingdom | 2026-12-07 |
+| 🔴 **2d** | [Doctoral Researchers in Coastal Biodiversity and Carbon Cycling](https://www.timeshighereducation.com/unijobs/listing/417289/doctoral-researchers-in-coastal-biodiversity-and-carbon-cycling/?LinkSource=PremiumListing) | postdoc | Finland | 2026-12-07 |
+| 🔴 **2d** | [Regular Faculty Positions at Islamic University of Science & Technology, India](https://researchersjob.com/faculty-positions-at-islamic-university/) | permanent | India | 2026-12-07 |
+| 🔴 **2d** | [Postdoctoral Research Associate in Spatial Transcriptomics](https://www.jobs.ac.uk/job/DTO894/postdoctoral-research-associate-in-spatial-transcriptomics) | postdoc | United Kingdom | 2026-12-07 |
+| 🔴 **2d** | [Postdoctoral Research Associate in Spatial Transcriptomics Queen Mary University of London](https://www.openpostdoc.org/position/823dc6b0-31d6-4d05-abd4-d873994d53f2) | postdoc | United Kingdom | 2026-12-07 |
 <!-- STATS:END -->
 
 ---
