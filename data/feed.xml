@@ -2,7 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-03T15:20:00Z</updated>
+  <updated>2026-12-04T03:35:42Z</updated>
+  <entry>
+    <title>Post-doctoral Fellow in the Department of Microbiology, School of Clinical Medicine</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418304/post-doctoral-fellow-in-the-department-of-microbiology-school-of-clinical-medicine/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:a08d082e306c</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2027-01-08 · score 100</summary>
+  </entry>
+  <entry>
+    <title>ICMR-NICHR Bioinformatician Recruitment | Project Technical Support-III &amp; Project Research Scientist-I (NGS &amp; Nanopore) in New Delhi</title>
+    <link href="https://www.biotecnika.org/2026/12/icmr-bioinformatician-recruitment-new-delhi-ngs-ont-jobs/"/>
+    <id>urn:jobwatch:257e433a9a02</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 70</summary>
+  </entry>
+  <entry>
+    <title>PhD Positions at MAHE Manipal 2026 | Gut Microbiome &amp; Human Genetics (IBD) Research – Life Sciences, Microbiology &amp; Biotech Apply</title>
+    <link href="https://www.biotecnika.org/2026/12/phd-positions-at-mahe-manipal-2026/"/>
+    <id>urn:jobwatch:1484ccb118fb</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>[phd] Biotecnika (life-science job news) · India · Deadline: see advert · score 69</summary>
+  </entry>
+  <entry>
+    <title>Freshers Genome Analyst at MEDGENOME | Apply Now</title>
+    <link href="https://www.biotecnika.org/2026/12/medgenome-genome-analyst-job-bengaluru/"/>
+    <id>urn:jobwatch:54ed96531a06</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 53</summary>
+  </entry>
+  <entry>
+    <title>Bharathiar University ICMR Project Research Scientist-I Job | M.Sc Biotechnology, Biochemistry &amp; Genetics – CAR-T Cell Immunotherapy, Rs 56,000 pm</title>
+    <link href="https://www.biotecnika.org/2026/12/bharathiar-university-icmr-project-research-scientist-job-2026/"/>
+    <id>urn:jobwatch:cbeab27cc3d9</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 45</summary>
+  </entry>
   <entry>
     <title>IIT Hyderabad Research Associate-I Job 2026 | PhD Bioinformatics / Computational Biology | DBT ALS Genomics Project | Apply by 4 Dec</title>
     <link href="https://www.biotecnika.org/2026/12/iit-hyderabad-research-associate-i-job-2026/"/>
@@ -550,13 +585,6 @@
     <summary>[permanent] ACTREC Navi Mumbai · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Scholar - Computational Multi-Omics, Translational Oncology &amp; Liquid Biopsy University of Alberta · Edmonton ·</title>
-    <link href="https://www.openpostdoc.org/position/54d86aa6-81f7-47f2-9db7-9e8d45be7c61"/>
-    <id>urn:jobwatch:05c5c9f872c2</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2026-12-03 · score 65</summary>
-  </entry>
-  <entry>
     <title>Senior Bioinformatician</title>
     <link href="https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing"/>
     <id>urn:jobwatch:830a63f9c66c</id>
@@ -746,13 +774,6 @@
     <summary>[permanent] CSIR-CCMB Hyderabad · India · Deadline: see advert · score 50</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Researcher in Molecular Biology at CRG, Barcelona, Spain</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-in-molecular-biology-at-crg/"/>
-    <id>urn:jobwatch:b84ff3960916</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Spain · Deadline 2026-12-03 · score 50</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Researcher Positions in Coastal Marine Science</title>
     <link href="https://www.timeshighereducation.com/unijobs/listing/417288/postdoctoral-researcher-positions-in-coastal-marine-science/?LinkSource=PremiumListing"/>
     <id>urn:jobwatch:2e848b15fbd9</id>
@@ -821,13 +842,6 @@
     <id>urn:jobwatch:d4d1caf80a9d</id>
     <updated>2026-11-22T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 100</summary>
-  </entry>
-  <entry>
-    <title>Lecturer in Artificial Intelligence</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/482072"/>
-    <id>urn:jobwatch:aa2238434960</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Netherlands · Deadline 2026-12-03 · score 45</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Associate The University of Edinburgh · United Kingdom ·</title>
@@ -1012,13 +1026,6 @@
     <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline: see advert · score 54</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Research Fellow (Bioinformatics &amp; Research Software Engineering)</title>
-    <link href="https://www.nature.com/naturecareers/job/12866371/postdoctoral-research-fellow-bioinformatics-and-research-software-engineering-/"/>
-    <id>urn:jobwatch:a5af6012a2dd</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <summary>[postdoc] Nature Careers · International · Deadline 2026-12-03 · score 69</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Fellow in Computational Oncology and Multi-Omics Research</title>
     <link href="https://www.timeshighereducation.com/unijobs/listing/417794/postdoctoral-fellow-in-computational-oncology-and-multi-omics-research/?LinkSource=PremiumListing"/>
     <id>urn:jobwatch:2cd8d620ca34</id>
@@ -1045,12 +1052,5 @@
     <id>urn:jobwatch:e6809bf76cdf</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <summary>[postdoc] ICTS-TIFR Bengaluru (incl. AI in Biology postdocs) · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Data scientist (Postdoc) for the department of Biological Oceanography Leibniz Institute for Baltic Sea Research (IOW), Warnemünde</title>
-    <link href="https://www.leibniz-gemeinschaft.de/en/careers/jobs/detail/job/show/Job/data-scientist-postdoc-for-the-department-of-biological-oceanography"/>
-    <id>urn:jobwatch:f0b2b51d7087</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <summary>[postdoc] Leibniz Association · Germany · Deadline 2026-12-09 · score 44</summary>
   </entry>
 </feed>

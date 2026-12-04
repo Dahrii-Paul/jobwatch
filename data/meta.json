@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:50+05:30",
+ "updated": "2026-12-04T09:05+05:30",
  "repo": "Dahrii-Paul/jobwatch",
  "match_threshold": 40,
  "include_categories": [
@@ -9,16 +9,16 @@
   "project"
  ],
  "counts": {
-  "total_indexed": 3924,
-  "open_matches": 422,
-  "urgent": 78,
-  "new_this_run": 12,
+  "total_indexed": 3949,
+  "open_matches": 411,
+  "urgent": 77,
+  "new_this_run": 5,
   "saved": 0,
-  "permanent_india": 91,
+  "permanent_india": 87,
   "postdoc_india": 25,
-  "postdoc_abroad": 199,
-  "permanent_abroad": 45,
-  "sources_ok": 164,
+  "postdoc_abroad": 195,
+  "permanent_abroad": 42,
+  "sources_ok": 165,
   "sources_total": 209
  }
 }
