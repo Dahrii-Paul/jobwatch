@@ -2,7 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-04T21:13:51Z</updated>
+  <updated>2026-12-05T11:11:38Z</updated>
+  <entry>
+    <title>Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485505"/>
+    <id>urn:jobwatch:6f62ed3653df</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-11 · score 47</summary>
+  </entry>
+  <entry>
+    <title>St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment | Biotech, Biochemistry, Microbiology PhDs Apply by 15 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/st-xaviers-college-scientist-recruitment-2026/"/>
+    <id>urn:jobwatch:5442b5139b54</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 53</summary>
+  </entry>
+  <entry>
+    <title>Computational Biology Research Software Engineer</title>
+    <link href="https://www.jobs.ac.uk/job/DTW275/computational-biology-research-software-engineer"/>
+    <id>urn:jobwatch:aea5aab53c39</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[permanent] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-18 · score 73</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tampere University, Finland</title>
+    <link href="https://researchersjob.com/postdoctoral-research-fellow-in-ai-2/"/>
+    <id>urn:jobwatch:cd03e3cb3cf5</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Finland · Deadline 2026-12-22 · score 63</summary>
+  </entry>
+  <entry>
+    <title>TMC HBCH&amp;RC Muzaffarpur Project Research Scientist-I (Non-Medical) Walk-in 28 Dec 2026 | M.Sc Life Sciences, Rs 61,040</title>
+    <link href="https://www.biotecnika.org/2026/12/tmc-muzaffarpur-project-research-scientist-jobs-2026/"/>
+    <id>urn:jobwatch:d8a2068122aa</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-26 · score 65</summary>
+  </entry>
   <entry>
     <title>'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position.</title>
     <link href="https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/"/>
@@ -11,11 +46,32 @@
     <summary>[permanent] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-03 · score 64</summary>
   </entry>
   <entry>
+    <title>'Data Scientist / Research Software Developer’</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485496"/>
+    <id>urn:jobwatch:a7222a8f6fdc</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-03 · score 54</summary>
+  </entry>
+  <entry>
     <title>Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatici</title>
     <link href="https://www.academictransfer.com/en/jobs/366129/researcher-microbiome-bioinformatician/"/>
     <id>urn:jobwatch:1049f1c1f94e</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>[other] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-04 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Researcher Microbiome Bioinformatician</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485502"/>
+    <id>urn:jobwatch:b9ccd1b0ed41</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[other] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Fellow in Statistical Genomics and Multiomics at Wellcome Sanger Institute, UK</title>
+    <link href="https://researchersjob.com/postdoctoral-fellow-in-statistical-genomics/"/>
+    <id>urn:jobwatch:f2f30b232588</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-10 · score 100</summary>
   </entry>
   <entry>
     <title>Research Fellow / Senior Research Fellow in Translational Genomic Informatics</title>
@@ -30,6 +86,13 @@
     <id>urn:jobwatch:e73846b4fcf5</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>[junior] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-22 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral position in high-throughput single-molecule biophysics</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485499"/>
+    <id>urn:jobwatch:c967b162d524</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 49</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher</title>
@@ -989,68 +1052,5 @@
     <id>urn:jobwatch:ccaa435741ad</id>
     <updated>2026-11-20T00:00:00Z</updated>
     <summary>[permanent] CSIR-CCMB Hyderabad · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Indian Scientist Professor Shekhar C. Mande Joins Elite UN Panel On Sustainable Development</title>
-    <link href="https://www.ndtv.com/india-news/indian-scientist-shekhar-mande-joins-elite-un-panel-on-sustainable-development-12350882"/>
-    <id>urn:jobwatch:497900c760e6</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[permanent] INSA · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply</title>
-    <link href="https://www.biotecnika.org/2026/11/icrisat-research-associate-job-pigeonpea-genomics/"/>
-    <id>urn:jobwatch:cf9260ea09f7</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-12 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1</title>
-    <link href="https://www.nature.com/naturecareers/job/12866917/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:902743324ca7</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · International · Deadline 2027-02-16 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Scholar -Translational Proteomics University of Alberta · Edmonton ·</title>
-    <link href="https://www.openpostdoc.org/position/55748fdf-6703-4657-a982-81215b67a1f1"/>
-    <id>urn:jobwatch:14b88bd1437b</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-02-24 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in Statistical Genetics for Plant Breeding at Aarhus University, Denmark</title>
-    <link href="https://researchersjob.com/postdoc-in-statistical-genetics-for-plant-breeding/"/>
-    <id>urn:jobwatch:2bd315a9059b</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Denmark · Deadline 2027-03-01 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow (Proteomics for PRECISE-SG100K) National University of Singapore · Singapore ·</title>
-    <link href="https://www.openpostdoc.org/position/6a2c936b-9f9e-4ff1-a986-91f705ae31e8"/>
-    <id>urn:jobwatch:593ca6e63a9a</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Singapore · Deadline 2027-12-31 · score 65</summary>
-  </entry>
-  <entry>
-    <title>NIPGR Delhi Research Associate-I Walk-In 25 Nov – PhD Life Sciences, Rs 58,000</title>
-    <link href="https://www.biotecnika.org/2026/11/nipgr-research-associate-walk-in-2026/"/>
-    <id>urn:jobwatch:6f19bb6a8d6c</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline: see advert · score 54</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow in Computational Oncology and Multi-Omics Research</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/417794/postdoctoral-fellow-in-computational-oncology-and-multi-omics-research/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:2cd8d620ca34</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2027-01-31 · score 73</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow</title>
-    <link href="https://www.nature.com/naturecareers/job/12866872/postdoctoral-research-fellow/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:af1fcaf62541</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <summary>[postdoc] Nature Careers · International · Deadline 2027-02-15 · score 80</summary>
   </entry>
 </feed>
