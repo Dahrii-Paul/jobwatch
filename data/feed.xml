@@ -2,13 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-05T20:56:44Z</updated>
+  <updated>2026-12-06T10:54:33Z</updated>
+  <entry>
+    <title>Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere University, Finland</title>
+    <link href="https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/"/>
+    <id>urn:jobwatch:26aa6fb8607e</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Finland · Deadline 2026-12-22 · score 54</summary>
+  </entry>
+  <entry>
+    <title>Senior Bioinformatics Research Scientist</title>
+    <link href="https://www.nature.com/naturecareers/job/12867509/senior-bioinformatics-research-scientist/"/>
+    <id>urn:jobwatch:55d285b1086f</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · International · Deadline 2027-02-04 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Computational Biology and Machine Learning</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485630"/>
+    <id>urn:jobwatch:81c03b29276d</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-12-05 · score 100</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Experimental Neurodegeneration</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485631"/>
+    <id>urn:jobwatch:55e58fe2592a</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-12-05 · score 50</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Researcher - Human Genetics, Proteomics, and Multi-Omics for Drug Target Discovery McGill University · Montreal · rolling</title>
     <link href="https://www.openpostdoc.org/position/247ce08b-b095-4c24-ad3a-7648b484ef23"/>
     <id>urn:jobwatch:bf032b8f1c7e</id>
     <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline: see advert · score 100</summary>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Canada · Deadline: see advert · score 100</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · United States · rolling</title>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:67482d8d1bd4</id>
     <updated>2026-11-21T00:00:00Z</updated>
     <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher (m/f/d) Bioinformatics – Institute for Cardiogenetics</title>
-    <link href="https://www.nature.com/naturecareers/job/12866942/postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics/"/>
-    <id>urn:jobwatch:1cc52128a132</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[postdoc] Nature Careers · International · Deadline 2026-12-11 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Advertisement (English) ( 526.44 KB) View</title>
-    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf"/>
-    <id>urn:jobwatch:92a8c8a23a65</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2026-12-31 · score 44</summary>
-  </entry>
-  <entry>
-    <title>University Lecturer in Integrative Physiology</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481770"/>
-    <id>urn:jobwatch:778c9d6ace79</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-07 · score 92</summary>
-  </entry>
-  <entry>
-    <title>University Lecturer in Developmental Biology</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481772"/>
-    <id>urn:jobwatch:35ab1991bbe0</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-07 · score 92</summary>
   </entry>
 </feed>
