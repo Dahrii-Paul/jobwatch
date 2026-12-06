@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-06T10:54:33Z</updated>
+  <updated>2026-12-06T20:57:49Z</updated>
+  <entry>
+    <title>Postdoctoral Fellowship in Statistical Genetics at University of Guelph and York University (CANSSI)</title>
+    <link href="https://researchersjob.com/postdoctoral-fellowship-in-statistical-genetics/"/>
+    <id>urn:jobwatch:1d03767fde73</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Canada · Deadline: see advert · score 88</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere University, Finland</title>
     <link href="https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/"/>
@@ -22,14 +29,14 @@
     <link href="https://euraxess.ec.europa.eu/jobs/485630"/>
     <id>urn:jobwatch:81c03b29276d</id>
     <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-12-05 · score 100</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Luxembourg · Deadline 2027-12-05 · score 100</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher in Experimental Neurodegeneration</title>
     <link href="https://euraxess.ec.europa.eu/jobs/485631"/>
     <id>urn:jobwatch:55e58fe2592a</id>
     <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-12-05 · score 50</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Luxembourg · Deadline 2027-12-05 · score 50</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher - Human Genetics, Proteomics, and Multi-Omics for Drug Target Discovery McGill University · Montreal · rolling</title>
@@ -786,13 +793,6 @@
     <id>urn:jobwatch:1eea2b8d5377</id>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>[permanent] ACTREC Navi Mumbai · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Group Leader - Food-Microbiome Modelling and Host-Microbe Interactions</title>
-    <link href="https://www.jobs.ac.uk/job/DTJ665/group-leader-food-microbiome-modelling-and-host-microbe-interactions"/>
-    <id>urn:jobwatch:27e4a4d725f4</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>[permanent] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-06 · score 77</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Associate in Plant Developmental Biology at Durham University, UK</title>
