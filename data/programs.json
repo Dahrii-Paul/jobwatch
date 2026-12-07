@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07T02:27+05:30",
+  "updated": "2026-12-07T17:37+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4055,
-   "open_matches": 403,
-   "urgent": 63,
-   "new_this_run": 1,
+   "total_indexed": 4091,
+   "open_matches": 417,
+   "urgent": 68,
+   "new_this_run": 14,
    "saved": 0,
-   "permanent_india": 80,
+   "permanent_india": 81,
    "postdoc_india": 22,
-   "postdoc_abroad": 196,
-   "permanent_abroad": 44,
-   "sources_ok": 163,
+   "postdoc_abroad": 204,
+   "permanent_abroad": 45,
+   "sources_ok": 166,
    "sources_total": 209
   }
  },
@@ -134,8 +134,7 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-07",
-   "ok": false,
-   "error": "RetryError"
+   "ok": true
   },
   {
    "id": "ugc-dsk",
