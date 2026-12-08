@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-08 08:07
+## Live stats · updated 2026-12-08 19:12
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **409** |
+| 🎯 Open matches | **412** |
 | 🏛️ Permanent posts — India | **80** |
 | 🔬 Postdocs / fellowships — India | **21** |
-| ✈️ Postdocs / fellowships — abroad | **199** |
-| 🌍 Permanent / faculty — abroad | **45** |
-| ⏰ Closing within 14 days | **69** |
-| 🆕 New this run | **1** |
-| 📡 Sources working | **164 / 209** |
+| ✈️ Postdocs / fellowships — abroad | **201** |
+| 🌍 Permanent / faculty — abroad | **46** |
+| ⏰ Closing within 14 days | **70** |
+| 🆕 New this run | **2** |
+| 📡 Sources working | **162 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -37,7 +37,7 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **1d** | [Postdoctoral Fellow - Phoebe Lin Lab Cleveland Clinic Lerner Research Institute · United S](https://www.openpostdoc.org/position/75780612-b4b3-469d-ab6a-bd3149051ace) | postdoc | United States | 2026-12-09 |
 | 🔴 **1d** | [Data scientist (Postdoc) for the department of Biological Oceanography Leibniz Institute f](https://www.leibniz-gemeinschaft.de/en/careers/jobs/detail/job/show/Job/data-scientist-postdoc-for-the-department-of-biological-oceanography) | postdoc | Germany | 2026-12-09 |
 | 🔴 **1d** | [Postdoctoral Research Associate in Plant Developmental Biology at Durham University, UK](https://researchersjob.com/postdoctoral-research-associate-in-plant/) | postdoc | United Kingdom | 2026-12-09 |
-| 🔴 **2d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/?LinkSource=PremiumListing) | permanent | International | 2026-12-10 |
+| 🔴 **1d** | [Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Be](https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647) | postdoc | International | 2026-12-09 |
 <!-- STATS:END -->
 
 ---

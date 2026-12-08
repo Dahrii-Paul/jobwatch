@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-08T08:07+05:30",
+  "updated": "2026-12-08T19:12+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4121,
-   "open_matches": 409,
-   "urgent": 69,
-   "new_this_run": 1,
+   "total_indexed": 4179,
+   "open_matches": 412,
+   "urgent": 70,
+   "new_this_run": 2,
    "saved": 0,
    "permanent_india": 80,
    "postdoc_india": 21,
-   "postdoc_abroad": 199,
-   "permanent_abroad": 45,
-   "sources_ok": 164,
+   "postdoc_abroad": 201,
+   "permanent_abroad": 46,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -290,6 +290,35 @@
    "new": false
   },
   {
+   "id": "d4ac1676c84d",
+   "title": "Principal Research Fellow – Bioinformatics at UCL Cancer Institute, UK",
+   "url": "https://researchersjob.com/principal-research-fellow-bioinformatics/",
+   "context": "The UCL Cancer Institute is seeking an outstanding and highly motivated computational scientist to join the Cancer Evolution and Genome Instability Laboratory. This senior role is part of the TRACERx EVO programme, a major initiative investigating how cancers evolve and develop resistance to treatment. The successful candidate will join a vibrant, multidisciplinary research environment that […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-08",
+   "deadline": "2026-12-09",
+   "details": "The UCL Cancer Institute is seeking an outstanding and highly motivated computational scientist to join the Cancer Evolution and Genome Instability Laboratory. This senior role is part of the TRACERx EVO programme, a major initiative investigating how cancers evolve and develop resistance to treatment. The successful candidate will join a vibrant, multidisciplinary research environment that combines expertise in genomics, computational biology, a … The successful candidate will join a vibrant, multidisciplinary research environment that combines expertise in genomics, computational biology, and clinical oncology. … Job Summary Ref Number B02-11659 Department UCL Cancer Institute / School of Life & Medical Sciences Grade UCL Grade 9 Contract Type Fixed-term Working Pattern Full time / Hybrid Closing Date 09-Dec-2026 Designation Principal Research Fellow – Bioinformatics Research Area Cancer Evolution, Genome Instability, Bioinformatics, and Computational Biology. … A PhD in bioinformatics, computational biology, biology, genetics, statistics, computer science, mathematics, or a relate",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 82,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 82,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "3bf846bb1945",
    "title": "Post-doctoral Research Fellow, Center for Genomic Medicine Mass General Brigham · United States ·",
    "url": "https://www.openpostdoc.org/position/63708332-127f-4bf0-bb16-ca8583206fa7",
@@ -305,6 +334,31 @@
    "kw_score": 65,
    "matched": [
     "genomic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-08",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "098b31825a26",
+   "title": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647",
+   "context": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley · closes 2026-12-09",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2026-12-09",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 65,
+   "matched": [
+    "systems biology"
    ],
    "check_advt": false,
    "score": 65,
@@ -1017,31 +1071,6 @@
    "new": false
   },
   {
-   "id": "098b31825a26",
-   "title": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley ·",
-   "url": "https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647",
-   "context": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley · closes 2026-12-15",
-   "source_id": "openpostdoc",
-   "source_name": "OpenPostdoc — bioinformatics",
-   "published": null,
-   "deadline": "2026-12-15",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "International",
-   "kw_score": 65,
-   "matched": [
-    "systems biology"
-   ],
-   "check_advt": false,
-   "score": 65,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-12-08",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
    "id": "76888c9a9e99",
    "title": "Postdoctoral Fellowships in Vascular Biology at Karolinska Institutet, Sweden",
    "url": "https://researchersjob.com/postdoctoral-fellowships-in-vascular-biology/",
@@ -1536,11 +1565,11 @@
   },
   {
    "id": "ad564eb06881",
-   "title": "07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project",
+   "title": "Adv. 30/2026: Project Associate –I",
    "url": "https://rgcb.res.in/adv-2026-30",
-   "context": "07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project Last Date: 18-12-2026 Dr. Anish N P Apply Now",
-   "source_id": "rgcb",
-   "source_name": "BRIC-RGCB Thiruvananthapuram",
+   "context": "Details: Adv. 30/2026: Project Associate –I | iBRIC Institute: BRIC-Rajiv Gandhi Centre for Biotechnology | Published Date: 07-12-2026 | Last Date: 18-12-2026",
+   "source_id": "bric-work",
+   "source_name": "BRIC — work with us",
    "published": null,
    "deadline": "2026-12-18",
    "category": "project",
@@ -1900,7 +1929,7 @@
    "last_seen": "2026-12-08",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "06c90edc47aa",

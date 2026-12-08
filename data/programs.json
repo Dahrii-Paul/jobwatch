@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-08T08:07+05:30",
+  "updated": "2026-12-08T19:12+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4121,
-   "open_matches": 409,
-   "urgent": 69,
-   "new_this_run": 1,
+   "total_indexed": 4179,
+   "open_matches": 412,
+   "urgent": 70,
+   "new_this_run": 2,
    "saved": 0,
    "permanent_india": 80,
    "postdoc_india": 21,
-   "postdoc_abroad": 199,
-   "permanent_abroad": 45,
-   "sources_ok": 164,
+   "postdoc_abroad": 201,
+   "permanent_abroad": 46,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -91,10 +91,9 @@
    "name": "DST INSPIRE Faculty Fellowship",
    "region": "india",
    "url": "https://online-inspire.gov.in/",
-   "deadline": null,
-   "status": "closed",
+   "deadline": "2026-12-14",
+   "status": "open",
    "checked": "2026-12-08",
-   "last_deadline": "2026-12-07",
    "ok": true
   },
   {
@@ -135,7 +134,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-08",
-   "ok": true
+   "ok": false,
+   "error": "ConnectTimeout"
   },
   {
    "id": "ugc-dsk",
