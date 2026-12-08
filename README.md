@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-07 17:37
+## Live stats · updated 2026-12-08 08:07
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **417** |
-| 🏛️ Permanent posts — India | **81** |
-| 🔬 Postdocs / fellowships — India | **22** |
-| ✈️ Postdocs / fellowships — abroad | **204** |
+| 🎯 Open matches | **409** |
+| 🏛️ Permanent posts — India | **80** |
+| 🔬 Postdocs / fellowships — India | **21** |
+| ✈️ Postdocs / fellowships — abroad | **199** |
 | 🌍 Permanent / faculty — abroad | **45** |
-| ⏰ Closing within 14 days | **68** |
-| 🆕 New this run | **14** |
-| 📡 Sources working | **166 / 209** |
+| ⏰ Closing within 14 days | **69** |
+| 🆕 New this run | **1** |
+| 📡 Sources working | **164 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Postdoctoral Researcher Positions in Coastal Marine Science](https://www.timeshighereducation.com/unijobs/listing/417288/postdoctoral-researcher-positions-in-coastal-marine-science/?LinkSource=PremiumListing) | postdoc | Finland | 2026-12-07 |
-| 🔴 **0d** | [Research Associate (Fixed Term)](https://www.jobs.ac.uk/job/DTU611/research-associate-fixed-term) | postdoc | United Kingdom | 2026-12-07 |
-| 🔴 **0d** | [Doctoral Researchers in Coastal Biodiversity and Carbon Cycling](https://www.timeshighereducation.com/unijobs/listing/417289/doctoral-researchers-in-coastal-biodiversity-and-carbon-cycling/?LinkSource=PremiumListing) | postdoc | Finland | 2026-12-07 |
-| 🔴 **0d** | [Regular Faculty Positions at Islamic University of Science & Technology, India](https://researchersjob.com/faculty-positions-at-islamic-university/) | permanent | India | 2026-12-07 |
-| 🔴 **0d** | [Postdoctoral Research Associate in Spatial Transcriptomics](https://www.jobs.ac.uk/job/DTO894/postdoctoral-research-associate-in-spatial-transcriptomics) | postdoc | United Kingdom | 2026-12-07 |
-| 🔴 **0d** | [Postdoctoral Research Associate in Spatial Transcriptomics Queen Mary University of London](https://www.openpostdoc.org/position/823dc6b0-31d6-4d05-abd4-d873994d53f2) | postdoc | United Kingdom | 2026-12-07 |
-| 🔴 **1d** | [Postdoctoral Fellow - Findlay Lab The Francis Crick Institute · United Kingdom ·](https://www.openpostdoc.org/position/12d71c5f-375f-4257-acac-4c931fb26877) | postdoc | United Kingdom | 2026-12-08 |
-| 🔴 **1d** | [Postdoc in Computational Biology at BRIGHT Biofoundry – DTU](https://researchersjob.com/postdoc-in-computational-biology-7/) | postdoc | Denmark | 2026-12-08 |
-| 🔴 **1d** | [Research Associate (Fixed Term)](https://www.jobs.ac.uk/job/DTV440/research-associate-fixed-term) | postdoc | United Kingdom | 2026-12-08 |
-| 🔴 **1d** | [Postdoctoral researcher in aquatic microbial ecology and environmental genomics Swedish Un](https://www.openpostdoc.org/position/2fddd0d6-a648-4bc8-bded-f5f3eb04e7ba) | postdoc | Sweden | 2026-12-08 |
-| 🔴 **1d** | [Postdoctoral Fellow /Associate Scientist in Computational Biophysics](https://euraxess.ec.europa.eu/jobs/479349) | postdoc | Europe | 2026-12-08 |
-| 🔴 **1d** | [Advertisement (English) ( 1.50 MB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1793626822_directorsadvertisement_0001.pdf) | permanent | India | 2026-12-08 |
-| 🔴 **1d** | [Advertisement (Hindi) ( 646.73 KB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1794468216_notificationforthepostsofdirectorsaticmrinstitutes-hindi.pdf) | permanent | India | 2026-12-08 |
-| 🔴 **1d** | [Corrigendum (English)](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796024305_corrigendum_signed_last_date_extension.pdf) | permanent | India | 2026-12-08 |
-| 🔴 **1d** | [Corrigendum (Hindi)](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796108789_corrigendum_hindi_directorpost.pdf) | permanent | India | 2026-12-08 |
+| 🔴 **0d** | [Postdoctoral Fellow - Findlay Lab The Francis Crick Institute · United Kingdom ·](https://www.openpostdoc.org/position/12d71c5f-375f-4257-acac-4c931fb26877) | postdoc | United Kingdom | 2026-12-08 |
+| 🔴 **0d** | [Postdoc in Computational Biology at BRIGHT Biofoundry – DTU](https://researchersjob.com/postdoc-in-computational-biology-7/) | postdoc | Denmark | 2026-12-08 |
+| 🔴 **0d** | [Research Associate (Fixed Term)](https://www.jobs.ac.uk/job/DTV440/research-associate-fixed-term) | postdoc | United Kingdom | 2026-12-08 |
+| 🔴 **0d** | [Postdoctoral researcher in aquatic microbial ecology and environmental genomics Swedish Un](https://www.openpostdoc.org/position/2fddd0d6-a648-4bc8-bded-f5f3eb04e7ba) | postdoc | Sweden | 2026-12-08 |
+| 🔴 **0d** | [Postdoctoral Fellow /Associate Scientist in Computational Biophysics](https://euraxess.ec.europa.eu/jobs/479349) | postdoc | Europe | 2026-12-08 |
+| 🔴 **0d** | [Research Associate (Fixed Term) University of Cambridge · United Kingdom ·](https://www.openpostdoc.org/position/c9764026-67be-40f8-a971-ef376a3e1ac5) | postdoc | United Kingdom | 2026-12-08 |
+| 🔴 **0d** | [Advertisement (English) ( 1.50 MB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1793626822_directorsadvertisement_0001.pdf) | permanent | India | 2026-12-08 |
+| 🔴 **0d** | [Advertisement (Hindi) ( 646.73 KB) View](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1794468216_notificationforthepostsofdirectorsaticmrinstitutes-hindi.pdf) | permanent | India | 2026-12-08 |
+| 🔴 **0d** | [Corrigendum (English)](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796024305_corrigendum_signed_last_date_extension.pdf) | permanent | India | 2026-12-08 |
+| 🔴 **0d** | [Corrigendum (Hindi)](https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796108789_corrigendum_hindi_directorpost.pdf) | permanent | India | 2026-12-08 |
+| 🔴 **1d** | [Post-doctoral Research Fellow, Center for Genomic Medicine Mass General Brigham · United S](https://www.openpostdoc.org/position/63708332-127f-4bf0-bb16-ca8583206fa7) | postdoc | United States | 2026-12-09 |
+| 🔴 **1d** | [Postdoctoral Fellow - Phoebe Lin Lab Cleveland Clinic Lerner Research Institute · United S](https://www.openpostdoc.org/position/75780612-b4b3-469d-ab6a-bd3149051ace) | postdoc | United States | 2026-12-09 |
+| 🔴 **1d** | [Data scientist (Postdoc) for the department of Biological Oceanography Leibniz Institute f](https://www.leibniz-gemeinschaft.de/en/careers/jobs/detail/job/show/Job/data-scientist-postdoc-for-the-department-of-biological-oceanography) | postdoc | Germany | 2026-12-09 |
+| 🔴 **1d** | [Postdoctoral Research Associate in Plant Developmental Biology at Durham University, UK](https://researchersjob.com/postdoctoral-research-associate-in-plant/) | postdoc | United Kingdom | 2026-12-09 |
+| 🔴 **2d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/?LinkSource=PremiumListing) | permanent | International | 2026-12-10 |
 <!-- STATS:END -->
 
 ---
