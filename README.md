@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-09 21:00
+## Live stats · updated 2026-12-10 09:13
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **415** |
+| 🎯 Open matches | **411** |
 | 🏛️ Permanent posts — India | **81** |
 | 🔬 Postdocs / fellowships — India | **22** |
-| ✈️ Postdocs / fellowships — abroad | **202** |
-| 🌍 Permanent / faculty — abroad | **46** |
-| ⏰ Closing within 14 days | **70** |
-| 🆕 New this run | **16** |
-| 📡 Sources working | **164 / 209** |
+| ✈️ Postdocs / fellowships — abroad | **197** |
+| 🌍 Permanent / faculty — abroad | **47** |
+| ⏰ Closing within 14 days | **64** |
+| 🆕 New this run | **2** |
+| 📡 Sources working | **163 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Principal Research Fellow – Bioinformatics at UCL Cancer Institute, UK](https://researchersjob.com/principal-research-fellow-bioinformatics/) | postdoc | United Kingdom | 2026-12-09 |
-| 🔴 **0d** | [Post-doctoral Research Fellow, Center for Genomic Medicine Mass General Brigham · United S](https://www.openpostdoc.org/position/63708332-127f-4bf0-bb16-ca8583206fa7) | postdoc | United States | 2026-12-09 |
-| 🔴 **0d** | [Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Be](https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647) | postdoc | International | 2026-12-09 |
-| 🔴 **0d** | [Postdoctoral Fellow - Phoebe Lin Lab Cleveland Clinic Lerner Research Institute · United S](https://www.openpostdoc.org/position/75780612-b4b3-469d-ab6a-bd3149051ace) | postdoc | United States | 2026-12-09 |
-| 🔴 **0d** | [Data scientist (Postdoc) for the department of Biological Oceanography Leibniz Institute f](https://www.leibniz-gemeinschaft.de/en/careers/jobs/detail/job/show/Job/data-scientist-postdoc-for-the-department-of-biological-oceanography) | postdoc | Germany | 2026-12-09 |
-| 🔴 **0d** | [Postdoctoral Research Associate in Plant Developmental Biology at Durham University, UK](https://researchersjob.com/postdoctoral-research-associate-in-plant/) | postdoc | United Kingdom | 2026-12-09 |
-| 🔴 **1d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/?LinkSource=PremiumListing) | permanent | International | 2026-12-10 |
-| 🔴 **1d** | [Research Fellow in Computational Biology](https://www.timeshighereducation.com/unijobs/listing/417603/research-fellow-in-computational-biology/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2026-12-10 |
-| 🔴 **1d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.scilifelab.se/career/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-scilifelab-fellow/) | permanent | Sweden | 2026-12-10 |
-| 🔴 **1d** | [Research Fellow in Computational Biology University of Southampton · United Kingdom ·](https://www.openpostdoc.org/position/976a3dac-b3f9-4400-be49-db7e951d1890) | postdoc | United Kingdom | 2026-12-10 |
-| 🔴 **1d** | [Data Analyst](https://www.nature.com/naturecareers/job/12867183/data-analyst/?LinkSource=PremiumListing) | other | International | 2026-12-10 |
-| 🔴 **2d** | [Postdoctoral Research Associate University of Oxford · Oxford ·](https://www.openpostdoc.org/position/6d53e716-a5c9-442e-8efe-3b0e50a4c1bb) | postdoc | United Kingdom | 2026-12-11 |
-| 🔴 **2d** | [Postdoctoral Researcher (m/f/d) Bioinformatics – Institute for Cardiogenetics](https://www.nature.com/naturecareers/job/12866942/postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics/) | postdoc | International | 2026-12-11 |
-| 🔴 **2d** | [Postdoctoral Research Associate University of Oxford · United Kingdom ·](https://www.openpostdoc.org/position/99eb305e-5fc9-4b6a-99fa-0c16375be47a) | postdoc | United Kingdom | 2026-12-11 |
-| 🔴 **2d** | [Senior Bioinformatician](https://www.jobs.ac.uk/job/DTR291/senior-bioinformatician) | other | United Kingdom | 2026-12-11 |
+| 🔴 **0d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/?LinkSource=PremiumListing) | permanent | International | 2026-12-10 |
+| 🔴 **0d** | [Research Fellow in Computational Biology](https://www.timeshighereducation.com/unijobs/listing/417603/research-fellow-in-computational-biology/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2026-12-10 |
+| 🔴 **0d** | [Assistant Professor in Biochemistry with specialisation in Experimental Protein Biochemist](https://www.scilifelab.se/career/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-scilifelab-fellow/) | permanent | Sweden | 2026-12-10 |
+| 🔴 **0d** | [Research Fellow in Computational Biology University of Southampton · United Kingdom ·](https://www.openpostdoc.org/position/976a3dac-b3f9-4400-be49-db7e951d1890) | postdoc | United Kingdom | 2026-12-10 |
+| 🔴 **0d** | [Data Analyst](https://www.nature.com/naturecareers/job/12867183/data-analyst/?LinkSource=PremiumListing) | other | International | 2026-12-10 |
+| 🔴 **1d** | [Postdoctoral Research Associate University of Oxford · Oxford ·](https://www.openpostdoc.org/position/6d53e716-a5c9-442e-8efe-3b0e50a4c1bb) | postdoc | United Kingdom | 2026-12-11 |
+| 🔴 **1d** | [Postdoctoral Researcher (m/f/d) Bioinformatics – Institute for Cardiogenetics](https://www.nature.com/naturecareers/job/12866942/postdoctoral-researcher-m-f-d-bioinformatics-institute-for-cardiogenetics/) | postdoc | International | 2026-12-11 |
+| 🔴 **1d** | [Postdoctoral Research Associate University of Oxford · United Kingdom ·](https://www.openpostdoc.org/position/99eb305e-5fc9-4b6a-99fa-0c16375be47a) | postdoc | United Kingdom | 2026-12-11 |
+| 🔴 **1d** | [Senior Bioinformatician](https://www.jobs.ac.uk/job/DTR291/senior-bioinformatician) | other | United Kingdom | 2026-12-11 |
+| 🔴 **1d** | [Position Available for Professor(Medical Pharmacology, The Graduate School of Biomedical a](https://euraxess.ec.europa.eu/jobs/479790) | permanent | Europe | 2026-12-11 |
+| 🔴 **1d** | [Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers](https://euraxess.ec.europa.eu/jobs/485505) | postdoc | Netherlands | 2026-12-11 |
+| 🔴 **2d** | [ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply](https://www.biotecnika.org/2026/11/icrisat-research-associate-job-pigeonpea-genomics/) | postdoc | India | 2026-12-12 |
+| 🔴 **2d** | [Senior Bioinformatician](https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing) | other | International | 2026-12-12 |
+| 🟠 **4d** | [Talent Recruitment Announcement at the College of Artificial Intelligence](https://www.nature.com/naturecareers/job/12864821/talent-recruitment-announcement-at-the-college-of-artificial-intelligence/?LinkSource=PremiumListing) | postdoc | International | 2026-12-14 |
+| 🟠 **4d** | [Postdoctoral Position in Protein Design and Agentic Biology at Duke University, USA](https://researchersjob.com/postdoctoral-position-in-protein-design/) | postdoc | United States | 2026-12-14 |
 <!-- STATS:END -->
 
 ---
