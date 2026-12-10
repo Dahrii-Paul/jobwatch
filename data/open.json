@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-10T09:13+05:30",
+  "updated": "2026-12-10T22:49+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4282,
-   "open_matches": 411,
+   "total_indexed": 4332,
+   "open_matches": 420,
    "urgent": 64,
-   "new_this_run": 2,
+   "new_this_run": 11,
    "saved": 0,
    "permanent_india": 81,
-   "postdoc_india": 22,
-   "postdoc_abroad": 197,
+   "postdoc_india": 20,
+   "postdoc_abroad": 206,
    "permanent_abroad": 47,
-   "sources_ok": 163,
+   "sources_ok": 166,
    "sources_total": 209
   }
  },
@@ -2955,6 +2955,33 @@
    "new": false
   },
   {
+   "id": "caa6bab19480",
+   "title": "Postdoctoral Researcher: Large Scale Metagenomics and Phylogenomics at Wageningen University & Research",
+   "url": "https://researchersjob.com/postdoctoral-researcher-large-scale-metagenomics/",
+   "context": "Summary Wageningen University & Research (WUR) is looking for a Postdoctoral Researcher to join the Microbial Evolution research team within the Laboratory of Microbiology. This role is part of the ERC Advanced project DARK-ROOTS, where you will explore and genomically characterize novel prokaryotic lineages, including Asgard archaea, using large-scale metagenomics and phylogenomics. Job Details Designation […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-10",
+   "deadline": "2027-01-04",
+   "details": "Summary Wageningen University & Research (WUR) is looking for a Postdoctoral Researcher to join the Microbial Evolution research team within the Laboratory of Microbiology. This role is part of the ERC Advanced project DARK-ROOTS, where you will explore and genomically characterize novel prokaryotic lineages, including Asgard archaea, using large-scale metagenomics and phylogenomics. Job Details Designation Postdoctoral Researcher Research Area M … This role is part of the ERC Advanced project DARK-ROOTS, where you will explore and genomically characterize novel prokaryotic lineages, including Asgard archaea, using large-scale metagenomics and phylogenomics. … Job Details Designation Postdoctoral Researcher Research Area Microbial Evolution, Metagenomics, and Phylogenomics Location Wageningen, Netherlands Salary € 3,706 to € 5,760 gross per month Contract Type 1 year (with potential for extension) Job Description As a postdoctoral researcher, you will work in a multidisciplinary team to identify and characterize novel microorganisms. … Performing metagenomic analyses of large volumes",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 48,
+   "matched": [
+    "metagenomic"
+   ],
+   "check_advt": false,
+   "score": 48,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
@@ -3185,6 +3212,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "9fbbdc84e4dc",
+   "title": "PhD Scholarship in Computational Biology for Breast Cancer Research at University of Amsterdam, Nethaerlands",
+   "url": "https://researchersjob.com/phd-scholarship-in-computational-biology-6/",
+   "context": "Summary The University of Amsterdam (UvA) is seeking an enthusiastic PhD student for a research project funded by the Dutch Cancer Society (KWF Kankerbestrijding). This interdisciplinary role focuses on investigating the WNT/CTNNB1 pathway as a therapeutic target in breast cancer using advanced computational methods and machine learning. Designation PhD Student (Computational Biology/Bioinformatics) Detail Information Institution […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-10",
+   "deadline": "2027-01-05",
+   "details": "Summary The University of Amsterdam (UvA) is seeking an enthusiastic PhD student for a research project funded by the Dutch Cancer Society (KWF Kankerbestrijding). This interdisciplinary role focuses on investigating the WNT/CTNNB1 pathway as a therapeutic target in breast cancer using advanced computational methods and machine learning. Designation PhD Student (Computational Biology/Bioinformatics) Detail Information Institution University of Am … Designation PhD Student (Computational Biology/Bioinformatics) Detail Information Institution University of Amsterdam (UvA) Faculty Faculty of Science Research Institute Swammerdam Institute for Life Sciences (SILS) Monthly Salary €3,204 – €4,051 Working Hours 38 hours per week Contract Duration 4 Years Location Amsterdam, Netherlands Application Deadline January 5, 2027 Research Area Computational Biology, Bioinformatics, Cancer Biology, Machine Learning, and Predictive Biomarker Development. … The successful candidate will work on identifying and validating biomarkers to stratify breast cancer patients based on WNT/CTNNB1 pathway activit",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 57,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "computational biology"
+   ],
+   "check_advt": false,
+   "score": 57,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "5e155d847ad4",
@@ -4056,6 +4112,33 @@
    "new": false
   },
   {
+   "id": "435e5d09800f",
+   "title": "Postdoctoral Researcher in Functional Cancer Genomics – University of Helsinki, Finland",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-functional-cancer-genomics/",
+   "context": "Summary The Functional Cancer Genomics group, led by Prof. Sakari Vanharanta at the Translational Cancer Medicine Program, Faculty of Medicine, University of Helsinki, is seeking a highly motivated Postdoctoral Researcher. This position is part of the ERC Synergy Grant project FIBERMAP, which focuses on understanding how cancer-associated mutations and genetic variants activate oncogenic programs leading […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-10",
+   "deadline": "2027-01-15",
+   "details": "Summary The Functional Cancer Genomics group, led by Prof. Sakari Vanharanta at the Translational Cancer Medicine Program, Faculty of Medicine, University of Helsinki, is seeking a highly motivated Postdoctoral Researcher. This position is part of the ERC Synergy Grant project FIBERMAP, which focuses on understanding how cancer-associated mutations and genetic variants activate oncogenic programs leading to metastasis. Designation Postdoctoral Re … Summary The Functional Cancer Genomics group, led by Prof. … Designation Postdoctoral Researcher Position Postdoctoral Researcher Institution University of Helsinki, Faculty of Medicine Research Group Functional Cancer Genomics Duration Fixed-term (2 years, with possibility of extension) Salary €3,800 – €4,100 per month Location Biomedicum Helsinki, Finland Application Deadline January 15, 2027 Research Area The research focuses on Functional Cancer Genomics, specifically investigating: … A PhD degree in a relevant biological subject (e.g., Molecular Biology, Cell Biology, Biochemistry, Functional Genomics, Cancer Biology, Genetics, or Bio",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Finland",
+   "kw_score": 52,
+   "matched": [
+    "cancer genomics"
+   ],
+   "check_advt": false,
+   "score": 52,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "cd48cfd6ba7c",
    "title": "Postdoctoral position: Wastewater-based pathogen phylogenetics 100%, Basel, fixed-term 01.12.2026 | Department of Biosystems Science and Engineering (D-BSSE)",
    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r",
@@ -4360,10 +4443,39 @@
    "new": false
   },
   {
+   "id": "99e7082ebe48",
+   "title": "Full Professorship (W3) of Bioinformatics (Chair)",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418519/full-professorship-w3-of-bioinformatics-chair-/?LinkSource=PremiumListing",
+   "context": "Full Professorship (W3) of Bioinformatics (Chair) Munich, Bavaria, Germany W3 LUDWIG MAXIMILIANS UNIVERSITAET MUENCHEN Professorship in Bioinformatics focusing on algorithms, machine learning, multi-omics analysis, systems biology and reproducible research. View details Full Professorship (W3) of Bioinformatics (Chair)",
+   "source_id": "thejobs",
+   "source_name": "Times Higher Education Jobs",
+   "published": null,
+   "deadline": "2027-01-24",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 74,
+   "matched": [
+    "bioinformatic",
+    "multi-omics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 74,
+   "details": "Full Professorship (W3) of Bioinformatics (Chair) Employer LUDWIG MAXIMILIANS UNIVERSITAET MUENCHEN Location Munich, Bavaria, Germany Salary W3 Closing date 24 Jan 2027 View more categories View less categories Academic Discipline Computer Science , Engineering & Technology , Physical Sciences Job Type Senior Management & Heads of Department , Heads of department / Chairs of department , Academic Posts , Professors / Chairs Contract Type Permanen … Full Professorship (W3) of Bioinformatics (Chair) Employer LUDWIG MAXIMILIANS UNIVERSITAET MUENCHEN Location Munich, Bavaria, Germany Salary W3 Closing date 24 Jan 2027 View more categories View less categories Academic Discipline Computer Science , Engineering & Technology , Physical Sciences Job Type Senior Management & Heads of Department , Heads of department / Chairs of department , Academic Posts , Professors / Chairs Contract Type Permanent Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Building on its more than 500-year-long tradition, it of",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "57f9000f09e3",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/?LinkSource=PremiumListing",
-   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 10 days ago",
+   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 14 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -4381,7 +4493,7 @@
    "details": "Faculty Position in Microbial Systems Bioinformatics Employer Laval University Location Laval University, Quebec, Canada (CA) Salary Annual salary (12 months) ranging from $102,030 to $183,063 Closing date 25 Jan 2027 View more categories View less categories Discipline Life Science Job Type Professor Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You nee … Faculty Position in Microbial Systems Bioinformatics Employer Laval University Location Laval University, Quebec, Canada (CA) Salary Annual salary (12 months) ranging from $102,030 to $183,063 Closing date 25 Jan 2027 View more categories View less categories Discipline Life Science Job Type Professor Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details Faculty Position in Microbial Systems Bioinformatics. … The Department of Biochemistry, Microbiology, and Bioinformatics in t",
    "details_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "status": "open",
    "match": true,
    "new": false
@@ -4500,6 +4612,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "715de7efafbf",
+   "title": "Post-doctoral Fellow in the Division of Haematology, Medical Oncology",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418541/post-doctoral-fellow-in-the-division-of-haematology-medical-oncology/?LinkSource=PremiumListing",
+   "context": "Post-doctoral Fellow in the Division of Haematology, Medical Oncology Pok Fu Lam, Hong Kong Competitive salary THE UNIVERSITY OF HONG KONG Participate in basic and translational research in myeloid malignancies. Perform other duties as assigned. View details Post-doctoral Fellow in the Division of Haematology, Medical Oncology",
+   "source_id": "thejobs",
+   "source_name": "Times Higher Education Jobs",
+   "published": null,
+   "deadline": "2027-01-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Hong Kong",
+   "kw_score": 92,
+   "matched": [
+    "bioinformatic",
+    "biostatistic",
+    "next-generation sequencing",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 92,
+   "details": "Post-doctoral Fellow in the Division of Haematology, Medical Oncology Employer THE UNIVERSITY OF HONG KONG Location Pok Fu Lam, Hong Kong Salary Competitive salary Closing date 31 Jan 2027 View more categories View less categories Academic Discipline Biological Sciences , Life sciences Job Type Academic Posts , Postdocs Contract Type Temporary Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in or  … degree in Biomedical Sciences, Molecular Biology or related disciplines Strong passion for scientific and clinical research Experience in next-generation sequencing, single-cell sequencing and bioinformatics is preferred What We Offer The appointment will commence as soon as possible on a temporary basis for one year, with the possibility of renewal subject to satisfactory performance. … Create alert Similar jobs Post-doctoral Fellow (PDF) in the Division of Epidemiology and Biostatistics Pok Fu Lam, Hong Kong Tenure-Track Professor/ Associate Professor/ Assistant Professor in the Division of Epidemiology Pok Fu Lam, Hong Kong Tenure-Track",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "2cd8d620ca34",
@@ -4919,6 +5061,33 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "2ca5dfb0cf7e",
+   "title": "ADAPTMIF Doctoral Fellow (iDTC-MIF26-3-07)",
+   "url": "https://euraxess.ec.europa.eu/jobs/486627",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-18",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 54,
+   "matched": [
+    "cheminformatic"
+   ],
+   "check_advt": false,
+   "score": 54,
+   "details": "10 Dec 2026 Job Information Organisation/Company University of Liverpool Research Field Chemistry Researcher Profile First Stage Researcher (R1) Positions PhD Positions Application Deadline 18 Feb 2027 - 23:00 (UTC) Country United Kingdom Type of Contract Temporary Job Status Full-time Offer Starting Date 1 Oct 2027 Is the job funded through the EU Research Framework Programme? Horizon Europe – COFUND Reference Number iDTC-MIF26–3–07 Marie Curie  … Navigating digital space of billions of virtual molecules for electronics applications It has become possible, thanks to the development of cheminformatics, to construct databases of virtual molecules that are synthesisable through a limited number of high-accuracy synthetic steps from commercial precursors [1]. … Applied Mathematics, Computational Chemistry, Cheminformatics, or Data Science.",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "14b88bd1437b",
@@ -6056,6 +6225,34 @@
    "new": false
   },
   {
+   "id": "03f535050be9",
+   "title": "University Assistant Post Doc - RNA Bioinformatics",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418534/university-assistant-post-doc-rna-bioinformatics/?LinkSource=PremiumListing",
+   "context": "University Assistant Post Doc - RNA Bioinformatics Vienna (Landbezirke) (AT) EUR 5.079,50 (14 times a year; as at 01.01.2027) UNIVERSITY OF VIENNA We invite applications for a Postdoctoral Researcher position in the group of Ivo Hofacker at the Department of Theoretical Chemistry ... View details University Assistant Post Doc - RNA Bioinformatics",
+   "source_id": "thejobs",
+   "source_name": "Times Higher Education Jobs",
+   "published": null,
+   "deadline": "2030-12-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 80,
+   "matched": [
+    "bioinformatic",
+    "computational biology"
+   ],
+   "check_advt": false,
+   "score": 80,
+   "details": "University Assistant Post Doc - RNA Bioinformatics Employer UNIVERSITY OF VIENNA Location Vienna (Landbezirke) (AT) Salary EUR 5.079,50 (14 times a year; as at 01.01.2027) Closing date 24 Dec 2026 View more categories View less categories Academic Discipline Physical Sciences , Chemistry Job Type Academic Posts , Postdocs Contract Type Fixed Term Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in  … University Assistant Post Doc - RNA Bioinformatics Employer UNIVERSITY OF VIENNA Location Vienna (Landbezirke) (AT) Salary EUR 5.079,50 (14 times a year; … We are looking for a/an University Assistant Post Doc - RNA bioinformatics 52 Faculty of Chemistry Startdate: … Our team works on the development of algorithms and methods for problems in Computational Chemistry, Systems Chemistry, and Computational Biology, with a special focus on RNA structure and bioinformatics. … We are seeking an ambitious, early-career researcher passionate about RNA bioinformatics.",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "075e83a1abb2",
    "title": "Senior Scientist, Chemistry",
    "url": "https://www.timeshighereducation.com/unijobs/listing/417206/senior-scientist-chemistry/?LinkSource=PremiumListing",
@@ -6736,6 +6933,35 @@
    "new": false
   },
   {
+   "id": "372bbd56a792",
+   "title": "Postdoctoral Research Associate University of Natural Resources and Life Sciences, Vienna (BOKU) · Austria · rolling",
+   "url": "https://www.openpostdoc.org/position/28a2ad68-8870-4155-beef-7d256624ca4a",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Austria",
+   "kw_score": 79,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 79,
+   "details": "← Positions Postdoctoral Research Associate University of Natural Resources and Life Sciences, Vienna (BOKU) · Austria · 🌍 Europe Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Department of Biotechnology and Food Science, Institute of Computational Biology is currently seeking a Pos … ← Positions Postdoctoral Research Associate University of Natural Resources and Life Sciences, Vienna (BOKU) · Austria · 🌍 Europe Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Department of Biotechnology and Food Science, Institute of Computational Biology is currently seeking a Postdoctoral Research Associate Salary:",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "1d73f6f42c3e",
    "title": "NTU Singapore Research Fellow Opening: AI, Computational Biology & RNA Therapeutics",
    "url": "https://researchersjob.com/ntu-singapore-research-fellow-opening/",
@@ -7105,7 +7331,7 @@
    "last_seen": "2026-12-10",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "7b201380d301",
@@ -7578,6 +7804,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "f5d389131a2c",
+   "title": "Postdoctoral Associate Duke University, NSOE-ENS & ECS · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/2ff724ef-a6ee-453f-a8d3-30c0032e530e",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "← Positions Postdoctoral Associate Duke University, NSOE-ENS & ECS · 🇺🇸 United States Bioinformatics Biology Medicine ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position This position will support the completion of a recently funded research project investigating kidney health in study cohorts from Eastern North Ca … ← Positions Postdoctoral Associate Duke University, NSOE-ENS & ECS · 🇺🇸 United States Bioinformatics Biology Medicine ↗ Aggregated listing Collected from the institution's own careers page. … The project requires an individual with specialized expertise in kidney hea … Full description on the original posting ↗ Research topics Proteomics Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8cd1729bba20",
@@ -8712,6 +8966,33 @@
    "new": false
   },
   {
+   "id": "37a4866c02cd",
+   "title": "Postdoctoral Research Associate Cornell University, Division of Nutritional Sciences · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/313bcb90-b6f7-481d-96c1-21d6ea86a490",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 54,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 54,
+   "details": "← Positions Postdoctoral Research Associate Cornell University, Division of Nutritional Sciences · 🇺🇸 United States Biology Microbiology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Postdoctoral Research Associate Division of Nutritional Sciences, College of Human Ecology Cornell University T  … ← Positions Postdoctoral Research Associate Cornell University, Division of Nutritional Sciences · 🇺🇸 United States Biology Microbiology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … The ideal candidate will bring expertise in microbial ecology and microbiome sequencing and/or microbial metabolomics.",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "54ed96531a06",
    "title": "Freshers Genome Analyst at MEDGENOME | Apply Now",
    "url": "https://www.biotecnika.org/2026/12/medgenome-genome-analyst-job-bengaluru/",
@@ -9329,7 +9610,7 @@
    "last_seen": "2026-12-10",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "079f54bfc545",
@@ -9745,6 +10026,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "56f0ba7527fa",
+   "title": "Postdoctoral Researcher in mechano-immunology",
+   "url": "https://ki.varbi.com/en/what:job/jobID:991125/type:job/where:4/apply:1",
+   "context": "Position: Postdoctoral Researcher in mechano-immunology | Organisation: Department of Medical Biochemistry and Biophysics | Last application date Sort descending: 2026-12-17",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 43,
+   "matched": [
+    "immunology",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 43,
+   "details": "Postdoctoral Researcher in mechano-immunology Login and apply Do you want to contribute to top quality medical research? Applications are invited to apply for a postdoctoral position in Rong Ma’s Group in the Department of Medical Biochemistry and Biophysics. We are seeking a highly motivated postdoctoral fellow with a strong interest in mechanical force in immunity. The lab’s research focus is to decode the mechanical axis of immune activation i … You will be expected to publish in peer-reviewed journals and to present your work at scientific meetings. … research expertise in mechanobiology research expertise in fluorescence microscopy, single-molecule fluorescence, quantitative image analysis research expertise in DNA nanotechnology research expertise in library selection, mammalian library selection preferred research experience in single-cell force measurement first-author publication(s) the ability to troubleshoot and establish new methods It is meritorious that the applicant has shown one (or more) of the following:",
+   "details_checked": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "f8a33ac19d86",
@@ -10289,7 +10598,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "status": "open",
    "match": true,
    "new": false,
@@ -10315,7 +10624,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "status": "open",
    "match": true,
    "new": false
@@ -11321,60 +11630,6 @@
    "status": "open",
    "match": true,
    "new": false
-  },
-  {
-   "id": "7014ba195be7",
-   "title": "16 October 2026 AI in Biology Postdoctoral Fellowship Program -- International Centre for Theoretical Sciences (ICTS), in collaboration with NCBS, Bangalore, is pleased to invite applications for the AI in Biology Postdoctoral Fellowship Program as part of CAL",
-   "url": "https://www.icts.res.in/opportunities/calibre-prog2027",
-   "context": "16 November 2026 Long Term Visiting Students Program - 2027 -- International Centre for Theoretical Sciences (ICTS-TIFR), Tata Institute of Fundamental Research, Bengaluru invites applications from academically bright and motivated Master’s/ Integrated Master’s... more | 16 October 2026 AI in Biology Postdoctoral Fellowship Program -- International Centre for Theoretical Sciences (ICTS), in collaboration with NCBS, Bangalore, is pleased to invite applications for the AI in Biology Postdoctoral Fellowship Program as part of CALIBRE... more",
-   "source_id": "icts",
-   "source_name": "ICTS-TIFR Bengaluru (incl. AI in Biology postdocs)",
-   "published": null,
-   "deadline": null,
-   "category": "postdoc",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 40,
-   "matched": [
-    "ai in biology"
-   ],
-   "check_advt": false,
-   "score": 40,
-   "details_checked": true,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10",
-   "status": "open",
-   "match": true,
-   "new": false,
-   "details": null
-  },
-  {
-   "id": "e6809bf76cdf",
-   "title": "16 October 2026 AI in Biology Postdoctoral Fellowship Program -- International Centre for Theoretical Sciences (ICTS), in collaboration with NCBS, Bangalore, is pleased to invite applications for the AI in Biology Postdoctoral Fellowship Program as part of CAL",
-   "url": "https://www.icts.res.in/opportunities/ltvsp-2027",
-   "context": "16 November 2026 Long Term Visiting Students Program - 2027 -- International Centre for Theoretical Sciences (ICTS-TIFR), Tata Institute of Fundamental Research, Bengaluru invites applications from academically bright and motivated Master’s/ Integrated Master’s... more | 16 October 2026 AI in Biology Postdoctoral Fellowship Program -- International Centre for Theoretical Sciences (ICTS), in collaboration with NCBS, Bangalore, is pleased to invite applications for the AI in Biology Postdoctoral Fellowship Program as part of CALIBRE... more",
-   "source_id": "icts",
-   "source_name": "ICTS-TIFR Bengaluru (incl. AI in Biology postdocs)",
-   "published": null,
-   "deadline": null,
-   "category": "postdoc",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 40,
-   "matched": [
-    "ai in biology"
-   ],
-   "check_advt": false,
-   "score": 40,
-   "details_checked": true,
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
-   "status": "open",
-   "match": true,
-   "new": false,
-   "details": null
   },
   {
    "id": "f97696242da4",
