@@ -2,7 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-11T06:12:16Z</updated>
+  <updated>2026-12-11T18:41:50Z</updated>
+  <entry>
+    <title>Postdoctoral or PhD Position in Computational Genomics at RWTH Aachen University, Germany</title>
+    <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics/"/>
+    <id>urn:jobwatch:359aea9e0012</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2026-12-25 · score 59</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow in Computational Biology</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418565/research-fellow-in-computational-biology/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:d544f009986b</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-04 · score 88</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Position: Machine Learning for Spatial Transcriptomics and Virtual Tissue Modelling, France</title>
+    <link href="https://researchersjob.com/postdoctoral-position-machine-learning/"/>
+    <id>urn:jobwatch:be864260d3f7</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · France · Deadline 2027-12-31 · score 65</summary>
+  </entry>
+  <entry>
+    <title>University Assistant Post Doc – RNA Bioinformatics at University of Vienna, Austria</title>
+    <link href="https://researchersjob.com/university-assistant-post-doc-rna-bioinformatics/"/>
+    <id>urn:jobwatch:db4cf1e25180</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 55</summary>
+  </entry>
+  <entry>
+    <title>Senior Bioinformatics Research Scientist St Jude Children's Research Hospital · United States · rolling</title>
+    <link href="https://www.openpostdoc.org/position/37ce4748-cf47-4c4e-8a05-36cb34d71dad"/>
+    <id>urn:jobwatch:93df0917cfe3</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[permanent] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
+  </entry>
+  <entry>
+    <title>AI in Biology: Claude and ChatGPT Are Making Scientists Rethink Protein Research</title>
+    <link href="https://www.biotecnika.org/2026/12/ai-in-biology-claude-chatgpt-protein-research/"/>
+    <id>urn:jobwatch:97fb57c1ae01</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 55</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Computational Biology – Choi Lab, UT Southwestern, USA</title>
+    <link href="https://researchersjob.com/postdoctoral-researcher-in-computational-biology-7/"/>
+    <id>urn:jobwatch:8c95941bf6f9</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 48</summary>
+  </entry>
   <entry>
     <title>ICGEB Recruitment 2026: 03 Research Associate (RA-I) Positions in Space Biotechnology, India</title>
     <link href="https://researchersjob.com/03-research-associate-ra-i-positions/"/>
@@ -415,13 +464,6 @@
     <id>urn:jobwatch:612484442c02</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 48</summary>
-  </entry>
-  <entry>
-    <title>Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485505"/>
-    <id>urn:jobwatch:6f62ed3653df</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Netherlands · Deadline 2026-12-11 · score 47</summary>
   </entry>
   <entry>
     <title>St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment | Biotech, Biochemistry, Microbiology PhDs Apply by 15 Dec</title>
@@ -1010,47 +1052,5 @@
     <id>urn:jobwatch:c7f6e2045c5b</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 45</summary>
-  </entry>
-  <entry>
-    <title>Rolling Faculty Recruitment: Assistant Professor — Department of Biotechnology &amp; Medical Sciences (Advt. IITM/R/1/2026)</title>
-    <link href="https://zoombio.org/jobs/rolling-faculty-recruitment-assistant-professor-department-of-biotechnology-and-medical-iitmbt1"/>
-    <id>urn:jobwatch:487d0f708105</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 45</summary>
-  </entry>
-  <entry>
-    <title>Postdoc Combinatorics</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483706"/>
-    <id>urn:jobwatch:5e155d847ad4</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-05 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher / Researcher (Genome Editing)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483628"/>
-    <id>urn:jobwatch:43b8e0b74c43</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2029-08-31 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Research Associate (Postdoctoral) – Computational Single-Cell and Spatial Omics at UT Dallas, USA</title>
-    <link href="https://researchersjob.com/research-associate-postdoctoral-computational-single-cell/"/>
-    <id>urn:jobwatch:d8d8bd77c199</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 89</summary>
-  </entry>
-  <entry>
-    <title>Walk in Interview for the post of Scientific Officer (On Ad-hoc Basis)</title>
-    <link href="https://actrec.gov.in/sites/default/files/2026-11/Advertisement%20%2818%29.pdf"/>
-    <id>urn:jobwatch:b0f1d37fa7c7</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] ACTREC Navi Mumbai · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Senior Bioinformatician</title>
-    <link href="https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:830a63f9c66c</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[other] Nature Careers · International · Deadline 2026-12-12 · score 40</summary>
   </entry>
 </feed>
