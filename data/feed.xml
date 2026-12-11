@@ -2,7 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-10T17:19:07Z</updated>
+  <updated>2026-12-11T06:12:16Z</updated>
+  <entry>
+    <title>ICGEB Recruitment 2026: 03 Research Associate (RA-I) Positions in Space Biotechnology, India</title>
+    <link href="https://researchersjob.com/03-research-associate-ra-i-positions/"/>
+    <id>urn:jobwatch:fef1875b2015</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-12-25 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Associate or Senior Editor, Nature Genetics</title>
+    <link href="https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:51309011b756</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>[other] Nature Careers · International · Deadline 2027-01-10 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Assistant researcher within Computational Biology with a focus on Precision Medicine (PA2026/3469)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:fb806191e63f</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 100</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral research fellow position in computational biology (PA2026/3404)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:992837/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:1339c9ae46ba</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>[postdoc] Lund University · Sweden · Deadline: see advert · score 59</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Researcher: Large Scale Metagenomics and Phylogenomics at Wageningen University &amp; Research</title>
     <link href="https://researchersjob.com/postdoctoral-researcher-large-scale-metagenomics/"/>
@@ -43,7 +71,7 @@
     <link href="https://euraxess.ec.europa.eu/jobs/486627"/>
     <id>urn:jobwatch:2ca5dfb0cf7e</id>
     <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-18 · score 54</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · United Kingdom · Deadline 2027-02-18 · score 54</summary>
   </entry>
   <entry>
     <title>University Assistant Post Doc - RNA Bioinformatics</title>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:830a63f9c66c</id>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>[other] Nature Careers · International · Deadline 2026-12-12 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in Information Theoretic Analysis of Machine Learning Methods</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483457"/>
-    <id>urn:jobwatch:3f3adb015c81</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-16 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Career position in compliance with § 99 (5) UG (tenure track) in the field of Plant biotechnology with a focus on Optimising the Immunological Properties of Recombinant Proteins / Reference Code 215</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483518"/>
-    <id>urn:jobwatch:b93b27db124d</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-10 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Faculty Position in Microbial Systems Bioinformatics</title>
-    <link href="https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:57f9000f09e3</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · Canada · Deadline 2027-01-25 · score 77</summary>
-  </entry>
-  <entry>
-    <title>IMPRS-EBM PhD Program 2027: Fully Funded Research in Epigenetics, Biophysics, and Metabolism in Germany</title>
-    <link href="https://researchersjob.com/imprs-ebm-phd-program-2027/"/>
-    <id>urn:jobwatch:e5a6e6432a7b</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>[phd] Researchersjob.com · Germany · Deadline 2027-02-05 · score 48</summary>
   </entry>
 </feed>
