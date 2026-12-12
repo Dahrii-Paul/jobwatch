@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T11:41+05:30",
+  "updated": "2026-12-12T22:52+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4450,
-   "open_matches": 423,
-   "urgent": 57,
-   "new_this_run": 5,
+   "total_indexed": 4472,
+   "open_matches": 430,
+   "urgent": 58,
+   "new_this_run": 7,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 21,
-   "postdoc_abroad": 209,
+   "postdoc_abroad": 214,
    "permanent_abroad": 45,
-   "sources_ok": 168,
+   "sources_ok": 166,
    "sources_total": 209
   }
  },
@@ -262,7 +262,7 @@
    "status": "check",
    "checked": "2026-12-12",
    "ok": false,
-   "error": "HTTP 403"
+   "error": "ConnectTimeout"
   },
   {
    "id": "kaust-pdf",

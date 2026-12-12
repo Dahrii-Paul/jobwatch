@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T11:41+05:30",
+  "updated": "2026-12-12T22:52+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4450,
-   "open_matches": 423,
-   "urgent": 57,
-   "new_this_run": 5,
+   "total_indexed": 4472,
+   "open_matches": 430,
+   "urgent": 58,
+   "new_this_run": 7,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 21,
-   "postdoc_abroad": 209,
+   "postdoc_abroad": 214,
    "permanent_abroad": 45,
-   "sources_ok": 168,
+   "sources_ok": 166,
    "sources_total": 209
   }
  },
@@ -966,6 +966,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "4eef0b02f6f5",
+   "title": "University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary position",
+   "url": "https://euraxess.ec.europa.eu/jobs/487076",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2026-12-20",
+   "category": "other",
+   "contract": true,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 59,
+   "matched": [
+    "bioinformatic",
+    "multi-omics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "details": "12 Dec 2026 Job Information Organisation/Company Johannes Kepler Universität Research Field Medical sciences Other Researcher Profile First Stage Researcher (R1) Application Deadline 20 Dec 2026 - 23:12 (UTC) Country Austria Type of Contract Other Job Status Other Hours Per Week 40 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No O … Implementation and bioinformatic evaluation of transcript- and protein-based spatial single-cell multi-omics analyses in murine and human lymphoma tissues Functional investigations of lymphoma/immune cell interactions with special consideration of cellular senescence in the context of tumor therapies and interventions with active substances designed to specifically eliminate senescent cells (so-called \"senolytics\") The spectrum of tasks reflect the whole bandwidth of a molecular biology research laboratory (cell culture 2D/3D, RQ-PCR, DNA/RNA sequencing, immunohistochemistry and immunofluorescence, Western blotting and ChIP assays, [imagin",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "b2aed09548bb",
@@ -2634,6 +2663,36 @@
    "new": false
   },
   {
+   "id": "a9d0d8a8582c",
+   "title": "Post-Doctoral Research Associate at University of Western Australia",
+   "url": "https://researchersjob.com/post-doctoral-research-associate-at-university/",
+   "context": "The Harry Perkins Institute of Medical Research, in partnership with the University of Western Australia (UWA), is seeking a dedicated Post-Doctoral Research Associate to join the Genome Biology and Genetic Diseases Program. This role focuses on tackling global health challenges through cutting-edge genomics, epigenetics, and artificial intelligence. Designation Post-Doctoral Research Associate Organization University of Western […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-12",
+   "deadline": "2027-01-04",
+   "details": "The Harry Perkins Institute of Medical Research, in partnership with the University of Western Australia (UWA), is seeking a dedicated Post-Doctoral Research Associate to join the Genome Biology and Genetic Diseases Program. This role focuses on tackling global health challenges through cutting-edge genomics, epigenetics, and artificial intelligence. Designation Post-Doctoral Research Associate Organization University of Western Australia (UWA) / … This role focuses on tackling global health challenges through cutting-edge genomics, epigenetics, and artificial intelligence. … This includes work in genomics, transcriptomics, spatial biology, and biomedical imaging. … Must hold a PhD in computational biology, bioinformatics, genomics, data science, computer science, biomedical sciences, or a related discipline.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Australia",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "0cb73a860a0d",
    "title": "Senior Postdoctoral Researcher in Parkinson’s Disease Biomarkers and α-Synuclein Seeding University of Oxford · Oxford ·",
    "url": "https://www.openpostdoc.org/position/745f6a34-36cf-49f0-a1ef-2e8810ada1e6",
@@ -3637,7 +3696,7 @@
    "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b33ec153477c",
@@ -4114,6 +4173,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "9c7013a4e57d",
+   "title": "IMPRS PhD Program 2027: ‘From Molecules to Organisms’ in Tübingen, Germany",
+   "url": "https://researchersjob.com/imprs-phd-program-2027/",
+   "context": "Summary The International Max Planck Research School (IMPRS) ‘From Molecules to Organisms‘ offers a prestigious interdisciplinary PhD program in Tübingen, Germany. This program provides the next generation of scientists with the skills to study complex biological processes across various scales, from molecular structures to entire organisms. Detail Information Program Name IMPRS ‘From Molecules to Organisms‘ […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-12",
+   "deadline": "2027-01-18",
+   "details": "Summary The International Max Planck Research School (IMPRS) ‘From Molecules to Organisms‘ offers a prestigious interdisciplinary PhD program in Tübingen, Germany. This program provides the next generation of scientists with the skills to study complex biological processes across various scales, from molecular structures to entire organisms. Detail Information Program Name IMPRS ‘From Molecules to Organisms‘ Designation PhD / Doctoral Researcher  … Biophysics Biochemistry and structural biology Bioinformatics and computational biology Molecular and cellular biology Developmental biology and genetics Genomics and proteomics Microbiology and microbiome science Evolutionary biology and ecology Location Research is conducted at one of three world-class institutions in Tübingen, Germany : … Max Planck Institute for Biology Friedrich Miescher Laboratory University of Tübingen Eligibility/Qualification Applicants should possess a strong background in biological sciences or related fields such as bioinformatics or biophysics.",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 42,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 42,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "5ac3f571efd0",
@@ -5318,7 +5407,7 @@
    "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "eea95f7f5d94",
@@ -6510,6 +6599,35 @@
    "new": false
   },
   {
+   "id": "d831b6ab0131",
+   "title": "Postdoctoral Fellow in Blood Cancer Genetics and Genomics Albert Einstein College of Medicine · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/4fa28167-287a-4383-8d97-e536341631d5",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 90,
+   "matched": [
+    "bioinformatic",
+    "genetics",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 90,
+   "details": "← Positions Postdoctoral Fellow in Blood Cancer Genetics and Genomics Albert Einstein College of Medicine · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position A postdoctoral fellow position is available in the laboratory of Dr. Satish Nandakumar at Albert Einstein College of … ← Positions Postdoctoral Fellow in Blood Cancer Genetics and Genomics Albert Einstein College of Medicine · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … Research topics Genomics Oncology Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "3affda18d302",
    "title": "Postdoctoral Associate: Cancer Bioinformatics, Biostatistics, and Multi-Omics at Baylor College of Medicine, USA",
    "url": "https://researchersjob.com/postdoctoral-associate-cancer-bioinformatics-biostatistics/",
@@ -6873,7 +6991,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Germany",
+   "country": "Poland",
    "kw_score": 80,
    "matched": [
     "epigenomic",
@@ -6889,7 +7007,7 @@
    "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "45e186f4d395",
@@ -6903,7 +7021,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Germany",
+   "country": "Poland",
    "kw_score": 80,
    "matched": [
     "epigenomic",
@@ -6914,6 +7032,63 @@
    "check_advt": false,
    "score": 80,
    "details": "Postdoc | Neurobiology | Molecular Biology | Epigenomics Young Researchers Munich Job Code: 2053 Job Offer from December 12, 2026 A postdoc position is available in the Dioscuri Centre for Chromatin Biology and Epigenomics at the Nencki Institute of Experimental Biology, PAS (Warsaw, Poland) . Our group utilises stem cell models, high-throughput sequencing technologies (ChIP-seq, ATAC-seq, RNA-seq, Hi-C), CRISPR-Cas9-mediated genome editing, and  … Postdoc | Neurobiology | Molecular Biology | Epigenomics Young Researchers Munich Job Code: … 2053 Job Offer from December 12, 2026 A postdoc position is available in the Dioscuri Centre for Chromatin Biology and Epigenomics at the Nencki Institute of Experimental Biology, PAS (Warsaw, Poland) . … Our group utilises stem cell models, high-throughput sequencing technologies (ChIP-seq, ATAC-seq, RNA-seq, Hi-C), CRISPR-Cas9-mediated genome editing, and computational tools to decipher the regulatory networks orchestrating astrocyte functions in mammals and to understand the interplay between chromatin topology and gene expression. … Your tasks",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "55f739389523",
+   "title": "Postdoctoral Researcher in High-Throughput Functional Cancer Genomics (m/f/d) University Hospital Freiburg · Germany · rolling",
+   "url": "https://www.openpostdoc.org/position/39d314f7-a644-4677-be08-2a8c2184ba04",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 80,
+   "matched": [
+    "bioinformatic",
+    "cancer genomics"
+   ],
+   "check_advt": false,
+   "score": 80,
+   "details": "← Positions Postdoctoral Researcher in High-Throughput Functional Cancer Genomics (m/f/d) University Hospital Freiburg · Germany · 🌍 Europe Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Join our team as a postdoctoral fellow to lead a DFG-funded project in functional cancer genomics usi … ← Positions Postdoctoral Researcher in High-Throughput Functional Cancer Genomics (m/f/d) University Hospital Freiburg · Germany · 🌍 Europe Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position Join our team as a postdoctoral fellow to lead a DFG-funded project in functional cancer genomics using cutting-edge high-throughput microscopy. … For further information, please contact us Research topics Genomics Oncology Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "f82944497c2b",
+   "title": "Postdoctoral Scholar — Max Diehn (Stanford Cancer Center) Stanford University · Stanford, CA · rolling",
+   "url": "https://www.openpostdoc.org/position/526b4bab-b4c9-49f1-a527-7394d29a4100",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 80,
+   "matched": [
+    "bioinformatic",
+    "cancer genomics",
+    "computational biology"
+   ],
+   "check_advt": false,
+   "score": 80,
+   "details": "← Positions Postdoctoral Scholar — Max Diehn (Stanford Cancer Center) Stanford University · Stanford, CA · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Diehn Laboratory at Stanford University is seeking a highly motivated postdoctoral scholar to join our i … ← Positions Postdoctoral Scholar — Max Diehn (Stanford Cancer Center) Stanford University · Stanford, CA · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Diehn Laboratory at Stanford University is seeking a highly motivated postdoctoral scholar to join our interdisciplinary team working at the intersection of liquid biopsy, cancer genomics, and computational biology. … Projects can be bench-focused, computationa … Full description on the original posting ↗ Research topics Oncology Genomics Bioinformatics Com",
    "details_checked": true,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
@@ -7848,6 +8023,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "737b371fe56a",
+   "title": "Postdoctoral Scientist – Martens Lab Howard Hughes Medical Institute · United States · rolling",
+   "url": "https://www.openpostdoc.org/position/5101162c-f570-4049-92c4-aeda9ca59db6",
+   "context": "",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "← Positions Postdoctoral Scientist – Martens Lab Howard Hughes Medical Institute · 🇺🇸 United States Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Primary Work Address: 1550 4th Street, Suite 190, San Francisco, CA, 94158-0724 Current HHMI Employees, click here to apply via your Workday  … ← Positions Postdoctoral Scientist – Martens Lab Howard Hughes Medical Institute · 🇺🇸 United States Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … Hanna Martens investigates how aging disrupts the tissue microenvironment by altering extracellular matrix organization, m … Full description on the original posting ↗ Research topics Genomics Stem Cells Biomaterials Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8cd1729bba20",
@@ -9092,7 +9295,7 @@
    "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f47cd4f01d34",
@@ -10698,7 +10901,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
    "new": false,
@@ -10724,7 +10927,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
    "new": false

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T11:41+05:30",
+  "updated": "2026-12-12T22:52+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4450,
-   "open_matches": 423,
-   "urgent": 57,
-   "new_this_run": 5,
+   "total_indexed": 4472,
+   "open_matches": 430,
+   "urgent": 58,
+   "new_this_run": 7,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 21,
-   "postdoc_abroad": 209,
+   "postdoc_abroad": 214,
    "permanent_abroad": 45,
-   "sources_ok": 168,
+   "sources_ok": 166,
    "sources_total": 209
   }
  },
@@ -966,6 +966,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "4eef0b02f6f5",
+   "title": "University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary position",
+   "url": "https://euraxess.ec.europa.eu/jobs/487076",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2026-12-20",
+   "category": "other",
+   "contract": true,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 59,
+   "matched": [
+    "bioinformatic",
+    "multi-omics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "details": "12 Dec 2026 Job Information Organisation/Company Johannes Kepler Universität Research Field Medical sciences Other Researcher Profile First Stage Researcher (R1) Application Deadline 20 Dec 2026 - 23:12 (UTC) Country Austria Type of Contract Other Job Status Other Hours Per Week 40 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No O … Implementation and bioinformatic evaluation of transcript- and protein-based spatial single-cell multi-omics analyses in murine and human lymphoma tissues Functional investigations of lymphoma/immune cell interactions with special consideration of cellular senescence in the context of tumor therapies and interventions with active substances designed to specifically eliminate senescent cells (so-called \"senolytics\") The spectrum of tasks reflect the whole bandwidth of a molecular biology research laboratory (cell culture 2D/3D, RQ-PCR, DNA/RNA sequencing, immunohistochemistry and immunofluorescence, Western blotting and ChIP assays, [imagin",
+   "details_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "b2aed09548bb",
