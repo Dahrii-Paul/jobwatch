@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T00:11+05:30",
+  "updated": "2026-12-12T11:41+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4426,
-   "open_matches": 418,
+   "total_indexed": 4450,
+   "open_matches": 423,
    "urgent": 57,
-   "new_this_run": 7,
+   "new_this_run": 5,
    "saved": 0,
-   "permanent_india": 81,
+   "permanent_india": 82,
    "postdoc_india": 21,
-   "postdoc_abroad": 206,
+   "postdoc_abroad": 209,
    "permanent_abroad": 45,
-   "sources_ok": 166,
+   "sources_ok": 168,
    "sources_total": 209
   }
  },
@@ -55,7 +55,7 @@
    "id": "830a63f9c66c",
    "title": "Senior Bioinformatician",
    "url": "https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing",
-   "context": "Senior Bioinformatician Oxford, Oxfordshire (GB) Grade 8 (from £50,067) Radcliffe Department of Medicine, Univeristy of Oxford We are looking to recruit a highly motivated and experienced Bioinformatician to join the Antoniades group within the Division of Cardiovascular Me... View details Senior Bioinformatician 1 day left",
+   "context": "Senior Bioinformatician Oxford, Oxfordshire (GB) Grade 8 (from £50,067) Radcliffe Department of Medicine, Univeristy of Oxford We are looking to recruit a highly motivated and experienced Bioinformatician to join the Antoniades group within the Division of Cardiovascular Me... View details Senior Bioinformatician Expiring today",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -82,7 +82,7 @@
    "id": "23a7f966b5b9",
    "title": "Talent Recruitment Announcement at the College of Artificial Intelligence",
    "url": "https://www.nature.com/naturecareers/job/12864821/talent-recruitment-announcement-at-the-college-of-artificial-intelligence/?LinkSource=PremiumListing",
-   "context": "Talent Recruitment Announcement at the College of Artificial Intelligence Wuhan, Hubei (CN) Competitive salary Huazhong Agricultural University (HZAU) Join HZAU's global faculty team to advance research with competitive benefits. View details Talent Recruitment Announcement at the College of Artificial Intelligence 3 days left",
+   "context": "Talent Recruitment Announcement at the College of Artificial Intelligence Wuhan, Hubei (CN) Competitive salary Huazhong Agricultural University (HZAU) Join HZAU's global faculty team to advance research with competitive benefits. View details Talent Recruitment Announcement at the College of Artificial Intelligence 2 days left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -1581,7 +1581,7 @@
    "last_seen": "2026-12-12",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d8a2068122aa",

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-11T18:41:50Z</updated>
+  <updated>2026-12-12T06:11:16Z</updated>
   <entry>
     <title>Postdoctoral or PhD Position in Computational Genomics at RWTH Aachen University, Germany</title>
     <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics/"/>
@@ -16,6 +16,20 @@
     <id>urn:jobwatch:d544f009986b</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-04 · score 88</summary>
+  </entry>
+  <entry>
+    <title>Regular Faculty Recruitment in NIT Andhra Pradesh, Tadepalligudem, India</title>
+    <link href="https://researchersjob.com/faculty-recruitment-in-nit-andhra/"/>
+    <id>urn:jobwatch:49711639c129</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[permanent] Researchersjob.com · India · Deadline 2027-01-10 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow (CBDS/OJ) National University of Singapore · Singapore ·</title>
+    <link href="https://www.openpostdoc.org/position/ac1840e3-63e5-41f3-9b88-9a0a5e22f306"/>
+    <id>urn:jobwatch:6071affaf79d</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Singapore · Deadline 2027-06-11 · score 84</summary>
   </entry>
   <entry>
     <title>Postdoctoral Position: Machine Learning for Spatial Transcriptomics and Virtual Tissue Modelling, France</title>
@@ -32,6 +46,20 @@
     <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 55</summary>
   </entry>
   <entry>
+    <title>Postdoc | Neurobiology | Molecular Biology | Epigenomics</title>
+    <link href="https://www.mpg.de/job-51fffff4cef6ac3ea8f9e300aa79b5c8"/>
+    <id>urn:jobwatch:9ebad6769086</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 80</summary>
+  </entry>
+  <entry>
+    <title>Postdoc | Neurobiology | Molecular Biology | Epigenomics</title>
+    <link href="https://www.mpg.de/job-8c0a5c3f4ad49adba0ce19c776911cf2"/>
+    <id>urn:jobwatch:45e186f4d395</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 80</summary>
+  </entry>
+  <entry>
     <title>Senior Bioinformatics Research Scientist St Jude Children's Research Hospital · United States · rolling</title>
     <link href="https://www.openpostdoc.org/position/37ce4748-cf47-4c4e-8a05-36cb34d71dad"/>
     <id>urn:jobwatch:93df0917cfe3</id>
@@ -44,6 +72,13 @@
     <id>urn:jobwatch:97fb57c1ae01</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 55</summary>
+  </entry>
+  <entry>
+    <title>1-2 Teaching assistants in psychiatric genomics</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:995275/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:9ac5a59d4d4b</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 53</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher in Computational Biology – Choi Lab, UT Southwestern, USA</title>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:181db611e2ad</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 55</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral studies in developmental lineage tracing of the brain and choroid plexus (scholarship)</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:988606/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:c77c5c1c5417</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
-  </entry>
-  <entry>
-    <title>Assistant, Associate &amp; Full Professor — Biochemical Engineering, Biotechnology &amp; Biological Sciences (Rolling Advt. AP-2 / PROF-2)</title>
-    <link href="https://zoombio.org/jobs/assistant-associate-and-full-professor-biochemical-engineering-biotechnology-and-iitdbio"/>
-    <id>urn:jobwatch:3fd7eb92318a</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Assistant, Associate &amp; Full Professor — Department of Biosciences &amp; Bioengineering (BSBE) (Rolling Advt. L-10/25-26)</title>
-    <link href="https://zoombio.org/jobs/assistant-associate-and-full-professor-department-of-biosciences-and-bioengineering-bsbe-iitbbsb"/>
-    <id>urn:jobwatch:4be28f113c06</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Rolling Faculty Positions — Department of Biological Sciences and Bioengineering (BSBE)</title>
-    <link href="https://zoombio.org/jobs/rolling-faculty-positions-department-of-biological-sciences-and-bioengineering-bsbe-iit-iitkbsb"/>
-    <id>urn:jobwatch:5d13815872a3</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Faculty Positions (Reader / Assistant Professor &amp; Associate Professor) in Biological Sciences</title>
-    <link href="https://zoombio.org/jobs/faculty-positions-reader-assistant-professor-and-associate-professor-in-biological-ncbsfac"/>
-    <id>urn:jobwatch:c7f6e2045c5b</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>[permanent] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-31 · score 45</summary>
   </entry>
 </feed>
