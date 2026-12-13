@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T22:52+05:30",
+  "updated": "2026-12-13T10:25+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,14 +10,14 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4472,
-   "open_matches": 430,
+   "total_indexed": 4479,
+   "open_matches": 425,
    "urgent": 58,
-   "new_this_run": 7,
+   "new_this_run": 0,
    "saved": 0,
    "permanent_india": 82,
-   "postdoc_india": 21,
-   "postdoc_abroad": 214,
+   "postdoc_india": 20,
+   "postdoc_abroad": 211,
    "permanent_abroad": 45,
    "sources_ok": 166,
    "sources_total": 209
@@ -25,64 +25,10 @@
  },
  "jobs": [
   {
-   "id": "cf9260ea09f7",
-   "title": "ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply",
-   "url": "https://www.biotecnika.org/2026/11/icrisat-research-associate-job-pigeonpea-genomics/",
-   "context": "ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply The ICRISAT Research Associate Job invites applications for the position of Research Associate (Pulses Pre-Breeding) located at Patancheru, Hyderabad, Telangana. Qualifications required: PhD in Genetics and Plant Breeding. ICRISAT Research Associate Job Details Position: National Project Workforce – Research Associate (Pulses Pre-Breeding) Location: ICRISAT HQ, […]",
-   "source_id": "biotecnika",
-   "source_name": "Biotecnika (life-science job news)",
-   "published": "2026-11-18",
-   "deadline": "2026-12-12",
-   "details": "Table of Contents Toggle ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply ICRISAT Research Associate Job Details Key Responsibilities Eligibility Criteria How to Apply ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply The ICRISAT Research Associate Job invites applications for the position of Research Associate (Pulses Pre-Breeding) located at Patancheru, Hyderabad, Telangana. Qualifications required … Table of Contents Toggle ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply ICRISAT Research Associate Job Details Key Responsibilities Eligibility Criteria How to Apply ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply The ICRISAT Research Associate Job invites applications for the position of Research Associate (Pulses Pre-Breeding) located at Patancheru, Hyderabad, Telangana. … Harvest untapped genetic diversity from crop wild relatives by executing wide crosses, cytogenetic characterizations, and genomic characterization of pigeonpea gene pool. … Supervision of computational genomic analysis",
-   "details_checked": true,
-   "category": "postdoc",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 44,
-   "matched": [
-    "genomics"
-   ],
-   "check_advt": false,
-   "score": 44,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "830a63f9c66c",
-   "title": "Senior Bioinformatician",
-   "url": "https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing",
-   "context": "Senior Bioinformatician Oxford, Oxfordshire (GB) Grade 8 (from £50,067) Radcliffe Department of Medicine, Univeristy of Oxford We are looking to recruit a highly motivated and experienced Bioinformatician to join the Antoniades group within the Division of Cardiovascular Me... View details Senior Bioinformatician Expiring today",
-   "source_id": "naturecareers",
-   "source_name": "Nature Careers",
-   "published": null,
-   "deadline": "2026-12-12",
-   "category": "other",
-   "contract": false,
-   "region": "abroad",
-   "country": "International",
-   "kw_score": 40,
-   "matched": [
-    "bioinformatic"
-   ],
-   "check_advt": false,
-   "score": 40,
-   "details": "Senior Bioinformatician Employer Radcliffe Department of Medicine, Univeristy of Oxford Location Oxford, Oxfordshire (GB) Salary Grade 8 (from £50,067) Closing date 12 Dec 2026 View more categories View less categories Discipline Health Science Job Type Bioinformatician Employment - Hours Full time Duration Fixed term Qualification PhD Sector Academia Apply on website (This will open in a new window from which you will be automatically redirected … Senior Bioinformatician Employer Radcliffe Department of Medicine, Univeristy of Oxford Location Oxford, Oxfordshire (GB) Salary Grade 8 (from £50,067) Closing date 12 Dec 2026 View more categories View less categories Discipline Health Science Job Type Bioinformatician Employment - Hours Full time Duration Fixed term Qualification PhD Sector Academia Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 seconds) Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details We are looking to recruit a high",
-   "details_checked": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-12",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
    "id": "23a7f966b5b9",
    "title": "Talent Recruitment Announcement at the College of Artificial Intelligence",
    "url": "https://www.nature.com/naturecareers/job/12864821/talent-recruitment-announcement-at-the-college-of-artificial-intelligence/?LinkSource=PremiumListing",
-   "context": "Talent Recruitment Announcement at the College of Artificial Intelligence Wuhan, Hubei (CN) Competitive salary Huazhong Agricultural University (HZAU) Join HZAU's global faculty team to advance research with competitive benefits. View details Talent Recruitment Announcement at the College of Artificial Intelligence 2 days left",
+   "context": "Talent Recruitment Announcement at the College of Artificial Intelligence Wuhan, Hubei (CN) Competitive salary Huazhong Agricultural University (HZAU) Join HZAU's global faculty team to advance research with competitive benefits. View details Talent Recruitment Announcement at the College of Artificial Intelligence 1 day left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -102,7 +48,7 @@
    "details": "Talent Recruitment Announcement at the College of Artificial Intelligence Employer Huazhong Agricultural University (HZAU) Location Wuhan, Hubei (CN) Salary Competitive salary Closing date 14 Dec 2026 View more categories View less categories Discipline Applied Science , Chemistry , Computing , Engineering , Mathematics , Physics Job Type Engineer , Faculty Member , Principal Investigator , Professor , Project Manager , Researcher Employment - Ho … Scientist in Phenomics Intelligent Equipment R&D Design and develop intelligent equipment for plant phenomics. … Postdoctoral Fellow in Phenomics Develop and integrate next-generation plant phenotyping platforms, with a focus on multi-sensor data fusion and automated control systems. … Participate deeply in multi-omics research, such as phenomics and spatiotemporal omics, and contribute to the interpretation and experimental validation of biological phenomena. … Work closely with bioinformatics and geospatial information teams to provide robust biological data and theoretical support for the “digital design breeding” platform.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -131,7 +77,7 @@
    "check_advt": false,
    "score": 63,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -157,7 +103,7 @@
    "check_advt": false,
    "score": 95,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -217,7 +163,7 @@
    "details": "← Positions Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver · 🇨🇦 Canada Biology Medicine Bioinformatics Deadline 2026-12-15 · 35 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Job Title Postdoctoral Research Fellow Job Category Faculty Non Bargaining Job Family G … ← Positions Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver · 🇨🇦 Canada Biology Medicine Bioinformatics Deadline 2026-12-15 · 35 days left ↗ Aggregated listing Collected from the institution's own careers page. … Starting salary will be commensurate with experi … Full description on the original posting ↗ Research topics Genomics Proteomics Bioinformatics Microbiology Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -307,7 +253,7 @@
    "check_advt": false,
    "score": 67,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -332,7 +278,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -361,7 +307,7 @@
    "check_advt": false,
    "score": 63,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -390,7 +336,7 @@
    "check_advt": false,
    "score": 55,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -419,7 +365,7 @@
    "check_advt": false,
    "score": 53,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -447,7 +393,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -477,7 +423,7 @@
    "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Postdoctoral Researcher in Pharmacometrics, AI and Molecular Imaging Deadline 16 Dec ’26 Published today Vacancy ID 260831 Apply now 15 days remaining Save Research fields Pharmacological sciences Job types Research, development, innovation; Postdoc Education level University graduate Weekly hours 28—36 hours per week Salary indication max. €4464 per month L … Development of Analytics Pipelines, which focuses on creating innovative workflows for image analysis, omics integration, AI applications, and pharmacometric modeling. … - collaborating closely with clinicians, imaging scientists, pharmacologists, bioinformaticians, and industry partners; … - publishing results in international journals and presenting findings at scientific conferences; … - a PhD degree in Pharmacometrics, Clinical Pharmacology, Bioinformatics, Data Science, Biostatistics, Biomedical Engineering, Computational Biology, or a related discipline;",
    "details_checked": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -502,7 +448,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -527,7 +473,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -582,7 +528,7 @@
    "check_advt": false,
    "score": 50,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -718,7 +664,7 @@
    "details": "Skip to main content Back to search results Postdoctoral Research Associate The University of Edinburgh - College of Sciences & Engineering - School of Biological Sciences Location: Edinburgh Salary: £41,885 to £49,798 per annum (Grade 7) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 20th November 2026 Closes: 7th December 2026 Job Ref: 14959 Full-time: 35 hours per week Fixed-term: for 36 months The opportunity: We are looking f … This project aims to deliver a fully interoperable suite of lab protocols, open access reagents, bioinformatic pipelines and genomic epidemiological analysis tools to facilitate a universal, global approach to pathogen genomic surveillance. … The successful candidate will join Andrew Rambaut’s lab in the Institute of Ecology and Evolution, University of Edinburgh, to focus on building analytical tools for genomic epidemiology, and more generally investigating the evolution of viral pathogens to better understand to viral emergence in human populations. … Applicants must have a PhD (or to be completed in 3 months) in genomic epidemiology, e",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -743,7 +689,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -771,7 +717,7 @@
    "details": "← Positions PostDoc Taracena Lab Cornell University, Entomology/CALS · 🇺🇸 United States Ecology & Environment Biology Bioinformatics Deadline 2026-12-18 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Academic Job Description Department of Entomology Postdoctoral Associate — Sexual Dimorphism of  … ← Positions PostDoc Taracena Lab Cornell University, Entomology/CALS · 🇺🇸 United States Ecology & Environment Biology Bioinformatics Deadline 2026-12-18 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. … The questions we probe and … Full description on the original posting ↗ Research topics Genomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -798,7 +744,7 @@
    "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help PhD students turn ultrasound data into clinical tools that i... Deadline 18 Dec ’26 Published today V … In addition, you will publish in leading journals, present at national and international conferences, and represent the lab in consortium meetings. … a PhD in artificial intelligence, computer science, medical data science, bioinformatics, engineering or a related field; … You will work alongside PhD candidates, clinicians, engineers and consortium partners within Dutch4AI and the WomAIn European consortium. … Partly remote working within the Netherlands is possible, combined with regular meetings and activities at Amsterdam UMC.",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -881,7 +827,7 @@
    "check_advt": false,
    "score": 49,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -909,7 +855,7 @@
    "details": "Alumni Scientist Directory BRIC RGCB Mail Search Temporary Position Available Adv. 30/2026 | 07.12.2026 Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project entitled \"Innovative Science and Technology Interventions in Non-Farm Traditional Occupations for Cultural Sustainability” under the guidance of Dr. Anish N P , Deputy Registrar (Academic Affairs) at B … support Kalarippayattu studies through sample planning and biomarker analysis; … and work with specialists to communicate findings accurately Candidates with experience in the areas mentioned in the Job description are preferred. … 1308475 This website belongs to BRIC - RGCB Department of Biotechnology, Government of India. … Advertisement for Technical positions LABORATORY TECHNOLOGIST INTERN Project Research Scientist - I Junior Research Fellow 2nd National Symposium on Mass Spectrometry-Based Omics in Disease Biology (NSMS 2027) PhD Admission - January 2027 ▶ ❚❚",
    "details_checked": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -962,7 +908,7 @@
    "check_advt": false,
    "score": 75,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -979,7 +925,7 @@
    "category": "other",
    "contract": true,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Austria",
    "kw_score": 59,
    "matched": [
     "bioinformatic",
@@ -991,10 +937,10 @@
    "details": "12 Dec 2026 Job Information Organisation/Company Johannes Kepler Universität Research Field Medical sciences Other Researcher Profile First Stage Researcher (R1) Application Deadline 20 Dec 2026 - 23:12 (UTC) Country Austria Type of Contract Other Job Status Other Hours Per Week 40 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No O … Implementation and bioinformatic evaluation of transcript- and protein-based spatial single-cell multi-omics analyses in murine and human lymphoma tissues Functional investigations of lymphoma/immune cell interactions with special consideration of cellular senescence in the context of tumor therapies and interventions with active substances designed to specifically eliminate senescent cells (so-called \"senolytics\") The spectrum of tasks reflect the whole bandwidth of a molecular biology research laboratory (cell culture 2D/3D, RQ-PCR, DNA/RNA sequencing, immunohistochemistry and immunofluorescence, Western blotting and ChIP assays, [imagin",
    "details_checked": true,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b2aed09548bb",
@@ -1023,7 +969,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1054,7 +1000,7 @@
    "details": "Postdoctoral Fellow in Microbial Evolution Stockholm University Share: Facebook Twitter LinkedIn Email Application deadline December 21, 2026 Read more and apply SciLifeLab / Careers / Postdoctoral Fellow in Microbial Evolution The Department of Ecology, Environment and Plant Sciences (DEEP) conducts research and education at the Arrhenius Laboratories on the Frescati campus. We are approximately 100 staff members, including doctoral students and … Environmental sampling, and cultivation and co-cultivation of unicellular eukaryotes and prokaryotes Microscopy, including time-lapse and high-content imaging, along with single-cell isolation and sorting Molecular laboratory work, including sample preparation for sequencing Analysis of large-scale genomic, transcriptomic, and single-cell sequencing data Phylogenetic and comparative genomic analyses Publication of results and presentation at international conferences Qualification requirements In order to qualify for a Postdoctoral position, applicants are required to hold a Swedish doctoral degree or an equivalent relevant degree from ano",
    "details_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1079,7 +1025,7 @@
    "details": " \n \nBRIC- NATIONAL AGRI-FOOD AND BIOMANUFACURING INSTITUTE (NABI) \n[An autonomous institute of Department of Biotechnology (GoI)]  \nSector-81, Knowledge City, S.A.S. NAGAR – 140308 (Punjab) \n \n \nApply online \n \nhttps://recruitment.nabi.res.in/nabiAT/login ",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1104,7 +1050,7 @@
    "details": " \n \nBRIC- NATIONAL AGRI-FOOD AND BIOMANUFACURING INSTITUTE (NABI) \n[An autonomous institute of Department of Biotechnology (GoI)]  \nSector-81, Knowledge City, S.A.S. NAGAR – 140308 (Punjab) \n \n \nApply online \n \nhttps://recruitment.nabi.res.in/nabiAT/login ",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1154,7 +1100,7 @@
    "details": " \n \nPlease click below to pay fee: \n \nhttps://onlinesbi.sbi.bank.in/sbicollect/icollecthome.htm?corpID=936264 ",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1179,7 +1125,7 @@
    "details": " \n \nPlease click below to pay fee: \n \nhttps://onlinesbi.sbi.bank.in/sbicollect/icollecthome.htm?corpID=936264 ",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1265,7 +1211,7 @@
    "details": "Skip to main content Back to search results Postdoctoral Research Assistant in Computational Microbiome Science University of Oxford - Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS) Location: Oxford Salary: £40,178 to £48,700 per annum: Grade 7 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 9th December 2026 Closes: 22nd December 2026 Job Ref: 190358 Grade 7: Salary in the range of £40,178- … Computational Biology, Bioinformatics, Data Science, Computer Science, Microbiome Science or a related field). … You will have specialist knowledge in the computational analysis of microbiome data, including one or more of shotgun metagenomics, metatranscriptomics, metabolomics or metaproteomics. … A strong academic track record relative to career stage, demonstrated through peer-reviewed publications and/or contributions to computational methods, software or bioinformatics resources, is essential. … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like to receive email commu",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1297,7 +1243,7 @@
    "check_advt": false,
    "score": 63,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1325,7 +1271,7 @@
    "check_advt": false,
    "score": 54,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1445,7 +1391,7 @@
    "id": "415facf2dc58",
    "title": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain",
    "url": "https://www.nature.com/naturecareers/job/12866060/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/",
-   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 41 days ago",
+   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 49 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -1463,7 +1409,7 @@
    "details": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 23 Dec 2026 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This wil … Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 23 Dec 2026 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 seconds) Save job Click to add the job to your shortlist You need to sign in or create an account ",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1579,7 +1525,7 @@
    "check_advt": false,
    "score": 69,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1607,7 +1553,7 @@
    "check_advt": false,
    "score": 59,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false
@@ -1638,7 +1584,66 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "b41c71e5cd88",
+   "title": "Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026",
+   "url": "https://euraxess.ec.europa.eu/jobs/484627",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2026-12-27",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 84,
+   "matched": [
+    "bioinformatic",
+    "single-cell",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 84,
+   "details": "2 Dec 2026 Job Information Organisation/Company The International Institute of Molecular Mechanisms and Machines Polish Academy of Sciences Research Field Biological sciences » Biology Researcher Profile Recognised Researcher (R2) Positions Postdoc Positions Application Deadline 27 Dec 2026 - 23:59 (Europe/Warsaw) Country Poland Type of Contract Temporary Job Status Full-time Hours Per Week 40 Offer Starting Date 11 Jan 2027 Is the job funded thr … IMol has been established to conduct scientific research and provide training in the fields of biological, chemical, medical, biotechnological, bioinformatics, biophysical, pharmacological, and similar sciences, in the international environment conducive to collaborative efforts, research and development interactions with the biotechnological industry, and wide dissemination of our results. … Genome engineering (CRISPR-Cas9) Single-cell and bulk transcriptomics Translational profiling (e.g., polysome-seq) In vitro stem cell models and in vivo differentiation systems Mass spectrometry We maintain close collaborations with experts in bioinfo",
+   "details_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "4944130eb4b4",
+   "title": "Doctoral Researcher in Molecular Biology of Transcription at University of Helsinki, Finland",
+   "url": "https://researchersjob.com/doctoral-researcher-in-molecular-biology-2/",
+   "context": "Summary The Faculty of Medicine at the University of Helsinki invites applications for a Doctoral Researcher (PhD Trainee) position within Dr. Harri M. Itkonen’s research group. The project focuses on the molecular biology of transcription, specifically studying transcriptional networks in cancer cells to develop novel therapies for aggressive prostate cancer and improve radiation therapy outcomes. […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-11-24",
+   "deadline": "2026-12-27",
+   "details": "Summary The Faculty of Medicine at the University of Helsinki invites applications for a Doctoral Researcher (PhD Trainee) position within Dr. Harri M. Itkonen’s research group. The project focuses on the molecular biology of transcription, specifically studying transcriptional networks in cancer cells to develop novel therapies for aggressive prostate cancer and improve radiation therapy outcomes. Designation Doctoral Researcher (PhD Trainee) De … The project aims to develop biomarkers that predict sensitivity to Radiation Therapy (RT) and identify combinatorial therapies to enhance its efficacy. … Techniques used include cell biology, organoid technology, live-cell imaging, mass spectrometry, ChIP-, SLAM-, and RNA-seq. … Must hold, or soon receive, an MSc degree in Bioinformatics, Molecular Biology, or a related field . … Proficiency in command-line based tools (Linux) for bioinformatics or excellent skills in molecular biology.",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "Finland",
+   "kw_score": 40,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "molecular biology",
+    "rna-seq"
+   ],
+   "check_advt": false,
+   "score": 40,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-13",
    "status": "open",
    "match": true,
    "new": false

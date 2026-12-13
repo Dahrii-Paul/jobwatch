@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-12 22:52
+## Live stats · updated 2026-12-13 10:25
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **430** |
+| 🎯 Open matches | **425** |
 | 🏛️ Permanent posts — India | **82** |
-| 🔬 Postdocs / fellowships — India | **21** |
-| ✈️ Postdocs / fellowships — abroad | **214** |
+| 🔬 Postdocs / fellowships — India | **20** |
+| ✈️ Postdocs / fellowships — abroad | **211** |
 | 🌍 Permanent / faculty — abroad | **45** |
 | ⏰ Closing within 14 days | **58** |
-| 🆕 New this run | **7** |
+| 🆕 New this run | **0** |
 | 📡 Sources working | **166 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [ICRISAT Hyderabad Research Associate Job – Pigeonpea Genomics, PhD Apply](https://www.biotecnika.org/2026/11/icrisat-research-associate-job-pigeonpea-genomics/) | postdoc | India | 2026-12-12 |
-| 🔴 **0d** | [Senior Bioinformatician](https://www.nature.com/naturecareers/job/12867227/senior-bioinformatician/?LinkSource=PremiumListing) | other | International | 2026-12-12 |
-| 🔴 **2d** | [Talent Recruitment Announcement at the College of Artificial Intelligence](https://www.nature.com/naturecareers/job/12864821/talent-recruitment-announcement-at-the-college-of-artificial-intelligence/?LinkSource=PremiumListing) | postdoc | International | 2026-12-14 |
-| 🔴 **2d** | [Postdoctoral Position in Protein Design and Agentic Biology at Duke University, USA](https://researchersjob.com/postdoctoral-position-in-protein-design/) | postdoc | United States | 2026-12-14 |
-| 🔴 **3d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2026-12-15 |
-| 🔴 **3d** | [Post-Doc Position in Computational Genomics and High-Throughput Genome Editing at VIB-KU L](https://researchersjob.com/post-doc-position-in-computational-genomics/) | postdoc | Belgium | 2026-12-15 |
-| 🔴 **3d** | [Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·](https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1) | postdoc | Canada | 2026-12-15 |
-| 🔴 **3d** | [Faculty Positions in Academy of Artificial Intelligence and Advanced Technology (Full Rank](https://www.timeshighereducation.com/unijobs/listing/414575/faculty-positions-in-academy-of-artificial-intelligence-and-advanced-technology-full-rank-/?LinkSource=PremiumListing) | permanent | China | 2026-12-15 |
-| 🔴 **3d** | [Research Update: 04 October 2026- Career options with Researchersjob](https://researchersjob.com/research-update-04-october-2026/) | postdoc | Canada | 2026-12-15 |
-| 🔴 **3d** | [BRIC-ILS Recruitment 2026: Apply Online for Research Associate & Project Associate Positio](https://researchersjob.com/bric-ils-recruitment-2026/) | project | India | 2026-12-15 |
-| 🔴 **3d** | [Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics University of California,](https://www.openpostdoc.org/position/cf96cde2-81a6-4f74-9c51-91bf25cfedd2) | postdoc | International | 2026-12-15 |
-| 🔴 **3d** | [Postdoctoral Fellowships in Vascular Biology at Karolinska Institutet, Sweden](https://researchersjob.com/postdoctoral-fellowships-in-vascular-biology/) | postdoc | Sweden | 2026-12-15 |
-| 🔴 **3d** | [IISc Bangalore Gates Foundation Project Jobs 2026 / Project Associate II, Postdoc & Techni](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc/) | project | India | 2026-12-15 |
-| 🔴 **3d** | [St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment / Biotech, ](https://www.biotecnika.org/2026/12/st-xaviers-college-scientist-recruitment-2026/) | permanent | India | 2026-12-15 |
-| 🔴 **3d** | [Multiple Govt Job Vacancies at Indian Institute of Science, Bengaluru / Apply Online Here](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc-2/) | postdoc | India | 2026-12-15 |
+| 🔴 **1d** | [Talent Recruitment Announcement at the College of Artificial Intelligence](https://www.nature.com/naturecareers/job/12864821/talent-recruitment-announcement-at-the-college-of-artificial-intelligence/?LinkSource=PremiumListing) | postdoc | International | 2026-12-14 |
+| 🔴 **1d** | [Postdoctoral Position in Protein Design and Agentic Biology at Duke University, USA](https://researchersjob.com/postdoctoral-position-in-protein-design/) | postdoc | United States | 2026-12-14 |
+| 🔴 **2d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2026-12-15 |
+| 🔴 **2d** | [Post-Doc Position in Computational Genomics and High-Throughput Genome Editing at VIB-KU L](https://researchersjob.com/post-doc-position-in-computational-genomics/) | postdoc | Belgium | 2026-12-15 |
+| 🔴 **2d** | [Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·](https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1) | postdoc | Canada | 2026-12-15 |
+| 🔴 **2d** | [Faculty Positions in Academy of Artificial Intelligence and Advanced Technology (Full Rank](https://www.timeshighereducation.com/unijobs/listing/414575/faculty-positions-in-academy-of-artificial-intelligence-and-advanced-technology-full-rank-/?LinkSource=PremiumListing) | permanent | China | 2026-12-15 |
+| 🔴 **2d** | [Research Update: 04 October 2026- Career options with Researchersjob](https://researchersjob.com/research-update-04-october-2026/) | postdoc | Canada | 2026-12-15 |
+| 🔴 **2d** | [BRIC-ILS Recruitment 2026: Apply Online for Research Associate & Project Associate Positio](https://researchersjob.com/bric-ils-recruitment-2026/) | project | India | 2026-12-15 |
+| 🔴 **2d** | [Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics University of California,](https://www.openpostdoc.org/position/cf96cde2-81a6-4f74-9c51-91bf25cfedd2) | postdoc | International | 2026-12-15 |
+| 🔴 **2d** | [Postdoctoral Fellowships in Vascular Biology at Karolinska Institutet, Sweden](https://researchersjob.com/postdoctoral-fellowships-in-vascular-biology/) | postdoc | Sweden | 2026-12-15 |
+| 🔴 **2d** | [IISc Bangalore Gates Foundation Project Jobs 2026 / Project Associate II, Postdoc & Techni](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc/) | project | India | 2026-12-15 |
+| 🔴 **2d** | [St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment / Biotech, ](https://www.biotecnika.org/2026/12/st-xaviers-college-scientist-recruitment-2026/) | permanent | India | 2026-12-15 |
+| 🔴 **2d** | [Multiple Govt Job Vacancies at Indian Institute of Science, Bengaluru / Apply Online Here](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc-2/) | postdoc | India | 2026-12-15 |
+| 🔴 **3d** | [Postdoctoral Researcher in Pharmacometrics, AI and Molecular Imaging As a Postdoctoral Res](https://www.academictransfer.com/en/jobs/366008/postdoctoral-researcher-in-pharmacometrics-ai-and-molecular-imaging/) | postdoc | Netherlands | 2026-12-16 |
+| 🔴 **3d** | [Research Associate in Bioinformatics](https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics) | postdoc | United Kingdom | 2026-12-16 |
 <!-- STATS:END -->
 
 ---
