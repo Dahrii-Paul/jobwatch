@@ -2,7 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-13T04:55:55Z</updated>
+  <updated>2026-12-13T16:40:51Z</updated>
+  <entry>
+    <title>Postdoctoral or PhD Position in Computational Genomics – RWTH Aachen University, Germany</title>
+    <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics-2/"/>
+    <id>urn:jobwatch:7d71634bc488</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2026-12-25 · score 74</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral position: study of a membrane transceptor (M/F)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487210"/>
+    <id>urn:jobwatch:ad5d7272c71c</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-02 · score 43</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in bacteriophage biology</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487203"/>
+    <id>urn:jobwatch:04857a7efa84</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-08 · score 77</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral studies in Bioinformatics focusing on RNA biology and metabolic disease (scholarship)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487204"/>
+    <id>urn:jobwatch:65d7a4779b63</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-04-30 · score 69</summary>
+  </entry>
+  <entry>
+    <title>University Assistant Post Doc – RNA bioinformatics at University of Vienna, Austria</title>
+    <link href="https://researchersjob.com/university-assistant-post-doc-rna-bioinformatics-2/"/>
+    <id>urn:jobwatch:4d681c120751</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 40</summary>
+  </entry>
   <entry>
     <title>University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary position</title>
     <link href="https://euraxess.ec.europa.eu/jobs/487076"/>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:727572caebac</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · Australia · Deadline 2028-12-31 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate – Breast Cancer Biology at St. Jude Children’s Research Hospital, USA</title>
-    <link href="https://researchersjob.com/postdoctoral-research-associate-breast-cancer/"/>
-    <id>urn:jobwatch:3a12f2566c8c</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 77</summary>
-  </entry>
-  <entry>
-    <title>IISc Bangalore Gates Foundation Project Jobs 2026 | Project Associate II, Postdoc &amp; Technician Posts in Iron &amp; Gut Microbiome Research – Apply by 15 Dec</title>
-    <link href="https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc/"/>
-    <id>urn:jobwatch:0c118c7b4221</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Multiple Govt Job Vacancies at Indian Institute of Science, Bengaluru | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc-2/"/>
-    <id>urn:jobwatch:b12fd1e41d69</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Postdoctor in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History</title>
-    <link href="https://www.scilifelab.se/career/postdoctor-in-ai-for-transposable-elements-tes-genome-evolution-and-biodiversity/"/>
-    <id>urn:jobwatch:0be7b2916688</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-12 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Post-Doctoral Associate in the Division Science (Biology) - Dr. Kenichiro Kamei</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418148/post-doctoral-associate-in-the-division-science-biology-dr-kenichiro-kamei/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:a6c03a5c7a18</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · United Arab Emirates · Deadline 2027-01-29 · score 88</summary>
   </entry>
 </feed>

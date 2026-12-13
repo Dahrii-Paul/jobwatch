@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-13T10:25+05:30",
+  "updated": "2026-12-13T22:10+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4479,
-   "open_matches": 425,
-   "urgent": 58,
-   "new_this_run": 0,
+   "total_indexed": 4515,
+   "open_matches": 431,
+   "urgent": 60,
+   "new_this_run": 5,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 20,
-   "postdoc_abroad": 211,
+   "postdoc_abroad": 217,
    "permanent_abroad": 45,
-   "sources_ok": 166,
+   "sources_ok": 165,
    "sources_total": 209
   }
  },
@@ -1217,6 +1217,31 @@
    "new": false
   },
   {
+   "id": "098b31825a26",
+   "title": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647",
+   "context": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley · closes 2026-12-22",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2026-12-22",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 65,
+   "matched": [
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-13",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
    "id": "cd03e3cb3cf5",
    "title": "Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tampere University, Finland",
    "url": "https://researchersjob.com/postdoctoral-research-fellow-in-ai-2/",
@@ -1498,6 +1523,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "7d71634bc488",
+   "title": "Postdoctoral or PhD Position in Computational Genomics – RWTH Aachen University, Germany",
+   "url": "https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics-2/",
+   "context": "Job Summary The Institute for Computational Genomics at Universitätsklinikum Aachen is seeking a motivated Postdoctoral or PhD researcher to work on the DFG-funded project “Methods for Unsupervised Analysis of Multiscale and Multimodal Single-Cell Disease Atlases.” The role focuses on developing innovative models based on optimal transport and deep learning to integrate multimodal single-cell data and […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-13",
+   "deadline": "2026-12-25",
+   "details": "Job Summary The Institute for Computational Genomics at Universitätsklinikum Aachen is seeking a motivated Postdoctoral or PhD researcher to work on the DFG-funded project “Methods for Unsupervised Analysis of Multiscale and Multimodal Single-Cell Disease Atlases.” The role focuses on developing innovative models based on optimal transport and deep learning to integrate multimodal single-cell data and identify molecular markers for various diseas … Job Summary The Institute for Computational Genomics at Universitätsklinikum Aachen is seeking a motivated Postdoctoral or PhD researcher to work on the DFG-funded project “Methods for Unsupervised Analysis of Multiscale and Multimodal Single-Cell Disease Atlases.” The role focuses on developing innovative models based on optimal transport and deep learning to integrate multimodal single-cell data and identify molecular markers for various disease states. … Designation Postdoctoral or PhD Position (f/m/d) Research Area Computational Genomics, Bioinformatics, Deep Learning Location Aachen, Germany Duration 3 years (with option for prolongat",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 74,
+   "matched": [
+    "bioinformatic",
+    "computational genomics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 74,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "fef1875b2015",
