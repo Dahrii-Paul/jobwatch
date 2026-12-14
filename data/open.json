@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14T09:30+05:30",
+  "updated": "2026-12-14T23:29+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4515,
-   "open_matches": 426,
+   "total_indexed": 4548,
+   "open_matches": 430,
    "urgent": 60,
-   "new_this_run": 0,
+   "new_this_run": 4,
    "saved": 0,
    "permanent_india": 80,
    "postdoc_india": 20,
-   "postdoc_abroad": 214,
+   "postdoc_abroad": 218,
    "permanent_abroad": 45,
-   "sources_ok": 165,
+   "sources_ok": 160,
    "sources_total": 209
   }
  },
@@ -3779,6 +3779,35 @@
    "new": false
   },
   {
+   "id": "93ca3500adc2",
+   "title": "Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · Europe ·",
+   "url": "https://www.openpostdoc.org/position/5915cf2f-e46a-4cc2-9c98-6e6ff941ae56",
+   "context": "Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · Europe · closes 2027-01-12",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-12",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 79,
+   "matched": [
+    "bioinformatic",
+    "data-driven life science",
+    "evolution"
+   ],
+   "check_advt": false,
+   "score": 79,
+   "details": "← Positions Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · 🌍 Europe Bioinformatics Deadline 2027-01-12 · 29 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The position is part of a five-year research pr … ← Positions Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · 🌍 Europe Bioinformatics Deadline 2027-01-12 · 29 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The position is part of a five-year research program funded through the SciLifeLab and Wallenberg National Program for Data-Driven Life Science, which aims to develop and apply AI and related computational approaches to understand the evolution of biodiversity (see the lab website for more details: … ",
+   "details_checked": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "0be7b2916688",
    "title": "Postdoctor in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History",
    "url": "https://www.scilifelab.se/career/postdoctor-in-ai-for-transposable-elements-tes-genome-evolution-and-biodiversity/",
@@ -4285,6 +4314,33 @@
    "new": false
   },
   {
+   "id": "9190ac30969a",
+   "title": "Postdoctoral Position in the Cultural Evolution of Cinema",
+   "url": "https://euraxess.ec.europa.eu/jobs/487366",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-20",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 45,
+   "matched": [
+    "evolution"
+   ],
+   "check_advt": false,
+   "score": 45,
+   "details": "14 Dec 2026 Job Information Organisation/Company Max Planck Institute for Empirical Aesthetics Department Human Resources Research Field Anthropology Researcher Profile Other Profession Positions Postdoc Positions Application Deadline 20 Jan 2027 - 23:59 (Europe/Berlin) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Other EU programme Is the Job related to staff posit … Does literature evolve one funeral at a time? Proceedings of the Royal Society B, 292 .",
+   "details_checked": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "73316efd646a",
    "title": "Tenure-Track Professor/Associate Professor/Assistant Professor in the Department of Ophthalmology",
    "url": "https://www.timeshighereducation.com/unijobs/listing/416959/tenure-track-professor-associate-professor-assistant-professor-in-the-department-of-ophthalmology/?LinkSource=PremiumListing",
@@ -4679,6 +4735,31 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "3c0f3cb330a9",
+   "title": "Post-Doctoral Fellowship in Bioinformatics Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo (FMVZ-USP) · Brazil ·",
+   "url": "https://www.openpostdoc.org/position/a8ef79cf-1ce4-43af-8edd-69e608b6a365",
+   "context": "Post-Doctoral Fellowship in Bioinformatics Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo (FMVZ-USP) · Brazil · closes 2027-01-31",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "e21e73c917d9",
@@ -7462,7 +7543,7 @@
    "id": "5817bc95b0e1",
    "title": "Postdoc in AI Driven Microscopy and Single Cell Genomics in the Korbel Lab",
    "url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Heidelberg/Postdoc-in-AI-Driven-Microscopy-and-Single-Cell-Genomics-in-the-Korbel-Lab_JR4934",
-   "context": "Postdoc in AI Driven Microscopy and Single Cell Genomics in the Korbel Lab locations Heidelberg posted on Posted 8 Days Ago JR4934",
+   "context": "Postdoc in AI Driven Microscopy and Single Cell Genomics in the Korbel Lab locations Heidelberg posted on Posted 11 Days Ago JR4934",
    "source_id": "embl",
    "source_name": "EMBL (incl. EMBL-EBI)",
    "published": null,
@@ -7479,7 +7560,7 @@
    "check_advt": false,
    "score": 70,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "status": "open",
    "match": true,
    "new": false
@@ -8301,6 +8382,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "5e08c5926932",
+   "title": "Computational Postdoctoral Position (m/f/d)",
+   "url": "https://www.mpg.de/27150435/computational-postdoctoral-position-858",
+   "context": "Computational Postdoctoral Position (m/f/d) December 14, 2026 Max Planck Institute of Immunobiology and Epigenetics, Freiburg",
+   "source_id": "mpg",
+   "source_name": "Max Planck Society job board",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 63,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 63,
+   "details": "Computational Postdoctoral Position (m/f/d) Scientist Freiburg Developmental and Evolutionary Biology & Genetics Immunobiology and Infection Biology & Medicine Job Code: 858 Job Offer from December 14, 2026 The Max Planck Institute of Immunobiology and Epigenetics in Freiburg (Germany) has an opening for a computational postdoctoral position (m/f/d) in the Department of Genome Biology led by Dr. Oudelaar. The Max Planck Institute of Immunobiology … developing and driving research projects within the scope of the department designing and carrying out computational analyses of genomics data to a lesser extent, analysing proteomics and imaging data developing and maintaining analysis pipelines and tools working closely with experimental scientists, from experimental design to analysis and interpretation contributing to publications and conference presentations You will work in close collaboration with the institute's Bioinformatics Facility. … Your profile We are looking for a curious, self-motivated, and collaborative computational scientist with expertise in genomics data analysis, wh",
+   "details_checked": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "75da3ebff293",
@@ -10831,7 +10941,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "status": "open",
    "match": true,
    "new": false,
@@ -10857,7 +10967,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "status": "open",
    "match": true,
    "new": false

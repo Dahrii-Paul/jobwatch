@@ -2,7 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-14T04:00:40Z</updated>
+  <updated>2026-12-14T17:59:52Z</updated>
+  <entry>
+    <title>Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · Europe ·</title>
+    <link href="https://www.openpostdoc.org/position/5915cf2f-e46a-4cc2-9c98-6e6ff941ae56"/>
+    <id>urn:jobwatch:93ca3500adc2</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-12 · score 79</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Position in the Cultural Evolution of Cinema</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487366"/>
+    <id>urn:jobwatch:9190ac30969a</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-20 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Post-Doctoral Fellowship in Bioinformatics Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo (FMVZ-USP) · Brazil ·</title>
+    <link href="https://www.openpostdoc.org/position/a8ef79cf-1ce4-43af-8edd-69e608b6a365"/>
+    <id>urn:jobwatch:3c0f3cb330a9</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-31 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Computational Postdoctoral Position (m/f/d)</title>
+    <link href="https://www.mpg.de/27150435/computational-postdoctoral-position-858"/>
+    <id>urn:jobwatch:5e08c5926932</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 63</summary>
+  </entry>
   <entry>
     <title>Postdoctoral or PhD Position in Computational Genomics – RWTH Aachen University, Germany</title>
     <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics-2/"/>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:a3e2018b2052</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>[postdoc] ETH Zurich · Switzerland · Deadline 2027-01-15 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position: Wastewater-based pathogen phylogenetics 100%, Basel, fixed-term 01.12.2026 | Department of Biosystems Science and Engineering (D-BSSE)</title>
-    <link href="https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r"/>
-    <id>urn:jobwatch:cd48cfd6ba7c</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] ETH Zurich · Switzerland · Deadline 2027-01-15 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position: Engineering Homeostatic Control of Human Hematopoietic Stem Cells 100%, Basel, fixed-term 01.12.2026 | Department of Biosystems Science and Engineering (D-BSSE)</title>
-    <link href="https://jobs.ethz.ch/job/view/JOPG_ethz_lElr6vmgknaBmSrIHg"/>
-    <id>urn:jobwatch:bddb4338d63c</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] ETH Zurich · Switzerland · Deadline 2027-01-15 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Kairuruku | Postdoctoral Research Fellow in Marine Microbial Natural Products</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418114/kairuruku-postdoctoral-research-fellow-in-marine-microbial-natural-products/"/>
-    <id>urn:jobwatch:7a58101d5a56</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · New Zealand · Deadline 2027-01-24 · score 77</summary>
-  </entry>
-  <entry>
-    <title>Research Associate</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418057/research-associate/"/>
-    <id>urn:jobwatch:727572caebac</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Australia · Deadline 2028-12-31 · score 80</summary>
   </entry>
 </feed>
