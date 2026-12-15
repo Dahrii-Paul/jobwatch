@@ -2,7 +2,91 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-14T17:59:52Z</updated>
+  <updated>2026-12-15T10:20:58Z</updated>
+  <entry>
+    <title>Research Associate in T Cell Immunology &amp; CRISPR Functional Genomics (Fixed Term) University of Cambridge · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/d900aeed-f730-40c6-8fc0-213c3664a725"/>
+    <id>urn:jobwatch:64ddf5e040ed</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-20 · score 75</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow ( Ophthalmic Education and Knowledge Exchange) University College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/fc0a9095-22b5-4b8b-9d77-4f99765c80a2"/>
+    <id>urn:jobwatch:35e8ca25dfb1</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-20 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Project Research Scientist &amp; Technical Support Vacancies at JNU, New Delhi, India</title>
+    <link href="https://researchersjob.com/project-research-scientist-technical-support/"/>
+    <id>urn:jobwatch:c7890c185e67</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[project] Researchersjob.com · India · Deadline 2026-12-25 · score 63</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow - Cancer and Genomics University of Birmingham · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/2dccf216-ff19-40ec-9c18-fa729dd4dec8"/>
+    <id>urn:jobwatch:3b9d823751eb</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-04 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Scientist – Chromatin Regulation in Cancer The University of Manchester · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/1bf3cd18-9c7a-4552-ba98-351c4a02b775"/>
+    <id>urn:jobwatch:db3934cd4a16</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-12 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Senior Research Fellow in Human Genetic Variation in Infectious Diseases King's College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/69c30397-fc4c-410e-94a6-fac1e14e2023"/>
+    <id>urn:jobwatch:d01f8d24f7b7</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[junior] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-18 · score 83</summary>
+  </entry>
+  <entry>
+    <title>Senior Research Fellow in Functional Genomics and Sepsis Biology King's College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/4c9a05b1-65a2-44f7-b51b-7f426fce5700"/>
+    <id>urn:jobwatch:31f606d81f2a</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[junior] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-18 · score 59</summary>
+  </entry>
+  <entry>
+    <title>Research Associate in Computational Biology (Fixed Term) University of Cambridge · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/722cc7aa-7d9b-4179-a321-2ae3c2b83de3"/>
+    <id>urn:jobwatch:5b4944fbf5f5</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-02-14 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Position in Computational Biology</title>
+    <link href="https://www.nature.com/naturecareers/job/12867660/postdoctoral-research-position-in-computational-biology-/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:18a84d720397</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] Nature Careers · International · Deadline 2027-03-10 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Studies in Bioinformatics (RNA Biology and Metabolic Disease) – Karolinska Institutet, Sweden</title>
+    <link href="https://researchersjob.com/postdoctoral-studies-in-bioinformatics/"/>
+    <id>urn:jobwatch:9955a4672ede</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Sweden · Deadline 2027-04-30 · score 40</summary>
+  </entry>
+  <entry>
+    <title>Paid Remote Genetics Internship at Enigma Genomics | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/12/clinical-genome-analyst-intern-enigma-genomics/"/>
+    <id>urn:jobwatch:519a3815d10a</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[phd] Biotecnika (life-science job news) · India · Deadline: see advert · score 70</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Biostatistics</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:994940/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:b07ad50e547b</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
+  </entry>
   <entry>
     <title>Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · Europe ·</title>
     <link href="https://www.openpostdoc.org/position/5915cf2f-e46a-4cc2-9c98-6e6ff941ae56"/>
@@ -886,20 +970,6 @@
     <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 42</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Position in Protein Design and Agentic Biology at Duke University, USA</title>
-    <link href="https://researchersjob.com/postdoctoral-position-in-protein-design/"/>
-    <id>urn:jobwatch:b1cde8b19165</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · United States · Deadline 2026-12-14 · score 63</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Pharmacometrics, AI and Molecular Imaging As a Postdoctoral Researcher, you will contribute to the development and implementation of advanced analytical methodologies that integrate molecular imaging and pharmacometric modeling, base</title>
-    <link href="https://www.academictransfer.com/en/jobs/366008/postdoctoral-researcher-in-pharmacometrics-ai-and-molecular-imaging/"/>
-    <id>urn:jobwatch:a6c43ba2fd6d</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2026-12-16 · score 88</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)</title>
     <link href="https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing"/>
     <id>urn:jobwatch:16e8203550b7</id>
@@ -982,75 +1052,5 @@
     <id>urn:jobwatch:ae24934ba452</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
-  </entry>
-  <entry>
-    <title>THSTI Faridabad Walk-In for M.Sc Life Sciences | Project Associate-I &amp; II on 14-15 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/thsti-faridabad-walk-in-project-associate-jobs-2026-2/"/>
-    <id>urn:jobwatch:c53d26c9862b</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 43</summary>
-  </entry>
-  <entry>
-    <title>Bioinformatician Job at Tata Institute for Genetics and Society (TIGS), India | Rare Disorders Program – MSc/MTech Bioinformatics Apply</title>
-    <link href="https://www.biotecnika.org/2026/12/bioinformatician-job-at-tata-institute-for-genetics-and-society-tigs-india-rare-disorders-program-msc-mtech-bioinformatics-apply/"/>
-    <id>urn:jobwatch:f97696242da4</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>CSIR-CCMB scientists find a new protein that keeps the TB bacterium’s armour intact 02-12-2026 Press Note</title>
-    <link href="https://www.ccmb.res.in/csir-ccmb-scientists-find-a-new-protein-that-keeps-the-tb-bacteriums-armour-intact/"/>
-    <id>urn:jobwatch:0bb716669a8d</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[permanent] CSIR-CCMB Hyderabad · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Faculty Positions in Academy of Artificial Intelligence and Advanced Technology (Full Rank)</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/414575/faculty-positions-in-academy-of-artificial-intelligence-and-advanced-technology-full-rank-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:c1f39894613c</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[permanent] Times Higher Education Jobs · China · Deadline 2026-12-15 · score 79</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate</title>
-    <link href="https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate"/>
-    <id>urn:jobwatch:b75107e55b34</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-17 · score 77</summary>
-  </entry>
-  <entry>
-    <title>CAES - Postdoc in Soil Molecular Biology and Microbial Diversity</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418029/caes-postdoc-in-soil-molecular-biology-and-microbial-diversity/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:8143ed555474</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2026-12-25 · score 98</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate</title>
-    <link href="https://www.jobs.ac.uk/job/DTU013/postdoctoral-research-associate"/>
-    <id>urn:jobwatch:70adff1f0642</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-04 · score 88</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Computational Biology</title>
-    <link href="https://www.jobs.ac.uk/job/DTP939/research-fellow-in-computational-biology"/>
-    <id>urn:jobwatch:f93caaa9e4cc</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-04 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position: Linking proteotype to phenotype with proteome-wide de novo minibinder effector libraries 100%, Basel, fixed-term 01.12.2026 | Department of Biosystems Science and Engineering (D-BSSE)</title>
-    <link href="https://jobs.ethz.ch/job/view/JOPG_ethz_XAWWxqLcZTEgIFki8y"/>
-    <id>urn:jobwatch:d9fee2cd3aa9</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] ETH Zurich · Switzerland · Deadline 2027-01-12 · score 52</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position: Estimating, understanding, and forecasting pathogen dynamics using wastewater 100%, Basel, fixed-term 01.12.2026 | Department of Biosystems Science and Engineering (D-BSSE)</title>
-    <link href="https://jobs.ethz.ch/job/view/JOPG_ethz_tYNlf2IAjPci1zyPFc"/>
-    <id>urn:jobwatch:a3e2018b2052</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>[postdoc] ETH Zurich · Switzerland · Deadline 2027-01-15 · score 55</summary>
   </entry>
 </feed>
