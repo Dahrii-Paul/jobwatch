@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-15 15:50
+## Live stats · updated 2026-12-16 03:40
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **437** |
-| 🏛️ Permanent posts — India | **79** |
-| 🔬 Postdocs / fellowships — India | **20** |
-| ✈️ Postdocs / fellowships — abroad | **222** |
-| 🌍 Permanent / faculty — abroad | **45** |
-| ⏰ Closing within 14 days | **60** |
-| 🆕 New this run | **12** |
-| 📡 Sources working | **165 / 209** |
+| 🎯 Open matches | **430** |
+| 🏛️ Permanent posts — India | **78** |
+| 🔬 Postdocs / fellowships — India | **19** |
+| ✈️ Postdocs / fellowships — abroad | **219** |
+| 🌍 Permanent / faculty — abroad | **44** |
+| ⏰ Closing within 14 days | **52** |
+| 🆕 New this run | **4** |
+| 📡 Sources working | **162 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2026-12-15 |
-| 🔴 **0d** | [Post-Doc Position in Computational Genomics and High-Throughput Genome Editing at VIB-KU L](https://researchersjob.com/post-doc-position-in-computational-genomics/) | postdoc | Belgium | 2026-12-15 |
-| 🔴 **0d** | [Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·](https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1) | postdoc | Canada | 2026-12-15 |
-| 🔴 **0d** | [Faculty Positions in Academy of Artificial Intelligence and Advanced Technology (Full Rank](https://www.timeshighereducation.com/unijobs/listing/414575/faculty-positions-in-academy-of-artificial-intelligence-and-advanced-technology-full-rank-/?LinkSource=PremiumListing) | permanent | China | 2026-12-15 |
-| 🔴 **0d** | [Research Update: 04 October 2026- Career options with Researchersjob](https://researchersjob.com/research-update-04-october-2026/) | postdoc | Canada | 2026-12-15 |
-| 🔴 **0d** | [BRIC-ILS Recruitment 2026: Apply Online for Research Associate & Project Associate Positio](https://researchersjob.com/bric-ils-recruitment-2026/) | project | India | 2026-12-15 |
-| 🔴 **0d** | [Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics University of California,](https://www.openpostdoc.org/position/cf96cde2-81a6-4f74-9c51-91bf25cfedd2) | postdoc | International | 2026-12-15 |
-| 🔴 **0d** | [Postdoctoral Fellowships in Vascular Biology at Karolinska Institutet, Sweden](https://researchersjob.com/postdoctoral-fellowships-in-vascular-biology/) | postdoc | Sweden | 2026-12-15 |
-| 🔴 **0d** | [IISc Bangalore Gates Foundation Project Jobs 2026 / Project Associate II, Postdoc & Techni](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc/) | project | India | 2026-12-15 |
-| 🔴 **0d** | [St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment / Biotech, ](https://www.biotecnika.org/2026/12/st-xaviers-college-scientist-recruitment-2026/) | permanent | India | 2026-12-15 |
-| 🔴 **0d** | [Multiple Govt Job Vacancies at Indian Institute of Science, Bengaluru / Apply Online Here](https://www.biotecnika.org/2026/11/iisc-bangalore-jobs-2026-gates-foundation-postdoc-2/) | postdoc | India | 2026-12-15 |
-| 🔴 **1d** | [Research Associate in Bioinformatics](https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics) | postdoc | United Kingdom | 2026-12-16 |
-| 🔴 **1d** | [Research Associate in Bioinformatics The University of Manchester · United Kingdom ·](https://www.openpostdoc.org/position/820cd067-96bd-48fb-9a7c-235023fc48e3) | postdoc | United Kingdom | 2026-12-16 |
-| 🔴 **1d** | [PhD Studentship: Evolutionary Genomics of Mimicry in Neotropical Catfishes](https://www.jobs.ac.uk/job/DTJ423/phd-studentship-evolutionary-genomics-of-mimicry-in-neotropical-catfishes) | phd | United Kingdom | 2026-12-16 |
-| 🔴 **1d** | [IIT Kanpur Recruitment 2026: Research Associate-I in Biological Sciences and Bioengineerin](https://researchersjob.com/iit-kanpur-recruitment-2026-research-associate/) | postdoc | India | 2026-12-16 |
+| 🔴 **0d** | [Research Associate in Bioinformatics](https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics) | postdoc | United Kingdom | 2026-12-16 |
+| 🔴 **0d** | [Research Associate in Bioinformatics The University of Manchester · United Kingdom ·](https://www.openpostdoc.org/position/820cd067-96bd-48fb-9a7c-235023fc48e3) | postdoc | United Kingdom | 2026-12-16 |
+| 🔴 **0d** | [PhD Studentship: Evolutionary Genomics of Mimicry in Neotropical Catfishes](https://www.jobs.ac.uk/job/DTJ423/phd-studentship-evolutionary-genomics-of-mimicry-in-neotropical-catfishes) | phd | United Kingdom | 2026-12-16 |
+| 🔴 **0d** | [IIT Kanpur Recruitment 2026: Research Associate-I in Biological Sciences and Bioengineerin](https://researchersjob.com/iit-kanpur-recruitment-2026-research-associate/) | postdoc | India | 2026-12-16 |
+| 🔴 **0d** | [Postdoc in Information Theoretic Analysis of Machine Learning Methods](https://euraxess.ec.europa.eu/jobs/483457) | postdoc | Europe | 2026-12-16 |
+| 🔴 **0d** | [Postdoctoral researcher in "Composite Artificial Intelligence for the Design of All-Optica](https://euraxess.ec.europa.eu/jobs/480711) | postdoc | Europe | 2026-12-16 |
+| 🔴 **0d** | [PhD Studentship: Investigating Bacterial Control of Viral Machines in Marine Environments,](https://researchersjob.com/phd-studentship-investigating-bacterial-control/) | phd | United Kingdom | 2026-12-16 |
+| 🔴 **0d** | [PhD Studentship: Virome Dynamics and Viral Discovery in Rehabilitated Bats Revealed by Lon](https://www.jobs.ac.uk/job/DTG073/phd-studentship-virome-dynamics-and-viral-discovery-in-rehabilitated-bats-revealed-by-longitudinal-metagenomics) | phd | United Kingdom | 2026-12-16 |
+| 🔴 **1d** | [Postdoctoral Research Associate](https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate) | postdoc | United Kingdom | 2026-12-17 |
+| 🔴 **2d** | [Proteomics Researcher, Krogan lab (Associate Specialist position) University of California](https://www.openpostdoc.org/position/94c97cb7-e6ac-4097-a0a4-da28d22bf16d) | postdoc | International | 2026-12-18 |
+| 🔴 **2d** | [PostDoc Taracena Lab Cornell University, Entomology/CALS · United States ·](https://www.openpostdoc.org/position/dc973b1b-d4c1-448c-8f97-eb7343a2ad86) | postdoc | United States | 2026-12-18 |
+| 🔴 **2d** | [Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the yea](https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/) | postdoc | Netherlands | 2026-12-18 |
+| 🔴 **2d** | [Researcher / Postdoctoral Fellow in Microbial Ecology](https://euraxess.ec.europa.eu/jobs/482863) | postdoc | Europe | 2026-12-18 |
+| 🔴 **2d** | [Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cel](https://euraxess.ec.europa.eu/jobs/483714) | postdoc | Europe | 2026-12-18 |
+| 🔴 **2d** | [Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at Unive](https://researchersjob.com/postdoctoral-research-associate-in-topological-data/) | postdoc | Germany | 2026-12-18 |
 <!-- STATS:END -->
 
 ---

@@ -2,7 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-15T10:20:58Z</updated>
+  <updated>2026-12-15T22:10:36Z</updated>
+  <entry>
+    <title>Junior doctoral researcher_WiSe - Investigador Junior</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487686"/>
+    <id>urn:jobwatch:3df629454da5</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-30 · score 43</summary>
+  </entry>
+  <entry>
+    <title>Senior Postdoctoral Research Assistant in Bioinformatics</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ130/senior-postdoctoral-research-assistant-in-bioinformatics"/>
+    <id>urn:jobwatch:c3e5b2d729fa</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-06 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow in Genomic Data Science and Genetic Epidemiology 3571126AF</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af"/>
+    <id>urn:jobwatch:5b0f4fd776d1</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-12 · score 100</summary>
+  </entry>
+  <entry>
+    <title>Research engineer within antibody technology and cellular therapies (PA2026/3701)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:1001750/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:73d2fe313e33</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[project] Lund University · Sweden · Deadline: see advert · score 55</summary>
+  </entry>
   <entry>
     <title>Research Associate in T Cell Immunology &amp; CRISPR Functional Genomics (Fixed Term) University of Cambridge · United Kingdom ·</title>
     <link href="https://www.openpostdoc.org/position/d900aeed-f730-40c6-8fc0-213c3664a725"/>
@@ -536,13 +564,6 @@
     <summary>[permanent] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 69</summary>
   </entry>
   <entry>
-    <title>BRIC-ILS Recruitment 2026: Apply Online for Research Associate &amp; Project Associate Positions, India</title>
-    <link href="https://researchersjob.com/bric-ils-recruitment-2026/"/>
-    <id>urn:jobwatch:d2a23942ad71</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[project] Researchersjob.com · India · Deadline 2026-12-15 · score 67</summary>
-  </entry>
-  <entry>
     <title>Research Associate in Bioinformatics The University of Manchester · United Kingdom ·</title>
     <link href="https://www.openpostdoc.org/position/820cd067-96bd-48fb-9a7c-235023fc48e3"/>
     <id>urn:jobwatch:62c081840053</id>
@@ -695,13 +716,6 @@
     <id>urn:jobwatch:612484442c02</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 48</summary>
-  </entry>
-  <entry>
-    <title>St. Xavier’s College Palayamkottai Scientist / Assistant Professor Recruitment | Biotech, Biochemistry, Microbiology PhDs Apply by 15 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/st-xaviers-college-scientist-recruitment-2026/"/>
-    <id>urn:jobwatch:5442b5139b54</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2026-12-15 · score 53</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tampere University, Finland</title>
@@ -1038,19 +1052,5 @@
     <id>urn:jobwatch:f03c89ce247c</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · Spain · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in multi-omics modelling of neuroinflammation</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:990200/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:65746cb99757</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 55</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral studies in Heart Regeneration (scholarship)</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:990122/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:ae24934ba452</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 44</summary>
   </entry>
 </feed>
