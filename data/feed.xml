@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-16T06:08:32Z</updated>
+  <updated>2026-12-16T13:45:48Z</updated>
+  <entry>
+    <title>Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/"/>
+    <id>urn:jobwatch:ae224c36c0e8</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-25 · score 67</summary>
+  </entry>
   <entry>
     <title>Junior Research Fellow/Project Associate</title>
     <link href="https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua"/>
     <id>urn:jobwatch:6cf25b470025</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[junior] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-30 · score 67</summary>
+  </entry>
+  <entry>
+    <title>Junior Research Fellow / Project Associate at University of Hyderabad | Bioinformatics, Biotechnology | Diabetes Data Project</title>
+    <link href="https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/"/>
+    <id>urn:jobwatch:06f0178a4a07</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[junior] Biotecnika (life-science job news) · India · Deadline 2026-12-30 · score 55</summary>
   </entry>
   <entry>
     <title>Junior doctoral researcher_WiSe - Investigador Junior</title>
@@ -46,6 +60,13 @@
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-08 · score 50</summary>
   </entry>
   <entry>
+    <title>100+ Faculty Opening 2026 at National Institute of Technology Andhra Pradesh | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/12/nit-andhra-faculty-jobs-2026/"/>
+    <id>urn:jobwatch:83fbbb1e9508</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2027-01-10 · score 48</summary>
+  </entry>
+  <entry>
     <title>Research Fellow in Genomic Data Science and Genetic Epidemiology 3571126AF</title>
     <link href="https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af"/>
     <id>urn:jobwatch:5b0f4fd776d1</id>
@@ -58,6 +79,20 @@
     <id>urn:jobwatch:4eff3c81b124</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-12 · score 100</summary>
+  </entry>
+  <entry>
+    <title>Tenured Full Professor in Medical Microbiology</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487894"/>
+    <id>urn:jobwatch:9d834f8d6678</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-07 · score 49</summary>
+  </entry>
+  <entry>
+    <title>Bioinformatics Job at Takeda Bengaluru | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/12/takeda-data-scientist-job-bengaluru/"/>
+    <id>urn:jobwatch:311cd6145012</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 74</summary>
   </entry>
   <entry>
     <title>Research engineer within antibody technology and cellular therapies (PA2026/3701)</title>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:de20cbe8d010</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 42</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:16e8203550b7</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2026-12-22 · score 92</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:8aed6bb246dc</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2026-12-22 · score 87</summary>
-  </entry>
-  <entry>
-    <title>Adv. 27/2026 :Project Research Scientist-II (Non-Medical)</title>
-    <link href="https://rgcb.res.in/adv-2026-27"/>
-    <id>urn:jobwatch:e9f2361abc44</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[project] BRIC — work with us · India · Deadline 2026-12-30 · score 48</summary>
-  </entry>
-  <entry>
-    <title>Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418180/senior-researcher-staff-scientist-in-federated-genomic-data-infrastructure/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:d55c281a182c</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[permanent] Times Higher Education Jobs · Czech Republic · Deadline 2026-12-31 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Post-doctoral Fellow in the Department of Obstetrics and Gynaecology, School of Clinical Medicine</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418188/post-doctoral-fellow-in-the-department-of-obstetrics-and-gynaecology-school-of-clinical-medicine/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:41da9dc2cf70</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2026-12-31 · score 62</summary>
   </entry>
 </feed>

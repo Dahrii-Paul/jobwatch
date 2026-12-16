@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T11:38+05:30",
+  "updated": "2026-12-16T19:15+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4630,
-   "open_matches": 435,
-   "urgent": 53,
+   "total_indexed": 4678,
+   "open_matches": 440,
+   "urgent": 55,
    "new_this_run": 5,
    "saved": 0,
-   "permanent_india": 78,
-   "postdoc_india": 19,
+   "permanent_india": 80,
+   "postdoc_india": 20,
    "postdoc_abroad": 223,
-   "permanent_abroad": 44,
-   "sources_ok": 163,
+   "permanent_abroad": 45,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -1234,6 +1234,36 @@
    "new": false
   },
   {
+   "id": "ae224c36c0e8",
+   "title": "Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here",
+   "url": "https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/",
+   "context": "Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB New Delhi invites applications for three ICGEB Research Associate (RA-I) positions under a DBT-supported project on microalgae biomanufacturing. Positions are available in Metabolic Engineering Group, Systems Biology for Biofuel, and Omics of Algae Group. PhD in Life Sciences/Biotechnology […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-15",
+   "deadline": "2026-12-25",
+   "details": "Table of Contents Toggle Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB Research Associate Job Details Key Responsibilities ICGEB Research Associate Eligibility Criteria How to Apply Additional Information Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB New Delhi invites applications for three ICGEB Research Associate (RA-I) positions under a DBT-su … Positions are available in Metabolic Engineering Group, Systems Biology for Biofuel, and Omics of Algae Group. … conduct research with prior experience in molecular biology and bioinformatics, Genomics, Omics; … Systems Biology for Biofuel: … conduct proteomics analyses;",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "proteomics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "c7890c185e67",
    "title": "Project Research Scientist & Technical Support Vacancies at JNU, New Delhi, India",
    "url": "https://researchersjob.com/project-research-scientist-technical-support/",
@@ -1431,6 +1461,36 @@
    "score": 67,
    "details": "  \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. UH/LS/DOSCB/PRS/IA-DBT-WT/JRF/03 Date: 15th Dec 2026 \n \nApplications are invited from eligible candidates (Indian Nationals only) on a plain paper or in the attached \nformat (Form B) for the following position in the research project “Centre for translational research and \ntraining on endocrine pancreas and Type 2 diabetes in India” \n \n(1 …   \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. … Rs 37200 (Consolidated including HRA) \n(4) Tenure of the Post 2 year (can be extended for further period subject to review)  \n(5) Job description \nTo undertake proposed research involving data analysis, \ncomputational modeling  and programming (R/Python \n/Matlab) for the clinical data on diabetes \n(5) Essential Qualifications \nM.Tech/ MSc in Bioinformatics/ Computational Biology/ \nSystems Biology/ Biotechnology OR  M.Tech  \nBiomedical engineering / AI and data science with \nminimum 55% marks and qualified NET/GATE  \n(6) Desirable",
    "details_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "06f0178a4a07",
+   "title": "Junior Research Fellow / Project Associate at University of Hyderabad | Bioinformatics, Biotechnology | Diabetes Data Project",
+   "url": "https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/",
+   "context": "Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Computational Biology supports a diabetes data research project. M.Tech/M.Sc in Bioinformatics, Computational Biology, Systems Biology or Biotechnology required; minimum 55% marks and NET/GATE qualification; apply by 30th Dec […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-16",
+   "deadline": "2026-12-30",
+   "details": "Table of Contents Toggle Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad University of Hyderabad JRF Job Details Project Details Key Responsibilities Eligibility Criteria Desirable Skills Salary Documents Required How to Apply Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Co … Table of Contents Toggle Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad University of Hyderabad JRF Job Details Project Details Key Responsibilities Eligibility Criteria Desirable Skills Salary Documents Required How to Apply Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Computational Biology supports a diabetes data research project. … M.Tech/M.Sc in Bioinformatics, Computational Biology, Systems Biology or Biotechnology required; … University of Hyderabad, Departme",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "biotechnology",
+    "computational biology",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 55,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "status": "open",

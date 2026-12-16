@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T11:38+05:30",
+  "updated": "2026-12-16T19:15+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4630,
-   "open_matches": 435,
-   "urgent": 53,
+   "total_indexed": 4678,
+   "open_matches": 440,
+   "urgent": 55,
    "new_this_run": 5,
    "saved": 0,
-   "permanent_india": 78,
-   "postdoc_india": 19,
+   "permanent_india": 80,
+   "postdoc_india": 20,
    "postdoc_abroad": 223,
-   "permanent_abroad": 44,
-   "sources_ok": 163,
+   "permanent_abroad": 45,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -74,7 +74,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-16",
-   "ok": true
+   "ok": false,
+   "error": "ConnectTimeout"
   },
   {
    "id": "anrf-ramanujan",
@@ -84,7 +85,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-16",
-   "ok": true
+   "ok": false,
+   "error": "ConnectionError"
   },
   {
    "id": "inspire-fac",
@@ -135,7 +137,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-16",
-   "ok": true
+   "ok": false,
+   "error": "ConnectionError"
   },
   {
    "id": "ugc-dsk",
@@ -263,7 +266,7 @@
    "status": "check",
    "checked": "2026-12-16",
    "ok": false,
-   "error": "HTTP 403"
+   "error": "ConnectTimeout"
   },
   {
    "id": "kaust-pdf",

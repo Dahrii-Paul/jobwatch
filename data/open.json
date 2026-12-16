@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T11:38+05:30",
+  "updated": "2026-12-16T19:15+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4630,
-   "open_matches": 435,
-   "urgent": 53,
+   "total_indexed": 4678,
+   "open_matches": 440,
+   "urgent": 55,
    "new_this_run": 5,
    "saved": 0,
-   "permanent_india": 78,
-   "postdoc_india": 19,
+   "permanent_india": 80,
+   "postdoc_india": 20,
    "postdoc_abroad": 223,
-   "permanent_abroad": 44,
-   "sources_ok": 163,
+   "permanent_abroad": 45,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -1234,6 +1234,36 @@
    "new": false
   },
   {
+   "id": "ae224c36c0e8",
+   "title": "Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here",
+   "url": "https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/",
+   "context": "Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB New Delhi invites applications for three ICGEB Research Associate (RA-I) positions under a DBT-supported project on microalgae biomanufacturing. Positions are available in Metabolic Engineering Group, Systems Biology for Biofuel, and Omics of Algae Group. PhD in Life Sciences/Biotechnology […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-15",
+   "deadline": "2026-12-25",
+   "details": "Table of Contents Toggle Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB Research Associate Job Details Key Responsibilities ICGEB Research Associate Eligibility Criteria How to Apply Additional Information Research Associate (RA-I) at ICGEB New Delhi | Three Positions | Apply by 25 December 2026 ICGEB New Delhi invites applications for three ICGEB Research Associate (RA-I) positions under a DBT-su … Positions are available in Metabolic Engineering Group, Systems Biology for Biofuel, and Omics of Algae Group. … conduct research with prior experience in molecular biology and bioinformatics, Genomics, Omics; … Systems Biology for Biofuel: … conduct proteomics analyses;",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "proteomics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "c7890c185e67",
    "title": "Project Research Scientist & Technical Support Vacancies at JNU, New Delhi, India",
    "url": "https://researchersjob.com/project-research-scientist-technical-support/",
@@ -1431,6 +1461,36 @@
    "score": 67,
    "details": "  \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. UH/LS/DOSCB/PRS/IA-DBT-WT/JRF/03 Date: 15th Dec 2026 \n \nApplications are invited from eligible candidates (Indian Nationals only) on a plain paper or in the attached \nformat (Form B) for the following position in the research project “Centre for translational research and \ntraining on endocrine pancreas and Type 2 diabetes in India” \n \n(1 …   \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. … Rs 37200 (Consolidated including HRA) \n(4) Tenure of the Post 2 year (can be extended for further period subject to review)  \n(5) Job description \nTo undertake proposed research involving data analysis, \ncomputational modeling  and programming (R/Python \n/Matlab) for the clinical data on diabetes \n(5) Essential Qualifications \nM.Tech/ MSc in Bioinformatics/ Computational Biology/ \nSystems Biology/ Biotechnology OR  M.Tech  \nBiomedical engineering / AI and data science with \nminimum 55% marks and qualified NET/GATE  \n(6) Desirable",
    "details_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "06f0178a4a07",
+   "title": "Junior Research Fellow / Project Associate at University of Hyderabad | Bioinformatics, Biotechnology | Diabetes Data Project",
+   "url": "https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/",
+   "context": "Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Computational Biology supports a diabetes data research project. M.Tech/M.Sc in Bioinformatics, Computational Biology, Systems Biology or Biotechnology required; minimum 55% marks and NET/GATE qualification; apply by 30th Dec […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-16",
+   "deadline": "2026-12-30",
+   "details": "Table of Contents Toggle Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad University of Hyderabad JRF Job Details Project Details Key Responsibilities Eligibility Criteria Desirable Skills Salary Documents Required How to Apply Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Co … Table of Contents Toggle Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad University of Hyderabad JRF Job Details Project Details Key Responsibilities Eligibility Criteria Desirable Skills Salary Documents Required How to Apply Junior Research Fellow / Project Associate in Bioinformatics at University of Hyderabad The University of Hyderabad JRF / Project Associate opening in the Department of Systems and Computational Biology supports a diabetes data research project. … M.Tech/M.Sc in Bioinformatics, Computational Biology, Systems Biology or Biotechnology required; … University of Hyderabad, Departme",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "biotechnology",
+    "computational biology",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 55,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "status": "open",
@@ -2366,7 +2426,7 @@
    "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "aea5aab53c39",
@@ -2630,7 +2690,7 @@
    "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "caa6bab19480",
@@ -3469,7 +3529,7 @@
    "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f2f30b232588",
@@ -3617,6 +3677,34 @@
    "new": false
   },
   {
+   "id": "83fbbb1e9508",
+   "title": "100+ Faculty Opening 2026 at National Institute of Technology Andhra Pradesh | Apply Online Here",
+   "url": "https://www.biotecnika.org/2026/12/nit-andhra-faculty-jobs-2026/",
+   "context": "NIT Andhra Faculty Jobs 2026: 104 Teaching Posts NIT Andhra Faculty Jobs 2026 are open at the National Institute of Technology Andhra Pradesh for Assistant Professor (Grade-II, On Contract, Level-10), Assistant Professor (Grade-I, Level-12), Associate Professor (Level-13A2), and Professor (Level-14A) positions across Engineering, Science, Humanities, and Management departments. Applications open 11 December 2026; deadline 10 […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-16",
+   "deadline": "2027-01-10",
+   "details": "Table of Contents Toggle NIT Andhra Faculty Jobs 2026: 104 Teaching Posts Notification Summary Important Dates NIT Andhra Faculty Jobs: Vacancies and Pay Levels Departments and Areas of Specialization Eligibility Criteria Essential Education Qualifications Selection Process Shortlisting Priority Documents Required Application Fee How to Apply Additional Information Incentives for Faculty at NIT Andhra Pradesh NIT Andhra Faculty Jobs 2026: 104 Tea … Biochemical / Bioprocess Engineering / Downstream Processing / Bioenergy & Biorefinery Engineering / Metagenomics & OMICS Technology / AI & ML in Biotechnology / Biophysics & Structural Biology / Biosimilars & Biologicals / Biocomputing / Disease Biology & Molecular Diagnostics / Food Biotechnology. … Embedded Systems, Microprocessors and Microcontrollers, Internet of Things, Control Theory and Automation, Autonomous Systems, Data-driven, Learning and Optimization-based Control, Robotics, CPS Security. … Economics / Financial Management / Human Resources Management / Design Thinking / Entrepreneurship / Organizational Behavior.",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 48,
+   "matched": [
+    "metagenomic",
+    "omics"
+   ],
+   "check_advt": false,
+   "score": 48,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "b33ec153477c",
    "title": "MEDIculous REMeDy MSCA Doctoral Network Scholarships in Precision Medicine",
    "url": "https://researchersjob.com/mediculous-remedy-msca-doctoral-network/",
@@ -3699,7 +3787,7 @@
    "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "93ca3500adc2",
@@ -4987,6 +5075,33 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "9d834f8d6678",
+   "title": "Tenured Full Professor in Medical Microbiology",
+   "url": "https://euraxess.ec.europa.eu/jobs/487894",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-07",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 49,
+   "matched": [
+    "microbiology"
+   ],
+   "check_advt": false,
+   "score": 49,
+   "details": "16 Dec 2026 Job Information Organisation/Company Aalborg Universitet Department The Faculty of Medicine, Department of Health Science and Technology, Medical Microbiology and Immunology Research Field Medical sciences Researcher Profile Leading Researcher (R4) Application Deadline 7 Feb 2027 - 22:59 (UTC) Country Denmark Type of Contract Permanent Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a ",
+   "details_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "cdbc7e47ec23",
@@ -6720,7 +6835,7 @@
    "details": "← Positions Postdoctoral Researcher - Human Genetics, Proteomics, and Multi-Omics for Drug Target Discovery McGill University · Montreal · 🇨🇦 Canada Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Yoshiji Lab at McGill University is recruiting a fully funded Postdoctoral Fellow to lea … ← Positions Postdoctoral Researcher - Human Genetics, Proteomics, and Multi-Omics for Drug Target Discovery McGill University · Montreal · 🇨🇦 Canada Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Yoshiji Lab at McGill University is recruiting a fully funded Postdoctoral Fellow to lead projects at the intersection of human genetics, proteomics, and multi-omics for drug target discovery and precision medicine in cardiometabolic diseases and beyond. … The successful candidate will analyze biobank-scale datasets — including UK Biobank (~",
    "details_checked": true,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
    "new": false
@@ -7043,7 +7158,7 @@
    "details": "← Positions Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Fischer Lab at Dana-Farber Cancer Institute is a Structural and Chemical Biology lab that combines molecular biology, computa … ← Positions Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Fischer Lab at Dana-Farber Cancer Institute is a Structural and Chemical Biology lab that combines molecular biology, computational biology, structural biology and chemistry with various ‘Omics’ techniques such as proteomics to study the pathways and protein complexes involved in protein homeostasis and the ubiquitin proteasome system often associated with human diseases, inclu",
    "details_checked": true,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
    "new": false
@@ -7485,6 +7600,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "311cd6145012",
+   "title": "Bioinformatics Job at Takeda Bengaluru | Apply Online Here",
+   "url": "https://www.biotecnika.org/2026/12/takeda-data-scientist-job-bengaluru/",
+   "context": "Data Scientist at Takeda – Bengaluru, Karnataka Takeda is hiring for a Takeda Data Scientist Job in Research, Development and Global Medical in Bengaluru. This full-time role requires a Master’s degree in a quantitative field and at least 3 years of experience applying advanced statistical or machine learning methods to patient-level clinical data. Takeda Data […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-15",
+   "deadline": null,
+   "details": "Table of Contents Toggle Data Scientist at Takeda – Bengaluru, Karnataka Takeda Data Scientist Job Details Job Description Key Responsibilities Takeda Data Scientist Job Eligibility Required Skills Behavioral Competencies Data Scientist at Takeda – Bengaluru, Karnataka Takeda is hiring for a Takeda Data Scientist Job in Research, Development and Global Medical in Bengaluru. This full-time role requires a Master’s degree in a quantitative field an … The work centers on bringing insights to complex clinical data, including patient-level trials, biomarker and translational data, real-world data, and clinical, regulatory and medical documents. … The Data Scientist leads the technical approach within a cross-functional use case team of clinical and scientific partners, biostatisticians, product owners, data and software engineers, and quality and regulatory specialists. … Work with experts in clinical development, clinical operations, biostatistics, translational science and Global Medical to define the question, the decision it informs, the target population and endpoints, the success me",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 74,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "biostatistic"
+   ],
+   "check_advt": false,
+   "score": 74,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "ece03c223513",
