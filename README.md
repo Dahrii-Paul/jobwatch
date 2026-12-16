@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-16 19:15
+## Live stats · updated 2026-12-17 02:55
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **440** |
+| 🎯 Open matches | **439** |
 | 🏛️ Permanent posts — India | **80** |
-| 🔬 Postdocs / fellowships — India | **20** |
-| ✈️ Postdocs / fellowships — abroad | **223** |
-| 🌍 Permanent / faculty — abroad | **45** |
-| ⏰ Closing within 14 days | **55** |
-| 🆕 New this run | **5** |
-| 📡 Sources working | **158 / 209** |
+| 🔬 Postdocs / fellowships — India | **19** |
+| ✈️ Postdocs / fellowships — abroad | **221** |
+| 🌍 Permanent / faculty — abroad | **48** |
+| ⏰ Closing within 14 days | **67** |
+| 🆕 New this run | **8** |
+| 📡 Sources working | **154 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Research Associate in Bioinformatics](https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics) | postdoc | United Kingdom | 2026-12-16 |
-| 🔴 **0d** | [Research Associate in Bioinformatics The University of Manchester · United Kingdom ·](https://www.openpostdoc.org/position/820cd067-96bd-48fb-9a7c-235023fc48e3) | postdoc | United Kingdom | 2026-12-16 |
-| 🔴 **0d** | [PhD Studentship: Evolutionary Genomics of Mimicry in Neotropical Catfishes](https://www.jobs.ac.uk/job/DTJ423/phd-studentship-evolutionary-genomics-of-mimicry-in-neotropical-catfishes) | phd | United Kingdom | 2026-12-16 |
-| 🔴 **0d** | [IIT Kanpur Recruitment 2026: Research Associate-I in Biological Sciences and Bioengineerin](https://researchersjob.com/iit-kanpur-recruitment-2026-research-associate/) | postdoc | India | 2026-12-16 |
-| 🔴 **0d** | [Postdoc in Information Theoretic Analysis of Machine Learning Methods](https://euraxess.ec.europa.eu/jobs/483457) | postdoc | Europe | 2026-12-16 |
-| 🔴 **0d** | [Postdoctoral researcher in "Composite Artificial Intelligence for the Design of All-Optica](https://euraxess.ec.europa.eu/jobs/480711) | postdoc | Europe | 2026-12-16 |
-| 🔴 **0d** | [PhD Studentship: Investigating Bacterial Control of Viral Machines in Marine Environments,](https://researchersjob.com/phd-studentship-investigating-bacterial-control/) | phd | United Kingdom | 2026-12-16 |
-| 🔴 **0d** | [PhD Studentship: Virome Dynamics and Viral Discovery in Rehabilitated Bats Revealed by Lon](https://www.jobs.ac.uk/job/DTG073/phd-studentship-virome-dynamics-and-viral-discovery-in-rehabilitated-bats-revealed-by-longitudinal-metagenomics) | phd | United Kingdom | 2026-12-16 |
-| 🔴 **1d** | [Postdoctoral Research Associate](https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate) | postdoc | United Kingdom | 2026-12-17 |
-| 🔴 **2d** | [Proteomics Researcher, Krogan lab (Associate Specialist position) University of California](https://www.openpostdoc.org/position/94c97cb7-e6ac-4097-a0a4-da28d22bf16d) | postdoc | International | 2026-12-18 |
-| 🔴 **2d** | [PostDoc Taracena Lab Cornell University, Entomology/CALS · United States ·](https://www.openpostdoc.org/position/dc973b1b-d4c1-448c-8f97-eb7343a2ad86) | postdoc | United States | 2026-12-18 |
-| 🔴 **2d** | [Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the yea](https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/) | postdoc | Netherlands | 2026-12-18 |
-| 🔴 **2d** | [Researcher / Postdoctoral Fellow in Microbial Ecology](https://euraxess.ec.europa.eu/jobs/482863) | postdoc | Europe | 2026-12-18 |
-| 🔴 **2d** | [Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cel](https://euraxess.ec.europa.eu/jobs/483714) | postdoc | Europe | 2026-12-18 |
-| 🔴 **2d** | [Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at Unive](https://researchersjob.com/postdoctoral-research-associate-in-topological-data/) | postdoc | Germany | 2026-12-18 |
+| 🔴 **0d** | [Postdoctoral Research Associate](https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate) | postdoc | United Kingdom | 2026-12-17 |
+| 🔴 **1d** | [Proteomics Researcher, Krogan lab (Associate Specialist position) University of California](https://www.openpostdoc.org/position/94c97cb7-e6ac-4097-a0a4-da28d22bf16d) | postdoc | International | 2026-12-18 |
+| 🔴 **1d** | [PostDoc Taracena Lab Cornell University, Entomology/CALS · United States ·](https://www.openpostdoc.org/position/dc973b1b-d4c1-448c-8f97-eb7343a2ad86) | postdoc | United States | 2026-12-18 |
+| 🔴 **1d** | [Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the yea](https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/) | postdoc | Netherlands | 2026-12-18 |
+| 🔴 **1d** | [Researcher / Postdoctoral Fellow in Microbial Ecology](https://euraxess.ec.europa.eu/jobs/482863) | postdoc | Europe | 2026-12-18 |
+| 🔴 **1d** | [Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cel](https://euraxess.ec.europa.eu/jobs/483714) | postdoc | Europe | 2026-12-18 |
+| 🔴 **1d** | [Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at Unive](https://researchersjob.com/postdoctoral-research-associate-in-topological-data/) | postdoc | Germany | 2026-12-18 |
+| 🔴 **1d** | [Adv. 30/2026: Project Associate –I](https://rgcb.res.in/adv-2026-30) | project | India | 2026-12-18 |
+| 🔴 **1d** | [07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable cand](https://www.rgcb.res.in/adv-2026-30) | project | India | 2026-12-18 |
+| 🔴 **2d** | [Senior Specialist – Research Engineer in the Biobank Research Group](https://euraxess.ec.europa.eu/jobs/482041) | project | Europe | 2026-12-19 |
+| 🔴 **3d** | [Assistant/Associate Project Scientist – Microbial Genetics and Microbiome Engineering – In](https://www.openpostdoc.org/position/253ebb3b-3831-41d4-ac6a-56726be29bb7) | project | International | 2026-12-20 |
+| 🔴 **3d** | [Research Associate in T Cell Immunology & CRISPR Functional Genomics (Fixed Term) Universi](https://www.openpostdoc.org/position/d900aeed-f730-40c6-8fc0-213c3664a725) | postdoc | United Kingdom | 2026-12-20 |
+| 🔴 **3d** | [University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary posit](https://euraxess.ec.europa.eu/jobs/487076) | other | Austria | 2026-12-20 |
+| 🔴 **3d** | [Research Fellow ( Ophthalmic Education and Knowledge Exchange) University College London ·](https://www.openpostdoc.org/position/fc0a9095-22b5-4b8b-9d77-4f99765c80a2) | postdoc | United Kingdom | 2026-12-20 |
+| 🔴 **3d** | [PhD Position in Molecular Microbiology at LMU Munich, Germany](https://researchersjob.com/phd-position-in-molecular-microbiology-3/) | phd | Germany | 2026-12-20 |
 <!-- STATS:END -->
 
 ---

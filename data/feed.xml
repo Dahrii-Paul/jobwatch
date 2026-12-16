@@ -2,7 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-16T13:45:48Z</updated>
+  <updated>2026-12-16T21:25:37Z</updated>
+  <entry>
+    <title>07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project</title>
+    <link href="https://www.rgcb.res.in/adv-2026-30"/>
+    <id>urn:jobwatch:f57bab3f5146</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[project] BRIC-RGCB Thiruvananthapuram · India · Deadline 2026-12-18 · score 44</summary>
+  </entry>
+  <entry>
+    <title>01 Dec 2026 Adv. 27/2026:Project Research Scientist-II (Non-Medical) Applications are invited from suitable candidates (Indian Citizens) for one position of Project Research Scientist-II (Non-Medical) in the ICMR Small grant project.</title>
+    <link href="https://www.rgcb.res.in/adv-2026-27"/>
+    <id>urn:jobwatch:a811d4675c92</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[project] BRIC-RGCB Thiruvananthapuram · India · Deadline 2026-12-30 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Computational Scientist in Integrative and Evolutionary Biology of Centrosomes</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488156"/>
+    <id>urn:jobwatch:469aca208ce0</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-05 · score 64</summary>
+  </entry>
+  <entry>
+    <title>Bioinformatician</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ654/bioinformatician"/>
+    <id>urn:jobwatch:00ad894e7bd4</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 99</summary>
+  </entry>
+  <entry>
+    <title>ADJUNCT in the group of research staff on a full-time basis in the Laboratory of Applied Biomedical Spectroscopy at the Faculty of Pharmacy of the Jagiellonian University Medical College</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488152"/>
+    <id>urn:jobwatch:e60c7d00e671</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-18 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow in Cancer Genomics</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics"/>
+    <id>urn:jobwatch:470f993f9354</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-28 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral fellow potition in cardiovascular pathophysiology</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488161"/>
+    <id>urn:jobwatch:962c9d6d1618</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-03-01 · score 84</summary>
+  </entry>
   <entry>
     <title>Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here</title>
     <link href="https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/"/>
@@ -501,13 +550,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>IIT Kanpur Recruitment 2026: Research Associate-I in Biological Sciences and Bioengineering, India</title>
-    <link href="https://researchersjob.com/iit-kanpur-recruitment-2026-research-associate/"/>
-    <id>urn:jobwatch:99951ccaf302</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-12-16 · score 50</summary>
-  </entry>
-  <entry>
     <title>Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help P</title>
     <link href="https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/"/>
     <id>urn:jobwatch:b3038f02b2a1</id>
@@ -632,13 +674,6 @@
     <id>urn:jobwatch:26e6663185be</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>[permanent] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Research Associate in Bioinformatics The University of Manchester · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/820cd067-96bd-48fb-9a7c-235023fc48e3"/>
-    <id>urn:jobwatch:62c081840053</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2026-12-16 · score 65</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at University of Augsburg &amp; MPI of Biochemistry</title>
@@ -921,13 +956,6 @@
     <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 45</summary>
   </entry>
   <entry>
-    <title>Research Associate in Bioinformatics</title>
-    <link href="https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics"/>
-    <id>urn:jobwatch:d322c3ce5872</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-16 · score 65</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026</title>
     <link href="https://euraxess.ec.europa.eu/jobs/484627"/>
     <id>urn:jobwatch:b41c71e5cd88</id>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:e2845ae54746</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 59</summary>
-  </entry>
-  <entry>
-    <title>Research Scientist II – Biology of Adversity Project at Broad Institute, USA</title>
-    <link href="https://researchersjob.com/research-scientist-ii-biology/"/>
-    <id>urn:jobwatch:941f5270dc60</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[permanent] Researchersjob.com · United States · Deadline: see advert · score 59</summary>
-  </entry>
-  <entry>
-    <title>Advertisement for the post of Research Associate-I (No. of Posts: One) in a DBT funded project at IIT Hyderabad.</title>
-    <link href="https://iith.ac.in/assets/files/careers/staff/Research Associate-I-26112026.pdf"/>
-    <id>urn:jobwatch:d8e6df3072a7</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] IIT Hyderabad · India · Deadline: see advert · score 59</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Scientist - Zhang Lab Howard Hughes Medical Institute · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/1c7bf6fa-ee4f-4f77-9b75-bc659eecef40"/>
-    <id>urn:jobwatch:cfe4f6652b25</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 54</summary>
-  </entry>
-  <entry>
-    <title>Trillion-Dollar AI Giant Anthropic Bets Big on Biology: Is AI/ML the Next Big Career for Biologists?</title>
-    <link href="https://www.biotecnika.org/2026/12/ai-careers-in-biotechnology/"/>
-    <id>urn:jobwatch:de20cbe8d010</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 42</summary>
   </entry>
 </feed>
