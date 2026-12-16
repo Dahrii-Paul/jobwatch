@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T03:40+05:30",
+  "updated": "2026-12-16T11:38+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4613,
-   "open_matches": 430,
-   "urgent": 52,
-   "new_this_run": 4,
+   "total_indexed": 4630,
+   "open_matches": 435,
+   "urgent": 53,
+   "new_this_run": 5,
    "saved": 0,
    "permanent_india": 78,
    "postdoc_india": 19,
-   "postdoc_abroad": 219,
+   "postdoc_abroad": 223,
    "permanent_abroad": 44,
-   "sources_ok": 162,
+   "sources_ok": 163,
    "sources_total": 209
   }
  },
@@ -1065,7 +1065,7 @@
    "id": "415facf2dc58",
    "title": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain",
    "url": "https://www.nature.com/naturecareers/job/12866060/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/",
-   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 51 days ago",
+   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 7 days left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -1409,6 +1409,35 @@
    "new": false
   },
   {
+   "id": "6cf25b470025",
+   "title": "Junior Research Fellow/Project Associate",
+   "url": "https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua",
+   "context": "UH University of Hyderabad · Hyderabad, Telangana Academia Junior Research Fellow/Project Associate JRF Bioinformatics Master's (MSc/MTech/MPharm) Bachelor's (BSc/BTech/BPharm) ₹37,200 Deadline 30 Dec Added 16 Dec View",
+   "source_id": "zoombio",
+   "source_name": "Zoombio — bioinformatics jobs India",
+   "published": null,
+   "deadline": "2026-12-30",
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "details": "  \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. UH/LS/DOSCB/PRS/IA-DBT-WT/JRF/03 Date: 15th Dec 2026 \n \nApplications are invited from eligible candidates (Indian Nationals only) on a plain paper or in the attached \nformat (Form B) for the following position in the research project “Centre for translational research and \ntraining on endocrine pancreas and Type 2 diabetes in India” \n \n(1 …   \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. … Rs 37200 (Consolidated including HRA) \n(4) Tenure of the Post 2 year (can be extended for further period subject to review)  \n(5) Job description \nTo undertake proposed research involving data analysis, \ncomputational modeling  and programming (R/Python \n/Matlab) for the clinical data on diabetes \n(5) Essential Qualifications \nM.Tech/ MSc in Bioinformatics/ Computational Biology/ \nSystems Biology/ Biotechnology OR  M.Tech  \nBiomedical engineering / AI and data science with \nminimum 55% marks and qualified NET/GATE  \n(6) Desirable",
+   "details_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "e9f2361abc44",
    "title": "Adv. 27/2026 :Project Research Scientist-II (Non-Medical)",
    "url": "https://rgcb.res.in/adv-2026-27",
@@ -1459,7 +1488,7 @@
    "last_seen": "2026-12-16",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   }
  ]
 }

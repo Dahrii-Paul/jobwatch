@@ -2,13 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-15T22:10:36Z</updated>
+  <updated>2026-12-16T06:08:32Z</updated>
+  <entry>
+    <title>Junior Research Fellow/Project Associate</title>
+    <link href="https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua"/>
+    <id>urn:jobwatch:6cf25b470025</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[junior] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-30 · score 67</summary>
+  </entry>
   <entry>
     <title>Junior doctoral researcher_WiSe - Investigador Junior</title>
     <link href="https://euraxess.ec.europa.eu/jobs/487686"/>
     <id>urn:jobwatch:3df629454da5</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-30 · score 43</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487736"/>
+    <id>urn:jobwatch:146b1a457201</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
+    <link href="https://www.openpostdoc.org/position/865dc416-376d-443e-b32f-58967b8de8f3"/>
+    <id>urn:jobwatch:50dce250943d</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-04 · score 50</summary>
   </entry>
   <entry>
     <title>Senior Postdoctoral Research Assistant in Bioinformatics</title>
@@ -18,11 +39,25 @@
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-06 · score 65</summary>
   </entry>
   <entry>
+    <title>Postdoc position in quasi-solid electrolytes for lithium-ion batteries</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487742"/>
+    <id>urn:jobwatch:01902db389bc</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-08 · score 50</summary>
+  </entry>
+  <entry>
     <title>Research Fellow in Genomic Data Science and Genetic Epidemiology 3571126AF</title>
     <link href="https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af"/>
     <id>urn:jobwatch:5b0f4fd776d1</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-12 · score 100</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow in Genomic Data Science and Genetic Epidemiology</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418696/research-fellow-in-genomic-data-science-and-genetic-epidemiology/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:4eff3c81b124</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-12 · score 100</summary>
   </entry>
   <entry>
     <title>Research engineer within antibody technology and cellular therapies (PA2026/3701)</title>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:41da9dc2cf70</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2026-12-31 · score 62</summary>
-  </entry>
-  <entry>
-    <title>COLCOM - Postdoctoral Researcher in Genomic Language Models for Bacterial Genomes</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418222/colcom-postdoctoral-researcher-in-genomic-language-models-for-bacterial-genomes/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:620b7b0835b3</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2027-01-01 · score 88</summary>
-  </entry>
-  <entry>
-    <title>Advertisement (English) ( 537.80 KB) View</title>
-    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf"/>
-    <id>urn:jobwatch:53042426bebc</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2027-01-04 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Stem Cell Research for Parkinson’s Disease at Amsterdam UMC</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-in-stem-cell-research/"/>
-    <id>urn:jobwatch:5459921a9d1c</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · abroad · Deadline 2027-01-08 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Molecular Aging and Somatic Mutations</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:987307/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:488362a1329b</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 67</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Position in Bioinformatics and Gene Regulation Ashwin Woodhoo - CiMUS USC · Spain · rolling</title>
-    <link href="https://www.openpostdoc.org/position/05eb63ab-c46c-439d-b157-f78c904f5074"/>
-    <id>urn:jobwatch:f03c89ce247c</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Spain · Deadline: see advert · score 65</summary>
   </entry>
 </feed>
