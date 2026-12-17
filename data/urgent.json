@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T02:55+05:30",
+  "updated": "2026-12-17T14:24+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4709,
-   "open_matches": 439,
+   "total_indexed": 4758,
+   "open_matches": 455,
    "urgent": 67,
-   "new_this_run": 8,
+   "new_this_run": 16,
    "saved": 0,
-   "permanent_india": 80,
+   "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 221,
-   "permanent_abroad": 48,
-   "sources_ok": 154,
+   "postdoc_abroad": 225,
+   "permanent_abroad": 50,
+   "sources_ok": 149,
    "sources_total": 209
   }
  },
@@ -100,33 +100,6 @@
    "details": "← Positions PostDoc Taracena Lab Cornell University, Entomology/CALS · 🇺🇸 United States Ecology & Environment Biology Bioinformatics Deadline 2026-12-18 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Academic Job Description Department of Entomology Postdoctoral Associate — Sexual Dimorphism of  … ← Positions PostDoc Taracena Lab Cornell University, Entomology/CALS · 🇺🇸 United States Ecology & Environment Biology Bioinformatics Deadline 2026-12-18 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. … The questions we probe and … Full description on the original posting ↗ Research topics Genomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-17",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "b3038f02b2a1",
-   "title": "Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help P",
-   "url": "https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/",
-   "context": "Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help PhD students turn ultrasound data into clinical tools that i... Deadline 18 Dec ’26 Published 8 Dec ’26 Amsterdam Amsterdam UMC",
-   "source_id": "academictransfer",
-   "source_name": "AcademicTransfer (Netherlands)",
-   "published": null,
-   "deadline": "2026-12-18",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "Netherlands",
-   "kw_score": 58,
-   "matched": [
-    "bioinformatic"
-   ],
-   "check_advt": false,
-   "score": 58,
-   "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help PhD students turn ultrasound data into clinical tools that i... Deadline 18 Dec ’26 Published today V … In addition, you will publish in leading journals, present at national and international conferences, and represent the lab in consortium meetings. … a PhD in artificial intelligence, computer science, medical data science, bioinformatics, engineering or a related field; … You will work alongside PhD candidates, clinicians, engineers and consortium partners within Dutch4AI and the WomAIn European consortium. … Partly remote working within the Netherlands is possible, combined with regular meetings and activities at Amsterdam UMC.",
-   "details_checked": true,
-   "first_seen": "2026-12-09",
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
@@ -269,7 +242,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "a599149eda13",
@@ -1254,6 +1227,34 @@
    "new": false
   },
   {
+   "id": "822533f3996d",
+   "title": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74",
+   "context": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · closes 2026-12-30",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2026-12-30",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 69,
+   "matched": [
+    "bioinformatic",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 69,
+   "details": "← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position p … ← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. … Percent t … Full description on the original posting ↗ Research topics Genomics Distributed Systems Data Systems Bioinformatics Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "6cf25b470025",
    "title": "Junior Research Fellow/Project Associate",
    "url": "https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua",
@@ -1366,7 +1367,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "3df629454da5",

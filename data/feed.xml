@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-16T21:25:37Z</updated>
+  <updated>2026-12-17T08:54:17Z</updated>
   <entry>
     <title>07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project</title>
     <link href="https://www.rgcb.res.in/adv-2026-30"/>
     <id>urn:jobwatch:f57bab3f5146</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[project] BRIC-RGCB Thiruvananthapuram · India · Deadline 2026-12-18 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·</title>
+    <link href="https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74"/>
+    <id>urn:jobwatch:822533f3996d</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[project] OpenPostdoc — bioinformatics · International · Deadline 2026-12-30 · score 69</summary>
   </entry>
   <entry>
     <title>01 Dec 2026 Adv. 27/2026:Project Research Scientist-II (Non-Medical) Applications are invited from suitable candidates (Indian Citizens) for one position of Project Research Scientist-II (Non-Medical) in the ICMR Small grant project.</title>
@@ -25,11 +32,32 @@
     <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-05 · score 64</summary>
   </entry>
   <entry>
+    <title>Senior Postdoctoral Research Assistant in Bioinformatics University of Oxford · Oxford ·</title>
+    <link href="https://www.openpostdoc.org/position/ed53f0e7-8b93-4120-8777-058052d27327"/>
+    <id>urn:jobwatch:e170f6726e79</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-06 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher: Multi-Omics and Statistical Genetics University of Oxford · Oxford ·</title>
+    <link href="https://www.openpostdoc.org/position/64a94a0d-321d-437c-adf4-b34b1c7f5f3d"/>
+    <id>urn:jobwatch:0004e253e649</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-08 · score 100</summary>
+  </entry>
+  <entry>
     <title>Bioinformatician</title>
     <link href="https://www.jobs.ac.uk/job/DTZ654/bioinformatician"/>
     <id>urn:jobwatch:00ad894e7bd4</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[permanent] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 99</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Fellow in Microbial Evolution Stockholm University</title>
+    <link href="https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution-3/"/>
+    <id>urn:jobwatch:cdb4fdb050b8</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-15 · score 65</summary>
   </entry>
   <entry>
     <title>ADJUNCT in the group of research staff on a full-time basis in the Laboratory of Applied Biomedical Spectroscopy at the Faculty of Pharmacy of the Jagiellonian University Medical College</title>
@@ -46,11 +74,95 @@
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-28 · score 69</summary>
   </entry>
   <entry>
+    <title>Postdoctoral Research Associate_Functional Genomics The University of Sydney · Sydney ·</title>
+    <link href="https://www.openpostdoc.org/position/775c3dd9-d227-4ef0-af04-1445d97090df"/>
+    <id>urn:jobwatch:577f83647066</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-31 · score 65</summary>
+  </entry>
+  <entry>
     <title>Postdoctoral fellow potition in cardiovascular pathophysiology</title>
     <link href="https://euraxess.ec.europa.eu/jobs/488161"/>
     <id>urn:jobwatch:962c9d6d1618</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-03-01 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix)</title>
+    <link href="https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:a599d5d87f05</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · International · Deadline 2027-03-17 · score 87</summary>
+  </entry>
+  <entry>
+    <title>Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:991326/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:36bcdc2d8ed4</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 85</summary>
+  </entry>
+  <entry>
+    <title>CSIR-NEERI scientist Dr Meganathan selected for Indian Antarctic expedition</title>
+    <link href="https://neeri.res.in/file_homes/bf4397dd863b87cfcdf8d41ff3d7c2fa.pdf"/>
+    <id>urn:jobwatch:fafc71c34f6f</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. Debishree Khan, Scientist-D at CSIR–National Environmental Engineering Research Institute (CSIR-NEERI), Nagpur, was nominated by the Ministry of Environment, Forest and Climate Change (MoEFCC), Government of India, to represent India at the SACEP Regional </title>
+    <link href="https://neeri.res.in/file_homes/9d5abf9072c70835f000f09c526d83b1.pdf"/>
+    <id>urn:jobwatch:6fb428b5b814</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. A Ramesh Kumar, Scientist-F, CSIR-NEERI, Presents India’s National Implementation Plan and Legacy POPs Inventory Update at the India-Norway Dialogue</title>
+    <link href="https://neeri.res.in/file_homes/6833f975503011167e658c47449b44b2.pdf"/>
+    <id>urn:jobwatch:2d47ded52ec0</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>CSIR-NEERI Scientist Er. Jowin Joseph Highlights Waste Segregation And Resource Recovery At NIT Trichy</title>
+    <link href="https://neeri.res.in/file_homes/c4236fa2d81048f4e390e7373e2f1979.pdf"/>
+    <id>urn:jobwatch:e6f933e167e1</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. Krishna Khairnar Scientist &amp; Head, EE&amp;PM Division and Dr. Nidheesh P. V. Deliver Scientist-F CSIR-NEERI Deliver Lectures on Research Grant Writing at Gajra Raja Medical College , Gwalior</title>
+    <link href="https://neeri.res.in/file_homes/9d02a0ab69b175e8365eb8b38c2510d0.pdf"/>
+    <id>urn:jobwatch:d5d50527fe6b</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. Ritesh Vijay, Scientist F and Chair, Wastewater Management and Er. Abhishek Bisarya, Scientist D from CSIR-NEERI, were invited by Wainganga College of Engineering and Management (WCEM) for an interaction on liquid waste management</title>
+    <link href="https://neeri.res.in/file_homes/4c2c937e9bccd06468eed7fcb2b0cf5e.pdf"/>
+    <id>urn:jobwatch:add49818f5bd</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. Padma S. Rao, Chief Scientist and Chair, EIAAP Division, CSIR-NEERI, was the Chief Guest at the 80th Independence Day Celebration held at NEERI Modern School, Nagpur city</title>
+    <link href="https://neeri.res.in/file_homes/427b191f85a538cb73b016efe5ea3689.pdf"/>
+    <id>urn:jobwatch:97d13cbe0ed4</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. B. Padma S. Rao, Scientist G and Chair, Environmental Impact Assessment, Audit &amp; Planning (EIAAP) Division, CSIR-NEERI, participated as a panelist at the BRICS Transport Working Group Side Event organized by the Ministry of Road Transport and Highways</title>
+    <link href="https://neeri.res.in/file_homes/4643d9f04a5c9c09b5e97634c35c7c08.pdf"/>
+    <id>urn:jobwatch:0819ca2e6ff9</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>On the occasion of World Environment Day 2026, CSIR-NEERI released the book “Fungal Diversity in CSIR-NEERI Nagpur”, authored by Dr. Shalini Dhyani, Scientist E &amp; Head, Centre for Ecological Systems &amp; Resilience Design, with Ms. Saraniya Swaminathan as co</title>
+    <link href="https://neeri.res.in/file_homes/58dab35f129fa6cd66a17bf9c2734bdf.pdf"/>
+    <id>urn:jobwatch:c80a00b1cfb4</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
     <title>Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here</title>
@@ -550,13 +662,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the years-long diagnostic delay for endometriosis and adenomyosis? Join the WomAIn lab at Amsterdam UMC as a postdoctoral researcher, shape the lab's AI research line and help P</title>
-    <link href="https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/"/>
-    <id>urn:jobwatch:b3038f02b2a1</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2026-12-18 · score 58</summary>
-  </entry>
-  <entry>
     <title>Recruitment of Administrative &amp; Technical Staff - Direct Recruitment Basis Apply Online Pay Fees</title>
     <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-815-apply online2.pdf"/>
     <id>urn:jobwatch:2dad7e57115f</id>
@@ -947,110 +1052,5 @@
     <id>urn:jobwatch:54ed96531a06</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 53</summary>
-  </entry>
-  <entry>
-    <title>Bharathiar University ICMR Project Research Scientist-I Job | M.Sc Biotechnology, Biochemistry &amp; Genetics – CAR-T Cell Immunotherapy, Rs 56,000 pm</title>
-    <link href="https://www.biotecnika.org/2026/12/bharathiar-university-icmr-project-research-scientist-job-2026/"/>
-    <id>urn:jobwatch:cbeab27cc3d9</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 45</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/484627"/>
-    <id>urn:jobwatch:b41c71e5cd88</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-27 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Post-doctoral researcher in vascular signal transduction</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/484628"/>
-    <id>urn:jobwatch:1d2b43c62667</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 62</summary>
-  </entry>
-  <entry>
-    <title>011-26589332 ext. 293 or Email at rcell.hq@icmr.gov.in</title>
-    <link href="https://recruitment.icmr.org.in/recruitadmin/uploads/advertisement/Advertisement_Sc-C_CHAMP_iDRONE.pdf"/>
-    <id>urn:jobwatch:b2cb147a6356</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[permanent] ICMR online recruitment · India · Deadline 2027-01-04 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Click here to</title>
-    <link href="https://recruitment.icmr.org.in/scientist-c-medchamp-dects/index.php/logout"/>
-    <id>urn:jobwatch:541ceab1b1bd</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[permanent] ICMR online recruitment · India · Deadline 2027-01-04 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Click here to</title>
-    <link href="https://recruitment.icmr.org.in/scientist-c-nmchamp-dects/index.php/logout"/>
-    <id>urn:jobwatch:e80fbeb32411</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[permanent] ICMR online recruitment · India · Deadline 2027-01-04 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Click here to</title>
-    <link href="https://recruitment.icmr.org.in/scientist-c-nmhq-dects/index.php/logout"/>
-    <id>urn:jobwatch:f9ab44c06f78</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[permanent] ICMR online recruitment · India · Deadline 2027-01-04 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher in Molecular Plant Pathology Are you a motivated and skilled researcher in molecular plant biology who is interested in the interaction between plants and pathogens and excited to unravel plant immune responses at the cellular level? Ar</title>
-    <link href="https://www.academictransfer.com/en/jobs/366087/postdoctoral-researcher-in-molecular-plant-pathology/"/>
-    <id>urn:jobwatch:24544471feab</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-08 · score 79</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow in Microbial Evolution Stockholm University</title>
-    <link href="https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution-2/"/>
-    <id>urn:jobwatch:d584abd1b83d</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-08 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in AI for protein structure prediction Linköping University</title>
-    <link href="https://www.scilifelab.se/career/postdoc-in-ai-for-protein-structure-prediction/"/>
-    <id>urn:jobwatch:ac18c123dc74</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-18 · score 52</summary>
-  </entry>
-  <entry>
-    <title>Computational Postdoc in Plant Regulatory Genomics at VIB-UGent Center for Plant Systems Biology, Belgium</title>
-    <link href="https://researchersjob.com/computational-postdoc-in-plant-regulatory-genomics/"/>
-    <id>urn:jobwatch:d82295486b40</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Belgium · Deadline: see advert · score 89</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow - Asthma Research Center Mass General Brigham · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/1834d43a-a9d0-4066-9d94-585a30face49"/>
-    <id>urn:jobwatch:f54896a38335</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher in women’s mental health and psychiatric epidemiology</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:992413/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:b86c13a91adc</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Associate Duke University, NSOE-ENS &amp; ECS · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/0e96acec-bae8-4333-844d-c67fb175ab47"/>
-    <id>urn:jobwatch:a66637eb601b</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral studies in Thymic regeneration and anti cancer immunity (scholarship)</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:992109/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:e2845ae54746</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 59</summary>
   </entry>
 </feed>

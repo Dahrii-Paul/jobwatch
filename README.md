@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-17 02:55
+## Live stats · updated 2026-12-17 14:24
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **439** |
-| 🏛️ Permanent posts — India | **80** |
+| 🎯 Open matches | **455** |
+| 🏛️ Permanent posts — India | **89** |
 | 🔬 Postdocs / fellowships — India | **19** |
-| ✈️ Postdocs / fellowships — abroad | **221** |
-| 🌍 Permanent / faculty — abroad | **48** |
+| ✈️ Postdocs / fellowships — abroad | **225** |
+| 🌍 Permanent / faculty — abroad | **50** |
 | ⏰ Closing within 14 days | **67** |
-| 🆕 New this run | **8** |
-| 📡 Sources working | **154 / 209** |
+| 🆕 New this run | **16** |
+| 📡 Sources working | **149 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -26,7 +26,6 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **0d** | [Postdoctoral Research Associate](https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate) | postdoc | United Kingdom | 2026-12-17 |
 | 🔴 **1d** | [Proteomics Researcher, Krogan lab (Associate Specialist position) University of California](https://www.openpostdoc.org/position/94c97cb7-e6ac-4097-a0a4-da28d22bf16d) | postdoc | International | 2026-12-18 |
 | 🔴 **1d** | [PostDoc Taracena Lab Cornell University, Entomology/CALS · United States ·](https://www.openpostdoc.org/position/dc973b1b-d4c1-448c-8f97-eb7343a2ad86) | postdoc | United States | 2026-12-18 |
-| 🔴 **1d** | [Postdoc AI in ultrasound imaging for endometriosis and adenomyosis Can AI help end the yea](https://www.academictransfer.com/en/jobs/366249/postdoc-ai-in-ultrasound-imaging-for-endometriosis-and-adenomyosis/) | postdoc | Netherlands | 2026-12-18 |
 | 🔴 **1d** | [Researcher / Postdoctoral Fellow in Microbial Ecology](https://euraxess.ec.europa.eu/jobs/482863) | postdoc | Europe | 2026-12-18 |
 | 🔴 **1d** | [Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cel](https://euraxess.ec.europa.eu/jobs/483714) | postdoc | Europe | 2026-12-18 |
 | 🔴 **1d** | [Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at Unive](https://researchersjob.com/postdoctoral-research-associate-in-topological-data/) | postdoc | Germany | 2026-12-18 |
@@ -38,6 +37,7 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **3d** | [University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary posit](https://euraxess.ec.europa.eu/jobs/487076) | other | Austria | 2026-12-20 |
 | 🔴 **3d** | [Research Fellow ( Ophthalmic Education and Knowledge Exchange) University College London ·](https://www.openpostdoc.org/position/fc0a9095-22b5-4b8b-9d77-4f99765c80a2) | postdoc | United Kingdom | 2026-12-20 |
 | 🔴 **3d** | [PhD Position in Molecular Microbiology at LMU Munich, Germany](https://researchersjob.com/phd-position-in-molecular-microbiology-3/) | phd | Germany | 2026-12-20 |
+| 🟠 **4d** | [Postdoctoral Fellow in Microbial Evolution Stockholm University](https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution/) | postdoc | Sweden | 2026-12-21 |
 <!-- STATS:END -->
 
 ---
