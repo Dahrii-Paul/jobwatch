@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T14:24+05:30",
+  "updated": "2026-12-17T23:35+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4758,
-   "open_matches": 455,
-   "urgent": 67,
-   "new_this_run": 16,
+   "total_indexed": 4797,
+   "open_matches": 463,
+   "urgent": 68,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 225,
-   "permanent_abroad": 50,
-   "sources_ok": 149,
+   "postdoc_abroad": 229,
+   "permanent_abroad": 52,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -1109,6 +1109,36 @@
    "new": false
   },
   {
+   "id": "d4a6ac8dd8aa",
+   "title": "JRF Life Sciences Job at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA | Apply by 25 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jrf-job-2026/",
+   "context": "JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. MSc Life Sciences candidates with two years of research experience or equivalent are required. Apply by 25 December 2026. Junior Research Fellow […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-17",
+   "deadline": "2026-12-25",
+   "details": "Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart  … Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: … Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. … Insights for Stratification, Outcome Prediction, and Biomarker Discovery Funding Agency: … Research experience in bioinformatics (omic data analysis:",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "genomics",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "d8a2068122aa",
    "title": "TMC HBCH&RC Muzaffarpur Project Research Scientist-I (Non-Medical) Walk-in 28 Dec 2026 | M.Sc Life Sciences, Rs 61,040",
    "url": "https://www.biotecnika.org/2026/12/tmc-muzaffarpur-project-research-scientist-jobs-2026/",
@@ -1238,7 +1268,7 @@
    "category": "project",
    "contract": false,
    "region": "abroad",
-   "country": "International",
+   "country": "United States",
    "kw_score": 69,
    "matched": [
     "bioinformatic",
@@ -1252,7 +1282,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "6cf25b470025",
@@ -2159,6 +2189,34 @@
    "new": false
   },
   {
+   "id": "be15544c98ea",
+   "title": "Research Fellow - Immunology and Immunotherapy",
+   "url": "https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy",
+   "context": "Research Fellow - Immunology and Immunotherapy University of Birmingham Location: Birmingham Salary: £39,560 to £46,970 with potential progression once in post to £52,788 Date Placed: 17 Dec Closes 03 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-03",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 60,
+   "matched": [
+    "bioinformatic",
+    "immunology"
+   ],
+   "check_advt": false,
+   "score": 60,
+   "details": "Skip to main content Back to search results Research Fellow - Immunology and Immunotherapy University of Birmingham Location: Birmingham Salary: £39,560 to £46,970 with potential progression once in post to £52,788 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 3rd January 2027 Job Ref: 108502 We are seeking a motivated researcher to join our Diabetes Research Group, contributing to innovative translatio … The role will focus on regulatory T cell (Treg) immunology, combining advanced flow cytometry, functional assays and bioinformatic analysis to improve understanding of immune regulation. … Collect, analyse and interpret experimental data using established and novel bioinformatic approaches. … Present and disseminate findings through academic journals, seminars, conferences and posters. … Experience developing and implementing bioinformatic analysis pipelines, including tools such as R.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "a7222a8f6fdc",
    "title": "'Data Scientist / Research Software Developer’",
    "url": "https://euraxess.ec.europa.eu/jobs/485496",
@@ -2978,7 +3036,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "778c9d6ace79",
@@ -3255,7 +3313,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "24544471feab",
@@ -3682,6 +3740,36 @@
    "new": false
   },
   {
+   "id": "086f4c61505f",
+   "title": "Senior Bioinformatics Research Software Engineer",
+   "url": "https://www.jobs.ac.uk/job/DTZ830/senior-bioinformatics-research-software-engineer",
+   "context": "Senior Bioinformatics Research Software Engineer Centre for Human Genetics University of Oxford Location: Oxford Salary: £50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8) Date Placed: 17 Dec Closes 11 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-11",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 89,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "human genetics",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 89,
+   "details": "Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: Oxford Salary: £50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 11th January 2027 Job Ref: 190527 Location: Building for Gen … Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: … Building for Genomic Medicine, Roosevelt Drive, Oxford, OX3 7BN We are seeking a highly motivated Senior Bioinformatics Research Software Engineer to join the Oxford-GSK Institute of Molecular & Computational Medicine (IMCM), a flagship partnership combining expertise from the University of Oxford and GSK. … You will contribute to multidisciplinary research using genetics, genomics, multi-omics, imaging and computational approaches to better understand disease, with current projects focus",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "5b0f4fd776d1",
    "title": "Research Fellow in Genomic Data Science and Genetic Epidemiology 3571126AF",
    "url": "https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af",
@@ -3914,6 +4002,34 @@
    "new": false
   },
   {
+   "id": "89280e0e6834",
+   "title": "Research Associate - Human NK Cell Development and Disease (Fixed Term)",
+   "url": "https://www.jobs.ac.uk/job/DTZ889/research-associate-human-nk-cell-development-and-disease-fixed-term",
+   "context": "Research Associate - Human NK Cell Development and Disease (Fixed Term) Department of Medicine University of Cambridge Location: Cambridge Salary: £38,448 to £46,970 Date Placed: 17 Dec Closes 13 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-13",
+   "category": "postdoc",
+   "contract": true,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "Skip to main content Back to search results Research Associate - Human NK Cell Development and Disease (Fixed Term) University of Cambridge - Department of Medicine Location: Cambridge Salary: £38,448 to £46,970 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 13th January 2027 Job Ref: RC52087 Natural killer (NK) cells are central to anti-viral immunity and tumour surveillance, yet the genes that build an … Prepare samples for single-cell multi-omic assays, including Perturb-seq. … Work collaboratively with the Research Associate (Bioinformatics) to analyse the data, ensuring all metadata required for analysis is captured. … You will work alongside a Research Assistant and a Research Associate (Bioinformatics), and closely with our collaborators including Prof Matthew Cook (CITIID), Prof Sarah Teichmann and Prof Adam Wilkinson (Cambridge Stem Cell Institute), and Dr Gosia Trynka (Wellcome Sanger Institute and Open Targets). … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "2c1844d30937",
    "title": "Postdoctoral Fellow Position – Cancer Immunotherapies",
    "url": "https://www.nature.com/naturecareers/job/12865818/postdoctoral-fellow-position-cancer-immunotherapies/?LinkSource=PremiumListing",
@@ -4080,7 +4196,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f89d005daa78",
@@ -4896,6 +5012,34 @@
    "new": false
   },
   {
+   "id": "978a5ad29164",
+   "title": "Postdoctoral Fellow (f/m/d) Institute of Clinical Chemistry",
+   "url": "https://euraxess.ec.europa.eu/jobs/488375",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 73,
+   "matched": [
+    "bioinformatic",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 73,
+   "details": "17 Dec 2026 Job Information Organisation/Company Universitätsklinikum Heidelberg – UK Mannheim GmbH Research Field Biological sciences Researcher Profile First Stage Researcher (R1) Positions Postdoc Positions Application Deadline 31 Jan 2027 - 23:59 (Africa/Abidjan) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staf … Research in the field of cardio-oncology to explore how cancer alters blood vessels in the heart and how this relates to cardiac metabolism and function Application of state-of-the-art cell biology, molecular biology, and genetic methods Multi-OMICs and bioinformatic analysis Your profile:",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "3c0f3cb330a9",
    "title": "Post-Doctoral Fellowship in Bioinformatics Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo (FMVZ-USP) · Brazil ·",
    "url": "https://www.openpostdoc.org/position/a8ef79cf-1ce4-43af-8edd-69e608b6a365",
@@ -4943,7 +5087,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e21e73c917d9",
@@ -5025,6 +5169,33 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "ceeb916edb5d",
+   "title": "Research Scientist: Organic Chemistry & High-Throughput Dye Development | Deep Tech Spin-off",
+   "url": "https://euraxess.ec.europa.eu/jobs/488352",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-01",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 50,
+   "matched": [
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "17 Dec 2026 Job Information Organisation/Company University of Tübignen Department Systems Biology of Microbial Communities Research Field Chemistry » Organic chemistry Researcher Profile First Stage Researcher (R1) Positions PhD Positions Application Deadline 1 Feb 2027 - 23:59 (Europe/Berlin) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Other EU programme Is the J … 17 Dec 2026 Job Information Organisation/Company University of Tübignen Department Systems Biology of Microbial Communities Research Field Chemistry » Organic chemistry Researcher Profile First Stage Researcher (R1) Positions PhD Positions Application Deadline 1 Feb 2027 - 23:59 (Europe/Berlin) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Other EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Join our core team:",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "0dd4552fd8b5",
@@ -5668,7 +5839,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "30298f233242",
@@ -7309,7 +7480,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c63093a97d23",
@@ -8309,6 +8480,35 @@
    "new": false
   },
   {
+   "id": "596c4d4494a9",
+   "title": "Assistant Researcher in Neurodegenerative Disease (PA2026/3691)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1001512/type:job/where:4/apply:1",
+   "context": "Title: Assistant Researcher in Neurodegenerative Disease (PA2026/3691) Dept. Clinical Sciences, Malmö, Faculty of Medicine Date published: 17 Dec 2026 | Last application date: Last application date: 1 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "details": "Assistant Researcher in Neurodegenerative Disease Login and apply Lund University, Faculty of Medicine, Dept. Clinical Sciences, Malmö Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcome … We analyze large datasets collected from patients and cognitively unimpaired volunteers, who undergo extensive testing with neuroimaging, biomarker measurements and neuropsychological testing. … The position will relate to combining AI with proteomics data for the purposes of improving diagnosis and monitoring of neurodegenerative diseases across multiple platforms. … presenting data and findings at internal and external research meetings; … in engineering, machine learning, bioinformatics, neuroscience, physics, mathematics, statistics, quantitative biology, or a related discipline.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "958d8b6b304a",
    "title": "Postdoctoral researcher in liver disease epidemiology and biostatistics",
    "url": "https://ki.varbi.com/en/what:job/jobID:967378/type:job/where:4/apply:1",
@@ -8531,6 +8731,37 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "c7d12b9297d2",
+   "title": "Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1003176/type:job/where:4/apply:1",
+   "context": "Title: Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732) Department of Laboratory Medicine, Faculty of Medicine Date published: 16 Dec 2026 | Last application date: Last application date: 31 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "biostatistic",
+    "immunology",
+    "single-cell",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "Postdoctoral position in viral immunology at Lund University Virus Centre Login and apply Lund University, Department of Laboratory Medicine Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University w … Advanced methodologies, including state-of-the-art single-cell technologies, are employed to gain understanding of virus-host interactions that influence pathogenesis. … In the immunological characterization advanced high-parameter flow cytometry, transcriptomic, and proteomic platforms will be used. … The generated data will be analyzed with the help of bioinformatics and biostatistics, compiled and summarized in reports and manuscripts that are submitted to scientific journals for review and publication. … During the employment period, active participation in group meetings and project presentations is also expected, including own presen",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8cd1729bba20",
@@ -12444,7 +12675,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "6fb428b5b814",
@@ -12469,7 +12700,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "2d47ded52ec0",
@@ -12494,7 +12725,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e6f933e167e1",
@@ -12519,7 +12750,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d5d50527fe6b",
@@ -12544,7 +12775,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "add49818f5bd",
@@ -12569,7 +12800,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "97d13cbe0ed4",
@@ -12594,7 +12825,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0819ca2e6ff9",
@@ -12619,7 +12850,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c80a00b1cfb4",
@@ -12644,7 +12875,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   }
  ]
 }

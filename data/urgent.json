@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T14:24+05:30",
+  "updated": "2026-12-17T23:35+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4758,
-   "open_matches": 455,
-   "urgent": 67,
-   "new_this_run": 16,
+   "total_indexed": 4797,
+   "open_matches": 463,
+   "urgent": 68,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 225,
-   "permanent_abroad": 50,
-   "sources_ok": 149,
+   "postdoc_abroad": 229,
+   "permanent_abroad": 52,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -1109,6 +1109,36 @@
    "new": false
   },
   {
+   "id": "d4a6ac8dd8aa",
+   "title": "JRF Life Sciences Job at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA | Apply by 25 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jrf-job-2026/",
+   "context": "JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. MSc Life Sciences candidates with two years of research experience or equivalent are required. Apply by 25 December 2026. Junior Research Fellow […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-17",
+   "deadline": "2026-12-25",
+   "details": "Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart  … Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: … Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. … Insights for Stratification, Outcome Prediction, and Biomarker Discovery Funding Agency: … Research experience in bioinformatics (omic data analysis:",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "genomics",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "d8a2068122aa",
    "title": "TMC HBCH&RC Muzaffarpur Project Research Scientist-I (Non-Medical) Walk-in 28 Dec 2026 | M.Sc Life Sciences, Rs 61,040",
    "url": "https://www.biotecnika.org/2026/12/tmc-muzaffarpur-project-research-scientist-jobs-2026/",
@@ -1238,7 +1268,7 @@
    "category": "project",
    "contract": false,
    "region": "abroad",
-   "country": "International",
+   "country": "United States",
    "kw_score": 69,
    "matched": [
     "bioinformatic",
@@ -1252,7 +1282,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "6cf25b470025",

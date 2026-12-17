@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T14:24+05:30",
+  "updated": "2026-12-17T23:35+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4758,
-   "open_matches": 455,
-   "urgent": 67,
-   "new_this_run": 16,
+   "total_indexed": 4797,
+   "open_matches": 463,
+   "urgent": 68,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 225,
-   "permanent_abroad": 50,
-   "sources_ok": 149,
+   "postdoc_abroad": 229,
+   "permanent_abroad": 52,
+   "sources_ok": 158,
    "sources_total": 209
   }
  },
@@ -3053,6 +3053,31 @@
    "new": false
   },
   {
+   "id": "7c10615bfd59",
+   "title": "Recruitment to the post of Research Associate on an externally funded project `Feasibility study of a miniature THz microprobe`",
+   "url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-to-the-post-of-research-associate-on-an-externally-funded-project-feasibility-study-of-a-miniature-thz-microprobe",
+   "context": "title: Recruitment to the post of Research Associate on an externally funded project `Feasibility study of a miniature THz microprobe` | Category: Purchase | Publish Date: 2026-12-17 | Last Date: 2026-12-24",
+   "source_id": "iiser-tvm",
+   "source_name": "IISER Thiruvananthapuram",
+   "published": null,
+   "deadline": "2026-12-24",
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Openings Recruitment to the post of Research Associate on an externally funded project `Feasibility study of a miniature THz microprobe` The Indian Institute of Science Education and Research Thiruvananthapuram is one of the premier science education and research institutes established by the Government of India in 2008 to impart high-quality education integrated with outstanding research in modern science. The Institute invites applications for  … Openings Recruitment to the post of Research Associate on an externally funded project `Feasibility study of a miniature THz microprobe` The Indian Institute of Science Education and Research Thiruvananthapuram is one of the premier science education and research institutes established by the Government of India in 2008 to impart high-quality education integrated with outstanding research in modern science.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "860a5513c12e",
    "title": "NCCS Pune JRF & Project Associate-I Jobs | Cell & Molecular Biology, M.Sc Life Sciences Apply by 24 Dec",
    "url": "https://www.biotecnika.org/2026/12/nccs-pune-jrf-project-associate-jobs/",
@@ -3308,6 +3333,36 @@
    "new": false
   },
   {
+   "id": "d4a6ac8dd8aa",
+   "title": "JRF Life Sciences Job at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA | Apply by 25 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jrf-job-2026/",
+   "context": "JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. MSc Life Sciences candidates with two years of research experience or equivalent are required. Apply by 25 December 2026. Junior Research Fellow […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-17",
+   "deadline": "2026-12-25",
+   "details": "Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart  … Table of Contents Toggle JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA Junior Research Fellow at IISER Thiruvananthapuram: … Job Details Eligibility Criteria Documents Required How to Apply JRF Life Sciences at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA IISER Thiruvananthapuram JRF recruitment is open for a DBT-funded project on chromatin structure in heart disease. … Insights for Stratification, Outcome Prediction, and Biomarker Discovery Funding Agency: … Research experience in bioinformatics (omic data analysis:",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "genomics",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "5af5e852e176",
    "title": "Research Associate-I at RCB Faridabad | Chickpea Gene Editing Project | PhD Plant Biotech | Apply by 25 Dec",
    "url": "https://www.biotecnika.org/2026/12/rcb-research-associate-job-faridabad-2026/",
@@ -3499,6 +3554,33 @@
    "new": false
   },
   {
+   "id": "d08f35e93c2b",
+   "title": "Presidency University Kolkata Project Associate-I | DBT Neurobiology Project, M.Sc Biology",
+   "url": "https://www.biotecnika.org/2026/12/presidency-university-project-associate-job-2026/",
+   "context": "Project Associate-I, DBT Neurobiology Project at Presidency University Kolkata The Presidency University Project Associate opening at Presidency University Kolkata’s Institute of Health Sciences is for a Department of Biotechnology funded project. M.Sc Biology or equivalent with 60% marks and NET/GATE qualification required. Apply by 26 December 2026. Job Details Organization: Institute of Health Sciences, Presidency […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-17",
+   "deadline": "2026-12-26",
+   "details": "Table of Contents Toggle Project Associate-I, DBT Neurobiology Project at Presidency University Kolkata Job Details Project Associate-I Eligibility Criteria Desirable Skills Documents Required How to Apply Interview Details Project Associate-I, DBT Neurobiology Project at Presidency University Kolkata The Presidency University Project Associate opening at Presidency University Kolkata’s Institute of Health Sciences is for a Department of Biotechn … M.Sc or equivalent in any branch of Biology with at least 60% marks NET, Biotechnology Eligibility Test, GATE or an equivalent exam Desirable Skills Animal handling Primary cell culture Transfection and transduction Cloning Western blotting qPCR Immunoprecipitation Flow cytometry Bioinformatics Documents Required CV 250-word research statement One referee contact How to Apply Email CV, 250-word research statement and one referee contact to the PI by 26 December 2026, 5 pm.",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 29,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 29,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "34095a28cff2",
    "title": "Scientific Software Engineer",
    "url": "https://euraxess.ec.europa.eu/jobs/480459",
@@ -3592,7 +3674,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "b41c71e5cd88",
@@ -4004,7 +4086,7 @@
    "category": "project",
    "contract": false,
    "region": "abroad",
-   "country": "International",
+   "country": "United States",
    "kw_score": 69,
    "matched": [
     "bioinformatic",
@@ -4018,7 +4100,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "6cf25b470025",
@@ -4358,7 +4440,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ed4bc803b026",
@@ -5294,6 +5376,33 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "bd405ea473e6",
+   "title": "17 Dec 2026 Adv. 32/2026:Project Associate - I Applications are invited from suitable candidates (Indian Citizens) for one position of Project Associate –I in the ANRF funded project entitled",
+   "url": "https://www.rgcb.res.in/adv-2026-32",
+   "context": "17 Dec 2026 Adv. 32/2026:Project Associate - I Applications are invited from suitable candidates (Indian Citizens) for one position of Project Associate –I in the ANRF funded project entitled Last Date: 31-12-2026 Dr. Moumita Srivastava Apply Now",
+   "source_id": "rgcb",
+   "source_name": "BRIC-RGCB Thiruvananthapuram",
+   "published": null,
+   "deadline": "2026-12-31",
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 29,
+   "matched": [
+    "omics"
+   ],
+   "check_advt": false,
+   "score": 29,
+   "details": "Alumni Scientist Directory BRIC BRIC-RGCB Event Calendar RGCB Mail Search Temporary Position Available Adv. 32/2026 | 17.12.2026 Applications are invited from suitable candidates (Indian Citizens) for one position of Project Associate –I in the ANRF funded project entitled, “Unraveling the Mechanism of blue light mediated endoplasmic reticulum stress responses in plants\" of Dr. Moumita Srivastava , Scientist –C, at Rajiv Gandhi Centre for Biotech … 1375349 This website belongs to BRIC - RGCB Department of Biotechnology, Government of India. … Advertisement for Technical positions LABORATORY TECHNOLOGIST INTERN Project Research Scientist-II (Non-Medical) Research Associate - I Project Associate –II Project Associate –I Project Assistant 2nd National Symposium on Mass Spectrometry-Based Omics in Disease Biology (NSMS 2027) PhD Admission - January 2027 ▶ ❚❚",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "89d34b424845",
@@ -6675,6 +6784,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "be15544c98ea",
+   "title": "Research Fellow - Immunology and Immunotherapy",
+   "url": "https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy",
+   "context": "Research Fellow - Immunology and Immunotherapy University of Birmingham Location: Birmingham Salary: £39,560 to £46,970 with potential progression once in post to £52,788 Date Placed: 17 Dec Closes 03 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-03",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 60,
+   "matched": [
+    "bioinformatic",
+    "immunology"
+   ],
+   "check_advt": false,
+   "score": 60,
+   "details": "Skip to main content Back to search results Research Fellow - Immunology and Immunotherapy University of Birmingham Location: Birmingham Salary: £39,560 to £46,970 with potential progression once in post to £52,788 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 3rd January 2027 Job Ref: 108502 We are seeking a motivated researcher to join our Diabetes Research Group, contributing to innovative translatio … The role will focus on regulatory T cell (Treg) immunology, combining advanced flow cytometry, functional assays and bioinformatic analysis to improve understanding of immune regulation. … Collect, analyse and interpret experimental data using established and novel bioinformatic approaches. … Present and disseminate findings through academic journals, seminars, conferences and posters. … Experience developing and implementing bioinformatic analysis pipelines, including tools such as R.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "a7222a8f6fdc",
@@ -8329,7 +8466,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "704e296719ab",
@@ -8904,6 +9041,29 @@
    "new": false
   },
   {
+   "id": "c8f6ddf6edb2",
+   "title": "JOB HIGHLIGHTS",
+   "url": "https://employmentnews.gov.in/backend/members",
+   "context": "Last date: 07 Jan 2027 | Posts: 28 | Junior Engineer (Civil & Mechanical) | Andaman Lakshadweep Harbour Works, Ministry of Ports, Shipping & Waterways",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": "2027-01-07",
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "a08d082e306c",
    "title": "Post-doctoral Fellow in the Department of Microbiology, School of Clinical Medicine",
    "url": "https://www.timeshighereducation.com/unijobs/listing/418304/post-doctoral-fellow-in-the-department-of-microbiology-school-of-clinical-medicine/?LinkSource=PremiumListing",
@@ -8958,7 +9118,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "24544471feab",
@@ -10065,6 +10225,31 @@
    "new": false
   },
   {
+   "id": "36c68cce6ffa",
+   "title": "Doctoral Fellowship in Public Health (FR & ENG) – REMOCOSAN Project (M/F/X)",
+   "url": "https://euraxess.ec.europa.eu/jobs/488376",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-10",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 35,
+   "matched": [],
+   "check_advt": false,
+   "score": 35,
+   "details": "17 Dec 2026 Job Information Organisation/Company University of Liege Department Public health department Research Field Medical sciences Researcher Profile First Stage Researcher (R1) Positions Master Positions Application Deadline 10 Jan 2027 - 23:59 (Europe/Brussels) Country Belgium Type of Contract Temporary Job Status Full-time Offer Starting Date 1 Feb 2027 Is the job funded through the EU Research Framework Programme? Interreg Is the Job re",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "d92aacf70b1c",
    "title": "Data Analyst in Bioinformatics and Ecology (f/m/x) (Parental Leave Replacement) Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin",
    "url": "https://www.leibniz-gemeinschaft.de/en/careers/jobs/detail/job/show/Job/data-analyst-in-bioinformatics-and-ecology-fmx-parental-leave-replacement",
@@ -10272,6 +10457,36 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "086f4c61505f",
+   "title": "Senior Bioinformatics Research Software Engineer",
+   "url": "https://www.jobs.ac.uk/job/DTZ830/senior-bioinformatics-research-software-engineer",
+   "context": "Senior Bioinformatics Research Software Engineer Centre for Human Genetics University of Oxford Location: Oxford Salary: £50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8) Date Placed: 17 Dec Closes 11 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-11",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 89,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "human genetics",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 89,
+   "details": "Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: Oxford Salary: £50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 11th January 2027 Job Ref: 190527 Location: Building for Gen … Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: … Building for Genomic Medicine, Roosevelt Drive, Oxford, OX3 7BN We are seeking a highly motivated Senior Bioinformatics Research Software Engineer to join the Oxford-GSK Institute of Molecular & Computational Medicine (IMCM), a flagship partnership combining expertise from the University of Oxford and GSK. … You will contribute to multidisciplinary research using genetics, genomics, multi-omics, imaging and computational approaches to better understand disease, with current projects focus",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "977d6dd3d449",
@@ -10887,6 +11102,34 @@
    "new": false
   },
   {
+   "id": "89280e0e6834",
+   "title": "Research Associate - Human NK Cell Development and Disease (Fixed Term)",
+   "url": "https://www.jobs.ac.uk/job/DTZ889/research-associate-human-nk-cell-development-and-disease-fixed-term",
+   "context": "Research Associate - Human NK Cell Development and Disease (Fixed Term) Department of Medicine University of Cambridge Location: Cambridge Salary: £38,448 to £46,970 Date Placed: 17 Dec Closes 13 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-13",
+   "category": "postdoc",
+   "contract": true,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "Skip to main content Back to search results Research Associate - Human NK Cell Development and Disease (Fixed Term) University of Cambridge - Department of Medicine Location: Cambridge Salary: £38,448 to £46,970 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 13th January 2027 Job Ref: RC52087 Natural killer (NK) cells are central to anti-viral immunity and tumour surveillance, yet the genes that build an … Prepare samples for single-cell multi-omic assays, including Perturb-seq. … Work collaboratively with the Research Associate (Bioinformatics) to analyse the data, ensuring all metadata required for analysis is captured. … You will work alongside a Research Assistant and a Research Associate (Bioinformatics), and closely with our collaborators including Prof Matthew Cook (CITIID), Prof Sarah Teichmann and Prof Adam Wilkinson (Cambridge Stem Cell Institute), and Dr Gosia Trynka (Wellcome Sanger Institute and Open Targets). … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "e99709197066",
    "title": "Four-Year MRC Centre of Research Excellence PhD Fellowship in Human Neural Development, UK",
    "url": "https://researchersjob.com/research-excellence-phd-fellowship/",
@@ -11081,7 +11324,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f89d005daa78",
@@ -11484,7 +11727,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "83425c98edb5",
@@ -11564,6 +11807,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "85197c4b04c3",
+   "title": "2026-M Postdoctoral Scholar",
+   "url": "https://euraxess.ec.europa.eu/jobs/488353",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-15",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 20,
+   "matched": [],
+   "check_advt": false,
+   "score": 20,
+   "details": "17 Dec 2026 Job Information Organisation/Company CENTRO DE ESTUDIOS MONETARIOS Y FINANCIEROS (CEMFI) Research Field Economics Researcher Profile First Stage Researcher (R1) Positions Postdoc Positions Application Deadline 15 Jan 2027 - 12:00 (Europe/Madrid) Country Spain Type of Contract Temporary Job Status Full-time Offer Starting Date 17 Dec 2026 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the … 17 Dec 2026 Job Information Organisation/Company CENTRO DE ESTUDIOS MONETARIOS Y FINANCIEROS (CEMFI) Research Field Economics Researcher Profile First Stage Researcher (R1) Positions Postdoc Positions Application Deadline 15 Jan 2027 - 12:00 (Europe/Madrid) Country Spain Type of Contract Temporary Job Status Full-time Offer Starting Date 17 Dec 2026 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description CEMFI is inviting applications for up to two one-year Postdoctoral Research positions aimed at candidates who h",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "88de91e2dfcd",
@@ -11940,7 +12208,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7a8208a15ab4",
@@ -12867,7 +13135,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "809ab4b713aa",
@@ -13050,7 +13318,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "6b1030cf0553",
@@ -13242,6 +13510,34 @@
    "new": false
   },
   {
+   "id": "978a5ad29164",
+   "title": "Postdoctoral Fellow (f/m/d) Institute of Clinical Chemistry",
+   "url": "https://euraxess.ec.europa.eu/jobs/488375",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 73,
+   "matched": [
+    "bioinformatic",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 73,
+   "details": "17 Dec 2026 Job Information Organisation/Company Universitätsklinikum Heidelberg – UK Mannheim GmbH Research Field Biological sciences Researcher Profile First Stage Researcher (R1) Positions Postdoc Positions Application Deadline 31 Jan 2027 - 23:59 (Africa/Abidjan) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staf … Research in the field of cardio-oncology to explore how cancer alters blood vessels in the heart and how this relates to cardiac metabolism and function Application of state-of-the-art cell biology, molecular biology, and genetic methods Multi-OMICs and bioinformatic analysis Your profile:",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "3c0f3cb330a9",
    "title": "Post-Doctoral Fellowship in Bioinformatics Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo (FMVZ-USP) · Brazil ·",
    "url": "https://www.openpostdoc.org/position/a8ef79cf-1ce4-43af-8edd-69e608b6a365",
@@ -13289,7 +13585,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e21e73c917d9",
@@ -13550,7 +13846,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "50fbfaf6f9b0",
@@ -13899,6 +14195,33 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "ceeb916edb5d",
+   "title": "Research Scientist: Organic Chemistry & High-Throughput Dye Development | Deep Tech Spin-off",
+   "url": "https://euraxess.ec.europa.eu/jobs/488352",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-01",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 50,
+   "matched": [
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "17 Dec 2026 Job Information Organisation/Company University of Tübignen Department Systems Biology of Microbial Communities Research Field Chemistry » Organic chemistry Researcher Profile First Stage Researcher (R1) Positions PhD Positions Application Deadline 1 Feb 2027 - 23:59 (Europe/Berlin) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Other EU programme Is the J … 17 Dec 2026 Job Information Organisation/Company University of Tübignen Department Systems Biology of Microbial Communities Research Field Chemistry » Organic chemistry Researcher Profile First Stage Researcher (R1) Positions PhD Positions Application Deadline 1 Feb 2027 - 23:59 (Europe/Berlin) Country Germany Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Other EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Join our core team:",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "aa18d2b7fc5a",
@@ -14321,6 +14644,29 @@
    "new": false
   },
   {
+   "id": "3fba7b5616e3",
+   "title": "PhD Studentship: Nigel Groome Studentship: Epigenetics, gene regulation and disease: how HDAC complexes control gene activity",
+   "url": "https://www.jobs.ac.uk/job/DUA022/phd-studentship-nigel-groome-studentship-epigenetics-gene-regulation-and-disease-how-hdac-complexes-control-gene-activity",
+   "context": "PhD Studentship: Nigel Groome Studentship: Epigenetics, gene regulation and disease: how HDAC complexes control gene activity Faculty of Health, Science and Technology - School of Biological and Medical Sciences Oxford Brookes University Location: Oxford Salary: £21,805 Date Placed: 17 Dec Closes 05 Feb Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-02-05",
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "52d848afdce6",
    "title": "Research Fellow (Bioinformatics) National University of Singapore · Singapore ·",
    "url": "https://www.openpostdoc.org/position/64c571b2-ed5e-478a-9a23-f2cd982b494f",
@@ -14447,7 +14793,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "cd74d59f7844",
@@ -14949,7 +15295,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "3737fbad7573",
@@ -15320,6 +15666,31 @@
    "new": false
   },
   {
+   "id": "7bc20f0d18cc",
+   "title": "Postdoctoral Researcher in Development and Management of Translational Medical AI 100%, Zurich, fixed-term 17.12.2026 | SCAI Lab",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VbdXc6kUdnZkhNoHwb",
+   "context": "",
+   "source_id": "ethz",
+   "source_name": "ETH Zurich",
+   "published": null,
+   "deadline": "2027-03-01",
+   "category": "postdoc",
+   "contract": true,
+   "region": "abroad",
+   "country": "Switzerland",
+   "kw_score": 22,
+   "matched": [],
+   "check_advt": false,
+   "score": 22,
+   "details": "chevron_left Übersicht Postdoctoral Researcher in Development and Management of Translational Medical AI 100%, Zurich, fixed-term print Drucken The Spinal Cord Injury and Artificial Intelligence Lab ( SCAI Lab ) at ETH Zurich, based at Swiss Paraplegic Research in Nottwil, develops wearable sensing, machine learning and patient digital twins to improve the lives of people with spinal cord injury and other chronic conditions. Working alongside the … Working alongside the Swiss Paraplegic Centre, one of Europe's leading rehabilitation clinics, the lab connects engineering, data science and clinical practice, from sensor development to clinical validation.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "e4c2c6ea05c9",
    "title": "Indiana University Luddy School Graduate Admissions and Scholarships 2027, USA",
    "url": "https://researchersjob.com/indiana-university-luddy-school-graduate/",
@@ -15614,7 +15985,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1b3c4c11a36c",
@@ -18697,7 +19068,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "727572caebac",
@@ -19874,7 +20245,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c63093a97d23",
@@ -20874,6 +21245,35 @@
    "new": false
   },
   {
+   "id": "596c4d4494a9",
+   "title": "Assistant Researcher in Neurodegenerative Disease (PA2026/3691)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1001512/type:job/where:4/apply:1",
+   "context": "Title: Assistant Researcher in Neurodegenerative Disease (PA2026/3691) Dept. Clinical Sciences, Malmö, Faculty of Medicine Date published: 17 Dec 2026 | Last application date: Last application date: 1 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "details": "Assistant Researcher in Neurodegenerative Disease Login and apply Lund University, Faculty of Medicine, Dept. Clinical Sciences, Malmö Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcome … We analyze large datasets collected from patients and cognitively unimpaired volunteers, who undergo extensive testing with neuroimaging, biomarker measurements and neuropsychological testing. … The position will relate to combining AI with proteomics data for the purposes of improving diagnosis and monitoring of neurodegenerative diseases across multiple platforms. … presenting data and findings at internal and external research meetings; … in engineering, machine learning, bioinformatics, neuroscience, physics, mathematics, statistics, quantitative biology, or a related discipline.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "958d8b6b304a",
    "title": "Postdoctoral researcher in liver disease epidemiology and biostatistics",
    "url": "https://ki.varbi.com/en/what:job/jobID:967378/type:job/where:4/apply:1",
@@ -21096,6 +21496,37 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "c7d12b9297d2",
+   "title": "Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1003176/type:job/where:4/apply:1",
+   "context": "Title: Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732) Department of Laboratory Medicine, Faculty of Medicine Date published: 16 Dec 2026 | Last application date: Last application date: 31 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 65,
+   "matched": [
+    "bioinformatic",
+    "biostatistic",
+    "immunology",
+    "single-cell",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "Postdoctoral position in viral immunology at Lund University Virus Centre Login and apply Lund University, Department of Laboratory Medicine Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University w … Advanced methodologies, including state-of-the-art single-cell technologies, are employed to gain understanding of virus-host interactions that influence pathogenesis. … In the immunological characterization advanced high-parameter flow cytometry, transcriptomic, and proteomic platforms will be used. … The generated data will be analyzed with the help of bioinformatics and biostatistics, compiled and summarized in reports and manuscripts that are submitted to scientific journals for review and publication. … During the employment period, active participation in group meetings and project presentations is also expected, including own presen",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8cd1729bba20",
@@ -25009,7 +25440,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "6fb428b5b814",
@@ -25034,7 +25465,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "2d47ded52ec0",
@@ -25059,7 +25490,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e6f933e167e1",
@@ -25084,7 +25515,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d5d50527fe6b",
@@ -25109,7 +25540,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "add49818f5bd",
@@ -25134,7 +25565,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "97d13cbe0ed4",
@@ -25159,7 +25590,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0819ca2e6ff9",
@@ -25184,7 +25615,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c80a00b1cfb4",
@@ -25209,7 +25640,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "af2133a9a2dd",
@@ -28434,7 +28865,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "55f21383f842",
@@ -28627,6 +29058,33 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "a1ca6da31543",
+   "title": "Senior Data Scientist 100%, Zurich, fixed-term 17.12.2026 | Swiss Data Science Center (SDSC)",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_RzJ8H7RxiYvvsUyHFa",
+   "context": "",
+   "source_id": "ethz",
+   "source_name": "ETH Zurich",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": true,
+   "region": "abroad",
+   "country": "Switzerland",
+   "kw_score": 24,
+   "matched": [
+    "data science"
+   ],
+   "check_advt": false,
+   "score": 24,
+   "details": "chevron_left Übersicht Senior Data Scientist 100%, Zurich, fixed-term print Drucken The Swiss Data Science Center (SDSC) is a national research infrastructure in data science and artificial intelligence (AI) within the ETH domain, with EPFL and ETH Zurich as founding partners. Its mandate is to support academic labs, hospitals, industry and public sector stakeholders, including cantonal and federal administrations, through their entire data scien",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "568cc06fc961",
@@ -30276,6 +30734,33 @@
    "new": false
   },
   {
+   "id": "feb600ae3d9a",
+   "title": "Ensembl Microbes Bioinformatician",
+   "url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Hinxton-Cambridgeshire/Bioinformatician_JR4343",
+   "context": "Ensembl Microbes Bioinformatician locations Hinxton, Cambridgeshire posted on Posted Today JR4343",
+   "source_id": "embl",
+   "source_name": "EMBL (incl. EMBL-EBI)",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 15,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 15,
+   "details_checked": true,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": false,
+   "details": null
+  },
+  {
    "id": "d68616b5a6cb",
    "title": "Postdoctoral Position in Soccer Analytics 100%, Zurich, fixed-term 07.09.2026 | Social Networks Lab",
    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_9ztFwJ2Wmodh4TFajr",
@@ -30427,9 +30912,9 @@
   },
   {
    "id": "79b09982534b",
-   "title": "New in Campus Prof. Siddhesh Kamat elected as Fellow of Royal Society of Biology Posted on Jan 09, 2026",
+   "title": "Prof. Siddhesh Kamat elected as Fellow of Royal Society of Biology",
    "url": "https://www.iiserpune.ac.in/news/post/prof-siddhesh-kamat-elected-as-fellow-of-royal-society-of-biology/1672",
-   "context": "New in Campus Prof. Siddhesh Kamat elected as Fellow of Royal Society of Biology Posted on Jan 09, 2026",
+   "context": "Prof. Siddhesh Kamat elected as Fellow of Royal Society of Biology New in Campus Prof. Siddhesh Kamat elected as Fellow of Royal Society of Biology Posted on Jan 09, 2026",
    "source_id": "iiser-pune",
    "source_name": "IISER Pune",
    "published": null,
@@ -31386,6 +31871,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "fd515a20010a",
+   "title": "Academic & Research",
+   "url": "https://www.sctimst.ac.in/academic-research/",
+   "context": "Academic & Research Academic & Research SCTIMST offers post-doctoral courses in Cardiology, Cardiovascular and thoracic surgery, Neurology, Neurosurgery, Cardiac and neuro anesthesia (read more about Academic & Research ).",
+   "source_id": "sctimst",
+   "source_name": "SCTIMST Thiruvananthapuram",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 14,
+   "matched": [],
+   "check_advt": false,
+   "score": 14,
+   "details": "Academics SCTIMST offers post-doctoral courses in Cardiology, Cardiovascular and thoracic surgery, Neurology, Neurosurgery, Cardiac and neuro anesthesia, Cardiovascular imaging and interventional radiology, interventional neuro-radiology, doctoral program in Transfusion medicine, PhD in Biomaterials Science & Technology, Bioengineering, Chemical and Physical Sciences, Life Sciences, Medical Sciences and Health Sciences and M.Tech in Clinical Engi",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "adae4f2093af",
@@ -33471,7 +33981,7 @@
    "id": "9801a03088f0",
    "title": "New in Campus",
    "url": "https://www.iiserpune.ac.in/news?category=new-in-campus",
-   "context": "New in Campus Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru Posted on Jan 06, 2026",
+   "context": "Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru New in Campus Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru Posted on Jan 06, 2026",
    "source_id": "iiser-pune",
    "source_name": "IISER Pune",
    "published": null,
@@ -33494,9 +34004,9 @@
   },
   {
    "id": "5739b62c288b",
-   "title": "New in Campus Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru Posted on Jan 06, 2026",
+   "title": "Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru",
    "url": "https://www.iiserpune.ac.in/news/post/two-faculty-members-elected-as-fellows-of-the-indian-academy-of-sciences-iasc-bengaluru/1671",
-   "context": "New in Campus Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru Posted on Jan 06, 2026",
+   "context": "Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru New in Campus Two faculty members elected as Fellows of the Indian Academy of Sciences (IASc), Bengaluru Posted on Jan 06, 2026",
    "source_id": "iiser-pune",
    "source_name": "IISER Pune",
    "published": null,
@@ -35567,7 +36077,7 @@
    "id": "3340980b8798",
    "title": "Final Waiting list of Faculty Members entitled for allotment of all Types of Accommodation at AIIMS, New for the year-2026 - reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24965",
-   "context": "S. No.: 58 | Notice Category: Miscellaneous | Notice Title: Final Waiting list of Faculty Members entitled for allotment of all Types of Accommodation at AIIMS, New for the year-2026 - reg. | Notice Date: 24-10-2026",
+   "context": "S. No.: 60 | Notice Category: Miscellaneous | Notice Title: Final Waiting list of Faculty Members entitled for allotment of all Types of Accommodation at AIIMS, New for the year-2026 - reg. | Notice Date: 24-10-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35592,7 +36102,7 @@
    "id": "cab094c5f945",
    "title": "Revise Collegiums in the various Department/Centers after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24880",
-   "context": "S. No.: 63 | Notice Category: Appointments / Working Arrangements | Notice Title: Revise Collegiums in the various Department/Centers after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi | Notice Date: 14-10-2026",
+   "context": "S. No.: 65 | Notice Category: Appointments / Working Arrangements | Notice Title: Revise Collegiums in the various Department/Centers after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi | Notice Date: 14-10-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35617,7 +36127,7 @@
    "id": "52f6f476ff78",
    "title": "Appointment to the post of Asstt. Professor of various diciplines on regular basis at the AIIMS, New Delhi (Aginst Adv. No.- AIIMS/New Delhi/Fac.Rect/2025/1)",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24721",
-   "context": "S. No.: 84 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment to the post of Asstt. Professor of various diciplines on regular basis at the AIIMS, New Delhi (Aginst Adv. No.- AIIMS/New Delhi/Fac.Rect/2025/1) | Notice Date: 21-09-2026",
+   "context": "S. No.: 86 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment to the post of Asstt. Professor of various diciplines on regular basis at the AIIMS, New Delhi (Aginst Adv. No.- AIIMS/New Delhi/Fac.Rect/2025/1) | Notice Date: 21-09-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35642,7 +36152,7 @@
    "id": "173fc2a1ea9c",
    "title": "Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24543",
-   "context": "S. No.: 115 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi | Notice Date: 02-09-2026",
+   "context": "S. No.: 117 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi | Notice Date: 02-09-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35667,7 +36177,7 @@
    "id": "d7c8f4733d4d",
    "title": "Change in the nomenclature with existing recruitment rules for the post of Asstt.Professor of Surgery ( Emergency Medicine) & Orthopaedics ( Emergency Medicine) to that of Asstt.Professor of Emergency Medicine at AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24205",
-   "context": "S. No.: 169 | Notice Category: Miscellaneous | Notice Title: Change in the nomenclature with existing recruitment rules for the post of Asstt.Professor of Surgery ( Emergency Medicine) & Orthopaedics ( Emergency Medicine) to that of Asstt.Professor of Emergency Medicine at AIIMS, New Delhi | Notice Date: 20-07-2026",
+   "context": "S. No.: 171 | Notice Category: Miscellaneous | Notice Title: Change in the nomenclature with existing recruitment rules for the post of Asstt.Professor of Surgery ( Emergency Medicine) & Orthopaedics ( Emergency Medicine) to that of Asstt.Professor of Emergency Medicine at AIIMS, New Delhi | Notice Date: 20-07-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35692,7 +36202,7 @@
    "id": "95853da90104",
    "title": "Standing Selection Committee meetings for faculty interviews to be held in weekly manner for faculty posts of AIIMS, New Delhi & AIIMS-CAPFIMS, Maidangarhi, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23780",
-   "context": "S. No.: 231 | Notice Category: Miscellaneous | Notice Title: Standing Selection Committee meetings for faculty interviews to be held in weekly manner for faculty posts of AIIMS, New Delhi & AIIMS-CAPFIMS, Maidangarhi, New Delhi | Notice Date: 25-05-2026",
+   "context": "S. No.: 233 | Notice Category: Miscellaneous | Notice Title: Standing Selection Committee meetings for faculty interviews to be held in weekly manner for faculty posts of AIIMS, New Delhi & AIIMS-CAPFIMS, Maidangarhi, New Delhi | Notice Date: 25-05-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35717,7 +36227,7 @@
    "id": "887bf226d1ee",
    "title": "Grant of Summer Vacation 2026 to the Faculty Staff",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23647",
-   "context": "S. No.: 252 | Notice Category: Vacations & Holidays | Notice Title: Grant of Summer Vacation 2026 to the Faculty Staff | Notice Date: 11-05-2026",
+   "context": "S. No.: 254 | Notice Category: Vacations & Holidays | Notice Title: Grant of Summer Vacation 2026 to the Faculty Staff | Notice Date: 11-05-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35742,7 +36252,7 @@
    "id": "12ba5369a148",
    "title": "Reservation Roster for Non Faculty",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23627",
-   "context": "S. No.: 260 | Notice Category: Miscellaneous | Notice Title: Reservation Roster for Non Faculty | Notice Date: 08-05-2026",
+   "context": "S. No.: 262 | Notice Category: Miscellaneous | Notice Title: Reservation Roster for Non Faculty | Notice Date: 08-05-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35767,7 +36277,7 @@
    "id": "2ad76c8d758f",
    "title": "Revise Collegiums in the various Department/Centres after the retirement/VRS/promoted of the faculty members at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23612",
-   "context": "S. No.: 262 | Notice Category: Appointments / Working Arrangements | Notice Title: Revise Collegiums in the various Department/Centres after the retirement/VRS/promoted of the faculty members at the AIIMS, New Delhi | Notice Date: 07-05-2026",
+   "context": "S. No.: 264 | Notice Category: Appointments / Working Arrangements | Notice Title: Revise Collegiums in the various Department/Centres after the retirement/VRS/promoted of the faculty members at the AIIMS, New Delhi | Notice Date: 07-05-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35792,7 +36302,7 @@
    "id": "96f98e16fa53",
    "title": "Draft List of Faculty - Departmentswise as on 01.03.2026",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23508",
-   "context": "S. No.: 278 | Notice Category: Miscellaneous | Notice Title: Draft List of Faculty - Departmentswise as on 01.03.2026 | Notice Date: 20-04-2026",
+   "context": "S. No.: 280 | Notice Category: Miscellaneous | Notice Title: Draft List of Faculty - Departmentswise as on 01.03.2026 | Notice Date: 20-04-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35817,7 +36327,7 @@
    "id": "a866038b42f1",
    "title": "संकाय आवास हेतु ईएसी की विनिर्देशन उपसमितित के गठन संबंधी/Constitution of Specifications subcommittee fo the EAC for Faculty Residential Accommodation",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23322",
-   "context": "S. No.: 302 | Notice Category: Miscellaneous | Notice Title: संकाय आवास हेतु ईएसी की विनिर्देशन उपसमितित के गठन संबंधी/Constitution of Specifications subcommittee fo the EAC for Faculty Residential Accommodation | Notice Date: 25-03-2026",
+   "context": "S. No.: 304 | Notice Category: Miscellaneous | Notice Title: संकाय आवास हेतु ईएसी की विनिर्देशन उपसमितित के गठन संबंधी/Constitution of Specifications subcommittee fo the EAC for Faculty Residential Accommodation | Notice Date: 25-03-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35842,7 +36352,7 @@
    "id": "6ccc3a6d21b0",
    "title": "Revise Collegiums in the various Department/Centres after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23219",
-   "context": "S. No.: 318 | Notice Category: Miscellaneous | Notice Title: Revise Collegiums in the various Department/Centres after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi | Notice Date: 11-03-2026",
+   "context": "S. No.: 320 | Notice Category: Miscellaneous | Notice Title: Revise Collegiums in the various Department/Centres after the retirement/VRS/Promoted/assignment etc. of the faculty members at the AIIMS, New Delhi | Notice Date: 11-03-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35867,7 +36377,7 @@
    "id": "449db5b11535",
    "title": "Promotion to the grade of Additional Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23089",
-   "context": "S. No.: 327 | Notice Category: Promotions | Notice Title: Promotion to the grade of Additional Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
+   "context": "S. No.: 329 | Notice Category: Promotions | Notice Title: Promotion to the grade of Additional Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35892,7 +36402,7 @@
    "id": "40a2a86b04f2",
    "title": "Promotion to the grade of Additional Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23088",
-   "context": "S. No.: 328 | Notice Category: Promotions | Notice Title: Promotion to the grade of Additional Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
+   "context": "S. No.: 330 | Notice Category: Promotions | Notice Title: Promotion to the grade of Additional Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35917,7 +36427,7 @@
    "id": "9891e2b7d377",
    "title": "Promotion to the grade of Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23087",
-   "context": "S. No.: 329 | Notice Category: Promotions | Notice Title: Promotion to the grade of Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
+   "context": "S. No.: 331 | Notice Category: Promotions | Notice Title: Promotion to the grade of Professor w.e.f. 01.07.2025 under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35942,7 +36452,7 @@
    "id": "0665a5bac913",
    "title": "Promotion to the grade of Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23086",
-   "context": "S. No.: 330 | Notice Category: Promotions | Notice Title: Promotion to the grade of Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
+   "context": "S. No.: 332 | Notice Category: Promotions | Notice Title: Promotion to the grade of Professor w.e.f. 01.07.2025 on Re-Assessment under Assessment Promotion Scheme ( APS) at the AIIMS, New Delhi | Notice Date: 21-02-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35967,7 +36477,7 @@
    "id": "81e0ed28d8ec",
    "title": "Draft Waiting list of Faculty/Employees entitled for Allotment of E-type quarter (E-53 to E-68)at Ansari Nagar (East),AIIMS, New Delhi- reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23053",
-   "context": "S. No.: 333 | Notice Category: Miscellaneous | Notice Title: Draft Waiting list of Faculty/Employees entitled for Allotment of E-type quarter (E-53 to E-68)at Ansari Nagar (East),AIIMS, New Delhi- reg. | Notice Date: 17-02-2026",
+   "context": "S. No.: 335 | Notice Category: Miscellaneous | Notice Title: Draft Waiting list of Faculty/Employees entitled for Allotment of E-type quarter (E-53 to E-68)at Ansari Nagar (East),AIIMS, New Delhi- reg. | Notice Date: 17-02-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -35992,7 +36502,7 @@
    "id": "4e0fd7b5cd64",
    "title": "Regarding the guidelines for Adjunct Faculty in AIIMS, New Delhi.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=22883",
-   "context": "S. No.: 357 | Notice Category: Miscellaneous | Notice Title: Regarding the guidelines for Adjunct Faculty in AIIMS, New Delhi. | Notice Date: 29-01-2026",
+   "context": "S. No.: 359 | Notice Category: Miscellaneous | Notice Title: Regarding the guidelines for Adjunct Faculty in AIIMS, New Delhi. | Notice Date: 29-01-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -38012,7 +38522,7 @@
    "id": "87a8c4970f38",
    "title": "AIIMS Faculty Entrepreneurship Policy.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=25126",
-   "context": "S. No.: 44 | Notice Category: Miscellaneous | Notice Title: AIIMS Faculty Entrepreneurship Policy. | Notice Date: 13-11-2026",
+   "context": "S. No.: 46 | Notice Category: Miscellaneous | Notice Title: AIIMS Faculty Entrepreneurship Policy. | Notice Date: 13-11-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -38806,7 +39316,7 @@
    "id": "6833c4ec2db7",
    "title": "Schedule of Winter Vacation for 2026 to the Faculty.-reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=25172",
-   "context": "S. No.: 39 | Notice Category: Vacations & Holidays | Notice Title: Schedule of Winter Vacation for 2026 to the Faculty.-reg. | Notice Date: 19-11-2026",
+   "context": "S. No.: 41 | Notice Category: Vacations & Holidays | Notice Title: Schedule of Winter Vacation for 2026 to the Faculty.-reg. | Notice Date: 19-11-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -44883,7 +45393,7 @@
    "id": "35a0ca784274",
    "title": "Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=25395",
-   "context": "S. No.: 8 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi | Notice Date: 12-12-2026",
+   "context": "S. No.: 10 | Notice Category: Appointments / Working Arrangements | Notice Title: Appointment tot he post of Asstt. Professor of various disciplines on regular basis at the AIIMS, New Delhi | Notice Date: 12-12-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -44908,7 +45418,7 @@
    "id": "70a0663d526e",
    "title": "Grant of Winter Vacation-2026 to faculty members on completion of Six months of continous service at AIIMS, New Delhi - reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=25390",
-   "context": "S. No.: 12 | Notice Category: Miscellaneous | Notice Title: Grant of Winter Vacation-2026 to faculty members on completion of Six months of continous service at AIIMS, New Delhi - reg. | Notice Date: 12-12-2026",
+   "context": "S. No.: 14 | Notice Category: Miscellaneous | Notice Title: Grant of Winter Vacation-2026 to faculty members on completion of Six months of continous service at AIIMS, New Delhi - reg. | Notice Date: 12-12-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -46102,7 +46612,7 @@
    "id": "e188d5d31612",
    "title": "Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
    "url": "https://jipmer.edu.in/announcement/recruitment-advertisement-posts-project-research-scientist-iii-project-research",
-   "context": "Jobs: Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nurse-II under the ICMR-Funded HUMANE Study – JIPMER, Puducherry.",
+   "context": "Announcement Jobs Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -46275,7 +46785,7 @@
   },
   {
    "id": "40e3386272b5",
-   "title": "Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the NPHCE Healthy Ageing Project – Department of Preventive and Social Medicine, JIPMER, Puducherry.",
+   "title": "Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER",
    "url": "https://jipmer.edu.in/announcement/jobs",
    "context": "Jobs: Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the NPHCE Healthy Ageing Project – Department of Preventive and Social Medicine, JIPMER, Puducherry.",
    "source_id": "jipmer",
@@ -46515,7 +47025,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "10f84c05ffb8",
@@ -46540,7 +47050,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "6c394a143f0b",
@@ -46565,7 +47075,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e295e228b3b8",
@@ -46590,7 +47100,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "c5107f2264e4",
@@ -46610,6 +47120,202 @@
    "check_advt": false,
    "score": 10,
    "details": "News & Notifications Walk-in-Interview for Guest Faculty – Re-advertisement – Department of Philosophy View Fullscreen Issuing Authority & Date Head of Department, Department of Philosophy Thursday, 17 December, 2026 Pondicherry University \nPublic Self Disclosure \n \n \nSr. N \no. Title Subtitle Links on Website \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n \nAbout HEI \nAbout Us- Overview: Link- https://www.pondiuni.edu.in/ \nAct and Statutes or MoA  … https://www.pondiuni.edu.in/publications/ \n \n \nNews, Recent Events & \nAchievements \nLink- https://www.pondiuni.edu.in/all-events-happening- \nin-pondicherry-university \nhttps://www.pondiuni.edu.in/all-notifications/#Circulars \n \nhttps://www.youtube.com/@educastpondicherryuniversi89 \n17 \n \nJob Openings \nLink- https://www.pondiuni.edu.in/all- \nnotifications/#Circulars \nhttps://recruitment.pondiuni.edu.in/ \nReservation Roster \n(wherever applicable) \nLink :",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "dfd69be8885f",
+   "title": "Postdoctoral position in partial differential equations (PA2026/3640)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1000343/type:job/where:4/apply:1",
+   "context": "Title: Postdoctoral position in partial differential equations (PA2026/3640) Centre for Mathematical Sciences, Faculty of Science Date published: 17 Dec 2026 | Last application date: Last application date: 12 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Postdoctoral position in partial differential equations Login and apply Lund University, Faculty of Science, Centre for Mathematical Sciences Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University  … actively participating in seminars and research collaborations, and presenting research findings.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "317938c525f5",
+   "title": "Senior lecturer in Occupational therapy (PA2026/1946)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:943433/type:job/where:4/apply:1",
+   "context": "Title: Senior lecturer in Occupational therapy (PA2026/1946) Faculty of Medicine Date published: 17 Dec 2026 | Last application date: Last application date: 28 Feb 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Senior lecturer in Occupational therapy Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regar … It is further demonstrated through documented experience and the ability to communicate research findings, as well as through contributions to the implementation of research findings in a clinical context and/or in the surrounding community.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "da4cff6c3769",
+   "title": "Max Planck Research Group Leader (W2) in Molecular Design (m/f/d)",
+   "url": "https://www.mpg.de/27160163/max-planck-research-group-leader-w2-in-molecular-design1",
+   "context": "Max Planck Research Group Leader (W2) in Molecular Design (m/f/d) December 17, 2026 Max Planck Institute for Polymer Research, Mainz",
+   "source_id": "mpg",
+   "source_name": "Max Planck Society job board",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Max Planck Research Group Leader (W2) in Molecular Design (m/f/d) Scientist Mainz Structural and Cell Biology Chemistry Solid State Research & Material Sciences Job Offer from December 17, 2026 The Max Planck Institute for Polymer Research (MPIP) invites applications for Max Planck Research Group Leaders (m/f/d) (W2 Federal Civil Service Remuneration Act - Bundesbesoldungsgesetz) in Molecular Design. We are looking for exceptional early-career sc … Max Planck Research Group Leader (W2) in Molecular Design (m/f/d) Scientist Mainz Structural and Cell Biology Chemistry Solid State Research & Material Sciences Job Offer from December 17, 2026 The Max Planck Institute for Polymer Research (MPIP) invites applications for Max Planck Research Group Leaders (m/f/d) (W2 Federal Civil Service Remuneration Act - Bundesbesoldungsgesetz) in Molecular Design. … Remuneration will be paid based on remuneration group W2 of the Federal Civil Service Remuneration Act (Bundesbesoldungsgesetz).",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "8b165ab24adb",
+   "title": "Recruitment Notice for the Post of Project Research Scientist-I (Medical) on Contract Basis under the AI-CAR Project",
+   "url": "https://jipmer.edu.in/announcement/recruitment-notice-post-project-research-scientist-i-medical-contract-basis-under-ai",
+   "context": "Announcement Jobs Recruitment Notice for the Post of Project Research Scientist-I (Medical) on Contract Basis under the AI-CAR Project",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": true,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Home ❯ Announcement ❯ Recruitment Notice for the Post of Project Research Scientist-I (Medical) on Contract Basis under the AI-CAR Project Recruitment Notice for the Post of Project Research Scientist-I (Medical) on Contract Basis under the AI-CAR Project Back Download (506.83 KB) Important Links Public / Other Tender Public Grievances JIPMER In News RTI Act Recruitment Rules Public Relations Office NIRF Important links Phone book Periodicals WHO … Please tick as applicable \n(Following organs can only be donated after brain stem death) \n          (Following tissues can also be donated after \nbrain stem death as well as cardiac death)  \n \nHeart  \nLungs \nKidneys \nLiver  \nPancreas  \n \nCorneas/Eye Balls \nSkin  \nBones \nHeart Valves  \nBlood Vessels  \n \nAny Other Organ (Pl.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "ce894ab3ee3c",
+   "title": "AMU Faculty Member Conferred Prestigious Prof. Abraham Thomas Visiting Professorship in Microsurgery",
+   "url": "https://www.amu.ac.in/news/2026/12/17/amu-faculty-member-conferred-prestigious-prof-abraham-thomas-visiting-professorship-in-microsurgery",
+   "context": "3 AMU Faculty Member Conferred Prestigious Prof. Abraham Thomas Visiting Professorship in Microsurgery Published on Dec 17, 2026",
+   "source_id": "amu",
+   "source_name": "Aligarh Muslim University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "0bd37a34a360",
+   "title": "'Some Eminent Indian Scientists'",
+   "url": "https://employmentnews.gov.in/article/XdrAWwNG5xwrXpKVmjCxmS30URoBXQ",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "86e764cbce53",
+   "title": "'Some Eminent Indian Scientists'",
+   "url": "https://employmentnews.gov.in/article/v72qfJ7j_6zCVsISzl45etildCv-Jw",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "3cb7f009979f",
+   "title": "Some Eminent Indian Scientists (Book Excerpt)",
+   "url": "https://employmentnews.gov.in/article/71dicTZqKl_46Q0iYU1wGW_077gZbw",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
    "details_checked": true,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
@@ -53292,7 +53998,7 @@
    "id": "530edce166c6",
    "title": "Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
    "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
-   "context": "11. Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
+   "context": "12. Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -59083,9 +59789,9 @@
   },
   {
    "id": "c031b9a65bdd",
-   "title": "15 Oct Advertisement for the various Non-Teaching posts (Advt. No. R&P/312/2025) : Result Notification for Sports Coach posted on Oct 15, 2026",
+   "title": "17 Dec Advertisement for the various Non-Teaching posts (Advt. No. R&P/312/2025) : Schedule of Stage 1 - Written Test for the music posts posted on Dec 17, 2026",
    "url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19011&cntnt01returnid=219",
-   "context": "15 Oct Advertisement for the various Non-Teaching posts (Advt. No. R&P/312/2025) : Result Notification for Sports Coach posted on Oct 15, 2026",
+   "context": "17 Dec Advertisement for the various Non-Teaching posts (Advt. No. R&P/312/2025) : Schedule of Stage 1 - Written Test for the music posts posted on Dec 17, 2026",
    "source_id": "du",
    "source_name": "University of Delhi",
    "published": null,
@@ -59333,7 +60039,7 @@
    "details": "\nCENTRAL UNIVERSITY OF TAMIL NADU\nKNOW OUR\nFACUL TY\nFACUL TY HANDBOOK 2023\n\nAbout this hAndbook...\nW\nelcome to this faculty \nhandbook of CUTN! It is \npresented as an accessible \nand resourceful document \nto KNOW OUR FACULTY! \nDesigned to be your indispensable companion, \nthis captivating guide will immerse you in the \nenigmatic realm of our esteemed faculty  \nmembers—the very backbone of our institution.\nWe post our gratitude to Prof. N. Gopalan, … Krishnan\nHon’ble Vice-Chancellor\nContents\nSchool of Social Sciences and Humanities  302-341\nDepartment of Economics    302-317\nDepartment of English Studies    318-333\nDepartment of Hindi     334-341\nDepartment of History     342-353\nDepartment of Social Work    354-363\nDepartment of Tamil     364-379\nSchool of  Technology     380-393\nDepartment of Materials science   380-393\nCENTRAL UNIVERSITY OF TAMIL NADU\nKNOW OUR\nFACUL TY\nFACUL TY HANDBOOK 2023\nPAGE\n001\nProf.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
    "new": false
@@ -61537,7 +62243,7 @@
    "id": "1c38c84357df",
    "title": "साक्षात्कार का कार्यक्रम विवरण/Reference Institute's advertisement No. AIIMS/New Delhi/Fac.Rect/2025/2 of AIIMS, New Delhi & advertisement no.21/2026 & 22/2026 of AIIMS-CAPFIMS- for Ist (26-10-26 to 30-10-26) & 2nd Phase (16-11-26 to 20-11-26) of interviews Sc",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24894",
-   "context": "S. No.: 61 | Notice Category: Recruitment/Interviews | Notice Title: साक्षात्कार का कार्यक्रम विवरण/Reference Institute's advertisement No. AIIMS/New Delhi/Fac.Rect/2025/2 of AIIMS, New Delhi & advertisement no.21/2026 & 22/2026 of AIIMS-CAPFIMS- for Ist (26-10-26 to 30-10-26) & 2nd Phase (16-11-26 to 20-11-26) of interviews Schedule | Notice Date: 15-10-2026",
+   "context": "S. No.: 63 | Notice Category: Recruitment/Interviews | Notice Title: साक्षात्कार का कार्यक्रम विवरण/Reference Institute's advertisement No. AIIMS/New Delhi/Fac.Rect/2025/2 of AIIMS, New Delhi & advertisement no.21/2026 & 22/2026 of AIIMS-CAPFIMS- for Ist (26-10-26 to 30-10-26) & 2nd Phase (16-11-26 to 20-11-26) of interviews Schedule | Notice Date: 15-10-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61560,7 +62266,7 @@
    "id": "608841a6e989",
    "title": "Alert regarding forged advertisement circulated in the name of Project Code N-2741-reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24556",
-   "context": "S. No.: 111 | Notice Category: Miscellaneous | Notice Title: Alert regarding forged advertisement circulated in the name of Project Code N-2741-reg. | Notice Date: 03-09-2026",
+   "context": "S. No.: 113 | Notice Category: Miscellaneous | Notice Title: Alert regarding forged advertisement circulated in the name of Project Code N-2741-reg. | Notice Date: 03-09-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61583,7 +62289,7 @@
    "id": "efc4d0068a17",
    "title": "Applicationa are invited for post ( Project Technical Support-II) in ICMR funded project on purely temporary basis (Place of work in PGIMER, Chandigarh)",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24475",
-   "context": "S. No.: 128 | Notice Category: Recruitment/Interviews | Notice Title: Applicationa are invited for post ( Project Technical Support-II) in ICMR funded project on purely temporary basis (Place of work in PGIMER, Chandigarh) | Notice Date: 24-08-2026",
+   "context": "S. No.: 130 | Notice Category: Recruitment/Interviews | Notice Title: Applicationa are invited for post ( Project Technical Support-II) in ICMR funded project on purely temporary basis (Place of work in PGIMER, Chandigarh) | Notice Date: 24-08-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61606,7 +62312,7 @@
    "id": "5853cea1ba8d",
    "title": "Filling up 01 vacant post of Prof. cum Principal & Prof. Cum Vice Principal in Rajkumari Amrit Kaur College of Nursing, Lajpat Nagar, New Delhi-24- reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24451",
-   "context": "S. No.: 131 | Notice Category: Recruitment/Interviews | Notice Title: Filling up 01 vacant post of Prof. cum Principal & Prof. Cum Vice Principal in Rajkumari Amrit Kaur College of Nursing, Lajpat Nagar, New Delhi-24- reg. | Notice Date: 20-08-2026",
+   "context": "S. No.: 133 | Notice Category: Recruitment/Interviews | Notice Title: Filling up 01 vacant post of Prof. cum Principal & Prof. Cum Vice Principal in Rajkumari Amrit Kaur College of Nursing, Lajpat Nagar, New Delhi-24- reg. | Notice Date: 20-08-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61629,7 +62335,7 @@
    "id": "66cad8e0650a",
    "title": "Unauthorized display/pasting of notices, advertisements and posters on Notice Boards & within the premises of AIIMS, New Delhi - reg.",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=24004",
-   "context": "S. No.: 198 | Notice Category: Miscellaneous | Notice Title: Unauthorized display/pasting of notices, advertisements and posters on Notice Boards & within the premises of AIIMS, New Delhi - reg. | Notice Date: 19-06-2026",
+   "context": "S. No.: 200 | Notice Category: Miscellaneous | Notice Title: Unauthorized display/pasting of notices, advertisements and posters on Notice Boards & within the premises of AIIMS, New Delhi - reg. | Notice Date: 19-06-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61652,7 +62358,7 @@
    "id": "54e1338e9ce0",
    "title": "Recruitment to Project Cell posts of AIIMS, Rewari -reg ( withdrawn for the post of Medical Superintendent)",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23852",
-   "context": "S. No.: 217 | Notice Category: Recruitment/Interviews | Notice Title: Recruitment to Project Cell posts of AIIMS, Rewari -reg ( withdrawn for the post of Medical Superintendent) | Notice Date: 02-06-2026",
+   "context": "S. No.: 219 | Notice Category: Recruitment/Interviews | Notice Title: Recruitment to Project Cell posts of AIIMS, Rewari -reg ( withdrawn for the post of Medical Superintendent) | Notice Date: 02-06-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61675,7 +62381,7 @@
    "id": "18b558271f2a",
    "title": "आईसीएमआर परियोजना में पद ( प्रोजेक्ट टेक्निकल सपोर्ट-II ) हेतु आवेदन आमंत्रित किए जाते है/Applications are invited on purely temporary basis post ( Project Technical Support-II)ICMR funded at Institute of Nueorsciences, Kolkata",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=23537",
-   "context": "S. No.: 272 | Notice Category: Recruitment/Interviews | Notice Title: आईसीएमआर परियोजना में पद ( प्रोजेक्ट टेक्निकल सपोर्ट-II ) हेतु आवेदन आमंत्रित किए जाते है/Applications are invited on purely temporary basis post ( Project Technical Support-II)ICMR funded at Institute of Nueorsciences, Kolkata | Notice Date: 25-04-2026",
+   "context": "S. No.: 274 | Notice Category: Recruitment/Interviews | Notice Title: आईसीएमआर परियोजना में पद ( प्रोजेक्ट टेक्निकल सपोर्ट-II ) हेतु आवेदन आमंत्रित किए जाते है/Applications are invited on purely temporary basis post ( Project Technical Support-II)ICMR funded at Institute of Nueorsciences, Kolkata | Notice Date: 25-04-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -61698,7 +62404,7 @@
    "id": "c3538d8d06c7",
    "title": "Reopening of Main Cafeteria after completion of repairing work",
    "url": "https://www.aiims.edu/index.php/en/notices/notices?id=22825",
-   "context": "S. No.: 367 | Notice Category: Miscellaneous | Notice Title: Reopening of Main Cafeteria after completion of repairing work | Notice Date: 22-01-2026",
+   "context": "S. No.: 369 | Notice Category: Miscellaneous | Notice Title: Reopening of Main Cafeteria after completion of repairing work | Notice Date: 22-01-2026",
    "source_id": "aiims-delhi",
    "source_name": "AIIMS New Delhi",
    "published": null,
@@ -63778,7 +64484,7 @@
    "id": "f21cbb59a4ef",
    "title": "Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6aec71ed3210f1793880557.pdf",
-   "context": "9. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
+   "context": "10. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -68949,9 +69655,9 @@
   },
   {
    "id": "8e69d6e2cf8c",
-   "title": "Recruitment for various posts under INDO-US TB Project in the Department of Preventive and Social Medicine, JIPMER",
+   "title": "Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER",
    "url": "https://jipmer.edu.in/announcement/recruitment-various-posts-under-indo-us-tb-project-department-preventive-and-social-9",
-   "context": "",
+   "context": "Announcement Jobs Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -68965,7 +69671,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
    "new": false
@@ -77489,7 +78195,7 @@
    "id": "41f29fc1ad47",
    "title": "12-12-2026 [Recruitment] ADVERTISEMENT FOR VARIOUS POSTS ON CONTRACTUAL BASIS FOR ONE YEAR IN VRDL-IRDL, AIIMS, RAIPUR, CHHATTISGARH, AS PER THE REVISED VRDL SCHEME GUIDELINES NOVEMBER 2026 Admin/VRDL/AIIMS.RPR/Recruit./2026/ 921",
    "url": "https://www.aiimsraipur.edu.in/user/vacancies-desc.php?descscr=952&desctype=Advrt",
-   "context": "11-12-2026 [Recruitment] List of eligible candidates against the ADVERTISEMENT FOR VARIOUS POSTS ON CONTRACTUAL BASIS FOR ONE YEAR IN VRDL-IRDL, AIIMS, RAIPUR, CHHATTISGARH, AS PER THE REVISED VRDL SCHEME GUIDELINES NOVEMBER 2026 Admin/VRDL/AIIMS.RPR/Recruit./2026/ 921 Dated: 01-12-2026. Link",
+   "context": "12-12-2026 [Recruitment] ADVERTISEMENT FOR VARIOUS POSTS ON CONTRACTUAL BASIS FOR ONE YEAR IN VRDL-IRDL, AIIMS, RAIPUR, CHHATTISGARH, AS PER THE REVISED VRDL SCHEME GUIDELINES NOVEMBER 2026 Admin/VRDL/AIIMS.RPR/Recruit./2026/ 921 Link",
    "source_id": "aiims-raipur",
    "source_name": "AIIMS Raipur",
    "published": null,
@@ -79302,9 +80008,9 @@
   },
   {
    "id": "29e1a9340ed8",
-   "title": "Advertisement and Application Form for the Post of Senior Project Assistant (01 Post) under the ICMR Project – Department of Preventive and Social Med...",
+   "title": "Advertisement and Application Form for the Post of Senior Project Assistant (01 Post) under the ICMR Project – Departmen...",
    "url": "https://jipmer.edu.in/announcement/advertisement-and-application-form-post-senior-project-assistant-01-post-under-icmr",
-   "context": "Jobs: Advertisement and Application Form for the Post of Senior Project Assistant (01 Post) under the ICMR Project – Department of Preventive and Social Medicine, JIPMER, Puducherry.",
+   "context": "",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -79350,7 +80056,7 @@
    "id": "125d43f5d668",
    "title": "AMU Civil Engineering Researchers Granted Patent for Eco-Friendly Cementitious Material from Sugarcane Waste",
    "url": "https://www.amu.ac.in/news/2026/12/16/amu-civil-engineering-researchers-granted-patent-for-eco-friendly-cementitious-material-from-sugarcane-waste",
-   "context": "2 AMU Civil Engineering Researchers Granted Patent for Eco-Friendly Cementitious Material from Sugarcane Waste Published on Dec 16, 2026",
+   "context": "10 AMU Civil Engineering Researchers Granted Patent for Eco-Friendly Cementitious Material from Sugarcane Waste Published on Dec 16, 2026",
    "source_id": "amu",
    "source_name": "Aligarh Muslim University",
    "published": null,
@@ -79624,7 +80330,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "02f98f4d1cf2",
@@ -79647,7 +80353,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "6f5718a13a03",
@@ -79670,7 +80376,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ea83be465879",
@@ -79693,7 +80399,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "aea56a1b7804",
@@ -79716,7 +80422,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5ba9f32eec6c",
@@ -79739,13 +80445,13 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "bfe85f019f5d",
-   "title": "Museums partially open Our museums are open much of the time between Christmas and New Year. We look forward to welcoming visitors during the holiday period. End-of-Year Opening Hours",
+   "title": "Museums Partially Open Our museums are open much of the time between Christmas and New Year. We look forward to welcoming visitors during the holiday period. End-of-Year Opening Hours",
    "url": "https://www.uzh.ch/en/explore/museums/holidays.html",
-   "context": "Museums partially open Our museums are open much of the time between Christmas and New Year. We look forward to welcoming visitors during the holiday period. End-of-Year Opening Hours",
+   "context": "Museums Partially Open Our museums are open much of the time between Christmas and New Year. We look forward to welcoming visitors during the holiday period. End-of-Year Opening Hours",
    "source_id": "uzh",
    "source_name": "University of Zurich",
    "published": null,
@@ -79762,7 +80468,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1af1823c3875",
@@ -79787,7 +80493,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7343c8589cf5",
@@ -79810,7 +80516,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1688db6c5143",
@@ -79833,7 +80539,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "3b46d13bd9f6",
@@ -79856,7 +80562,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "b74c18a4c476",
@@ -79879,7 +80585,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "b41ef6a72ae3",
@@ -79904,7 +80610,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "124aa47fc1e9",
@@ -79927,7 +80633,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "14d597fc359b",
@@ -79952,7 +80658,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "6176a9c1aaef",
@@ -79975,7 +80681,7 @@
    "last_seen": "2026-12-17",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "d4b85821aff8",
@@ -79990,6 +80696,332 @@
    "contract": false,
    "region": "abroad",
    "country": "Japan",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "de283cf6c139",
+   "title": "Two Doctoral Positions in Tropical Forest Ecology, Animal-Plant Interactions and Forest Restoration 100%, Zurich, fixed-term 17.12.2026 | Insitute for Integrative Biology",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_arYH1qpSQ4ZTGWNApb",
+   "context": "",
+   "source_id": "ethz",
+   "source_name": "ETH Zurich",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": true,
+   "region": "abroad",
+   "country": "Switzerland",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "95341fd83da9",
+   "title": "To upload advertisement for the position of Senior Research Fellow (Project) under the M/s Otsuka Chemical (India) Pvt. Ltd funded project of Dr. Rajesh Kumar Yadav",
+   "url": "https://www.nii.res.in/sites/default/files/announcement/events/Otsuka%20SRF%20%28December%202026%29_0.pdf",
+   "context": "",
+   "source_id": "nii",
+   "source_name": "BRIC-NII New Delhi",
+   "published": null,
+   "deadline": null,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "b556e3fb40d4",
+   "title": "Doctoral student in Electrical Engineering focusing towards post-quantum cryptography (PA2026/3448)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:994272/type:job/where:4/apply:1",
+   "context": "Title: Doctoral student in Electrical Engineering focusing towards post-quantum cryptography (PA2026/3448) Electrical and Information Technology, Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 8 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "3cff075537c4",
+   "title": "Doctoral student in Electrical Engineering focusing towards Electromagnetics (PA2026/3532)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:996578/type:job/where:4/apply:1",
+   "context": "Title: Doctoral student in Electrical Engineering focusing towards Electromagnetics (PA2026/3532) Electrical and Information Technology, Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 8 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "8e047d9bffd4",
+   "title": "Three Doctoral students in Mathematical Statistics (PA2026/3393)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:992452/type:job/where:4/apply:1",
+   "context": "Title: Three Doctoral students in Mathematical Statistics (PA2026/3393) Centre of Mathematical Sciences, Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 18 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [
+    "statistics"
+   ],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "4d824433452c",
+   "title": "Doctoral Positions (m/f/d) | Epigenetics, Biophysics and Metabolism",
+   "url": "https://www.mpg.de/27159257/doctoral-positions-imprs-epigenetics-biophysics-and-metabolism",
+   "context": "Doctoral Positions (m/f/d) | Epigenetics, Biophysics and Metabolism December 17, 2026 Max Planck Institute of Immunobiology and Epigenetics, Freiburg",
+   "source_id": "mpg",
+   "source_name": "Max Planck Society job board",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 0,
+   "matched": [
+    "biophysics"
+   ],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "4f08f189a9a5",
+   "title": "Notice regarding the final list of Provisionally Eligible/ Not Eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
+   "url": "https://drive.google.com/file/d/1fC1KReXSx23f9AtqaCK6E_muSEarrYn-/view?usp=sharing",
+   "context": "1. Notice regarding the final list of Provisionally Eligible/ Not Eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
+   "source_id": "iit-ism",
+   "source_name": "IIT (ISM) Dhanbad",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "f394fa5379c9",
+   "title": "Nutritional and chemical composition of chia seeds/leaves",
+   "url": "https://cftri.res.in/research-publications/2027/nutritional-and-chemical-composition-chia-seedsleaves",
+   "context": "Book chapter Nutritional and chemical composition of chia seeds/leaves Authors: Kasar C., Sreedhar R.V. Published in: Chia Seeds, 133-148 (2027) DOI: 10.1016/b978-0-443-24865-8.00002-5 – Nutritional and chemical composition of chia seeds/leaves",
+   "source_id": "cftri",
+   "source_name": "CSIR-CFTRI Mysuru",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "497fdb7c40d3",
+   "title": "DOI: 10.1016/b978-0-443-24865-8.00002-5 – Nutritional and chemical composition of chia seeds/leaves",
+   "url": "https://doi.org/10.1016/b978-0-443-24865-8.00002-5",
+   "context": "Book chapter Nutritional and chemical composition of chia seeds/leaves Authors: Kasar C., Sreedhar R.V. Published in: Chia Seeds, 133-148 (2027) DOI: 10.1016/b978-0-443-24865-8.00002-5 – Nutritional and chemical composition of chia seeds/leaves",
+   "source_id": "cftri",
+   "source_name": "CSIR-CFTRI Mysuru",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "530e62f337fb",
+   "title": "17-12-2026 [Recruitment] Important Notice regarding Document Verification of Nursing Officer Recruitment Common Eligibility Test (NORCET-11) allocated to AIIMS Raipur through NORCET-11 to for the post of Nursing Officer against AIIMS, New Delhi Advertisement r",
+   "url": "https://www.aiimsraipur.edu.in/user/vacancies-desc.php?descscr=910&desctype=Advrt",
+   "context": "17-12-2026 [Recruitment] Important Notice regarding Document Verification of Nursing Officer Recruitment Common Eligibility Test (NORCET-11) allocated to AIIMS Raipur through NORCET-11 to for the post of Nursing Officer against AIIMS, New Delhi Advertisement reference: Notice No.103/2026 Date: 24.07.2026 Link",
+   "source_id": "aiims-raipur",
+   "source_name": "AIIMS Raipur",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "5bf133ce20ca",
+   "title": "Recruitment for the Post of Project Nurse-II under the NECOL Project, Department of Neonatology",
+   "url": "https://jipmer.edu.in/announcement/recruitment-post-project-nurse-ii-under-necol-project-department-neonatology",
+   "context": "Announcement Jobs Recruitment for the Post of Project Nurse-II under the NECOL Project, Department of Neonatology",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "49612c2ab686",
+   "title": "Rural Tourism: Creating Jobs, Enterprise and Stronger Village Economies",
+   "url": "https://employmentnews.gov.in/article/_At1aw_zDNjRKotVnXt1LAboeQlGOw",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "5a8f65e36123",
+   "title": "Hiring of Professional Agency to enrich the editorial content of Employment News and for Career Guidance",
+   "url": "https://employmentnews.gov.in/article/lJOv-bvgFNJjPM6QPEMmGfjVy1aEqw",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "19c73dd7544f",
+   "title": "Vibrant Growth in Jobs in the country on account of healthy pace of economic activity, says Prime Minister Narendra Modi",
+   "url": "https://employmentnews.gov.in/article/E4Fl5Ak_kWipfoaPtD6YT6hP5jrcnA",
+   "context": "",
+   "source_id": "employmentnews",
+   "source_name": "Employment News (Govt of India)",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
    "kw_score": 0,
    "matched": [],
    "check_advt": false,
@@ -102213,9 +103245,9 @@
   },
   {
    "id": "0581409f8734",
-   "title": "10 Aug Advertisement No. R&P/317/2026 for the post of Associate Professor posted on Aug 10, 2026",
+   "title": "17 Dec Advertisement No. R&P/317/2026 for the post of Associate Professor - Screening Status (Department of English) posted on Dec 17, 2026",
    "url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=17468&cntnt01returnid=219",
-   "context": "10 Aug Advertisement No. R&P/317/2026 for the post of Associate Professor posted on Aug 10, 2026",
+   "context": "17 Dec Advertisement No. R&P/317/2026 for the post of Associate Professor - Screening Status (Department of English) posted on Dec 17, 2026",
    "source_id": "du",
    "source_name": "University of Delhi",
    "published": null,
@@ -107788,33 +108820,6 @@
    "new": false,
    "details": "Table of Contents Toggle Life Science Job at Sanofi Job Details Job Description Key Responsibilities Eligibility Criteria Required Skills Life Science Job at Sanofi Sanofi jobs in Hyderabad are open for a Statistical Programmer (Requisition ID R2876077, full time) in Hyderabad, India. Qualification requirements include a Bachelor’s or Master’s degree in Statistics, Computer Science, Mathematics, Engineering, Life Sciences or a related field. Job  … Sanofi Careers (Workday) Job Description Work with Medical Affairs biostatisticians and programming teams to implement statistical analysis plans, run post-hoc analyses of clinical trial and registry data, design, test and document SAS programs and macros, and prepare quality-controlled tables, listings and figures for abstracts, posters, presentations and manuscripts, following SOPs and timelines. … Key Responsibilities Work with Medical Affairs biostatisticians and programming teams. … Prepare quality-controlled tables, listings and figures for abstracts, posters, presentations and manuscripts, following SOPs and timelines.",
    "details_checked": true
-  },
-  {
-   "id": "feb600ae3d9a",
-   "title": "Ensembl Microbes Bioinformatician",
-   "url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Hinxton-Cambridgeshire/Bioinformatician_JR4343",
-   "context": "Ensembl Microbes Bioinformatician locations Hinxton, Cambridgeshire posted on Posted 13 Days Ago JR4343",
-   "source_id": "embl",
-   "source_name": "EMBL (incl. EMBL-EBI)",
-   "published": null,
-   "deadline": null,
-   "category": "other",
-   "contract": false,
-   "region": "abroad",
-   "country": "Germany",
-   "kw_score": 15,
-   "matched": [
-    "bioinformatic"
-   ],
-   "check_advt": false,
-   "score": 15,
-   "details_checked": true,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-11-11",
-   "status": "stale",
-   "match": false,
-   "new": false,
-   "details": null
   },
   {
    "id": "55db2d98d1cc",
@@ -115073,29 +116078,6 @@
    "details_checked": true,
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "status": "stale",
-   "match": false,
-   "new": false
-  },
-  {
-   "id": "de283cf6c139",
-   "title": "Two Doctoral Positions in Tropical Forest Ecology, Animal-Plant Interactions and Forest Restoration 100%, Zurich, fixed-term 21.10.2026 | Insitute for Integrative Biology",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_arYH1qpSQ4ZTGWNApb",
-   "context": "",
-   "source_id": "ethz",
-   "source_name": "ETH Zurich",
-   "published": null,
-   "deadline": null,
-   "category": "phd",
-   "contract": true,
-   "region": "abroad",
-   "country": "Switzerland",
-   "kw_score": 0,
-   "matched": [],
-   "check_advt": false,
-   "score": 0,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-11-11",
    "status": "stale",
    "match": false,
    "new": false
