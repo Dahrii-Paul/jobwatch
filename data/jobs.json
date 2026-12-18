@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:18+05:30",
+  "updated": "2026-12-18T23:25+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4860,
-   "open_matches": 472,
-   "urgent": 74,
-   "new_this_run": 12,
+   "total_indexed": 4888,
+   "open_matches": 480,
+   "urgent": 76,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 232,
-   "permanent_abroad": 53,
-   "sources_ok": 164,
+   "postdoc_abroad": 234,
+   "permanent_abroad": 52,
+   "sources_ok": 155,
    "sources_total": 209
   }
  },
@@ -751,6 +751,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "c726ca2b4277",
+   "title": "AIIMS Rishikesh Project Research Scientist-I Job | Life Sciences/Biotech PG with 3 Years or PhD, Rs 56,000 Apply by 19 Dec",
+   "url": "https://www.biotecnika.org/2026/12/aiims-rishikesh-project-research-scientist/",
+   "context": "AIIMS Rishikesh Project Research Scientist-I | Life Sciences/Biotech PG with 3 Years or PhD AIIMS Rishikesh invites applications for 1 contractual post of Project Research Scientist-I in its Multidisciplinary Research Unit (MRU), funded by DHR. First class postgraduate degree in Life Sciences, Biotechnology or related discipline with 3 years research experience, or PhD required. Consolidated […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": "2026-12-19",
+   "details": "AIIMS Rishikesh Project Research Scientist-I | Life Sciences/Biotech PG with 3 Years or PhD AIIMS Rishikesh invites applications for 1 contractual post of Project Research Scientist-I in its Multidisciplinary Research Unit (MRU), funded by DHR. First class postgraduate degree in Life Sciences, Biotechnology or related discipline with 3 years research experience, or PhD required. Consolidated pay Rs 56,000 plus HRA. Apply by 19 December 2026. Job  … First class postgraduate degree (including integrated PG) in Life Sciences, Biotechnology, Bioinformatics, Microbiology, Computational Biology or a related discipline with 3 years of experience in research or data management;",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 58,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 58,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "35c00a83e9e8",
@@ -2262,7 +2291,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "cc251f79778e",
@@ -2442,6 +2471,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "e8a69922a06c",
+   "title": "IISER Bhopal Project Research Scientist-I Job | M.Sc Biochemistry/Biotechnology, miRNA Oral Cancer Biosensor ICMR Project Apply by 23 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/",
+   "context": "Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project Indian Institute of Science Education and Research (IISER) Bhopal invites applications for IISER Bhopal Jobs, including the Project Research Scientist-I role in an ICMR-funded miRNA biosensor project. M.Sc in Biochemistry/Biotechnology or equivalent required. Apply by 23 December 2026. IISER Bhopal Jobs: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": "2026-12-23",
+   "details": "Table of Contents Toggle Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project IISER Bhopal Jobs: Project Research Scientist-I Details Eligibility Criteria How to Apply Contact Information Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project Indian Institute of Science Education and Research (IISER) Bhopal invites applications for IISER Bhopal Jobs, i … For IISER Bhopal Jobs, research experience in molecular biology , clinical sample handling , miRNA and RNA biology , bioinformatics and small RNA sequencing data analysis is desirable for the Project Research Scientist-I role.",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 64,
+   "matched": [
+    "biochemistry",
+    "bioinformatic",
+    "biotechnology",
+    "sequencing data"
+   ],
+   "check_advt": false,
+   "score": 64,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8734c19893db",
@@ -2751,7 +2810,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "860a5513c12e",
@@ -2830,6 +2889,29 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "942109f36f8b",
+   "title": "Recruitment for the post of Senior Research Fellow on an externally funded project \"Development of Protective Fuel-proof coating on self-healing mechanism\"",
+   "url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-senior-research-fellow-on-an-externally-funded-project-development-of-protective-fuel-proof-coating-on-self-healing-mechanism-2",
+   "context": "title: Recruitment for the post of Senior Research Fellow on an externally funded project \"Development of Protective Fuel-proof coating on self-healing mechanism\" | Category: Project | Publish Date: 2026-12-18 | Last Date: 2026-12-24",
+   "source_id": "iiser-tvm",
+   "source_name": "IISER Thiruvananthapuram",
+   "published": null,
+   "deadline": "2026-12-24",
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "8143ed555474",
@@ -3063,7 +3145,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5af5e852e176",
@@ -3593,7 +3675,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "f563f88a2e99",
@@ -4072,7 +4154,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "a2adee5fb3fc",
@@ -4282,7 +4364,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0045e108a441",
@@ -4697,7 +4779,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "cb08d00df2de",
@@ -5418,7 +5500,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0bf018ddd0d9",
@@ -7840,7 +7922,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "23aa87e7e741",
@@ -7865,7 +7947,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4f15cffc514a",
@@ -8154,7 +8236,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "8ce6f7973a1f",
@@ -8309,6 +8391,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "aaee8d46796e",
+   "title": "PhD Positions in Offshore and Coastal Engineering at National University of Singapore",
+   "url": "https://researchersjob.com/phd-positions-in-offshore-and-coastal-engineering/",
+   "context": "PhD positions in Offshore and Coastal Engineering at National University of Singapore, starting August 2027. Apply by 5 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": "2027-01-05",
+   "details": "Summary The National University of Singapore (NUS) invites applications from highly motivated PhD students to join the research group in the Department of Civil and Environmental Engineering. The positions start in August 2027. Expression of interest is due by 31 December 2026 and the official application deadline is 5 January 2027. Designation PhD Students in Offshore and Coastal Engineering Position PhD Students Institution National University ",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Singapore",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "ac3fd13fd497",
@@ -8729,6 +8836,62 @@
    "new": false
   },
   {
+   "id": "d2b6205210cb",
+   "title": "Research Engineer in Imaging Data Engineering and Modelling KTH",
+   "url": "https://www.scilifelab.se/career/research-engineer-in-imaging-data-engineering-and-modelling/",
+   "context": "Research Engineer in Imaging Data Engineering and Modelling KTH Application deadline: January 7, 2027 Read",
+   "source_id": "scilifelab",
+   "source_name": "SciLifeLab Careers (Sweden)",
+   "published": null,
+   "deadline": "2027-01-07",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 44,
+   "matched": [
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "details": "Research Engineer in Imaging Data Engineering and Modelling KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Imaging Data Engineering and Modelling KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will take advant … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly. … As research engineer in data engineering and modelling, you build the data infrastructure that links Alpha Cell’s imaging modalities in one coordinate system and connects them with transcriptomics and proteomics data, and develop physics-based simulations that generate synthetic data and test what the AI models learn. … Develop and maintain pipelines, formats, metadata and storage for large multimodal datasets (EM, cryo-E",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "178008b058be",
+   "title": "Research Engineer in Sample Preparation, Imaging and Annotation KTH",
+   "url": "https://www.scilifelab.se/career/research-engineer-in-sample-preparation-imaging-and-annotation/",
+   "context": "Research Engineer in Sample Preparation, Imaging and Annotation KTH Application deadline: January 7, 2027 Read",
+   "source_id": "scilifelab",
+   "source_name": "SciLifeLab Careers (Sweden)",
+   "published": null,
+   "deadline": "2027-01-07",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 44,
+   "matched": [
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "details": "Research Engineer in Sample Preparation, Imaging and Annotation KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Sample Preparation, Imaging and Annotation KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will tak … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly.",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "c62199ecfe09",
    "title": "Postdoc in population genomics – adaptation in landrace rye Swedish University of Agricultural Sciences (SLU)",
    "url": "https://www.scilifelab.se/career/postdoc-in-population-genomics-adaptation-in-landrace-rye/",
@@ -8853,7 +9016,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7cb73d7354e3",
@@ -8978,7 +9141,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "db2374fb47cf",
@@ -9053,7 +9216,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "a08d082e306c",
@@ -9561,7 +9724,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "32382c811a1a",
@@ -10500,7 +10663,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "086f4c61505f",
@@ -11852,7 +12015,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "326d4eba1b6e",
@@ -12235,9 +12398,9 @@
   },
   {
    "id": "2b1db04607bc",
-   "title": "Recruitments NEW",
+   "title": "Recruitments Faculty and staff openings",
    "url": "https://curaj.ac.in/acts/recruitments",
-   "context": "Recruitments Faculty and staff openings",
+   "context": "Job Opportunities Current openings",
    "source_id": "curaj",
    "source_name": "Central University of Rajasthan",
    "published": null,
@@ -12330,6 +12493,34 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "d895a2e96aa2",
+   "title": "Postdoctoral Researcher in Coral Genomics at HIFMB, Oldenburg, Germany",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-coral-genomics/",
+   "context": "HIFMB at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. Apply by 17 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": "2027-01-17",
+   "details": "Summary The Helmholtz Institute for Functional Marine Biodiversity (HIFMB) at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. Announced on LinkedIn by Kim de Luca, Marine Conservation, HIFMB, the role will explore how corals respond to changing oceans, including single-cell genomics of symbiotic cnidarians. Designation Postdoctoral Researcher Research Area Coral genomics, single-cell genomics, symbiotic cnidaria … Summary The Helmholtz Institute for Functional Marine Biodiversity (HIFMB) at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. … Announced on LinkedIn by Kim de Luca, Marine Conservation, HIFMB, the role will explore how corals respond to changing oceans, including single-cell genomics of symbiotic cnidarians. … Designation Postdoctoral Researcher Research Area Coral genomics, single-cell genomics, symbiotic cnidarians, marine conservation Location HIFMB, University of Oldenburg, Oldenburg, Germany Eligibility PhD in a relevant field such as genomics, marine biology, molecular biology or a related discipli",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 59,
+   "matched": [
+    "genomics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "b29b2169324f",
@@ -12697,7 +12888,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5ac3f571efd0",
@@ -13661,7 +13852,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b0dcf1d963ea",
@@ -13691,7 +13882,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "3c0f3cb330a9",
@@ -13836,7 +14027,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Netherlands",
    "kw_score": 45,
    "matched": [
     "biophysics"
@@ -13849,7 +14040,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f9b5d90cca55",
@@ -14275,7 +14466,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "9d388ce7d1c4",
@@ -15288,7 +15479,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 39,
    "matched": [],
    "check_advt": false,
@@ -15299,7 +15490,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "2ca5dfb0cf7e",
@@ -15453,7 +15644,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5d5c1320b7bf",
@@ -15638,7 +15829,7 @@
    "id": "3916c8099bc4",
    "title": "Recruitment : DCA (Apply before 27 Feb 2027)",
    "url": "https://www.niser.ac.in/storage/notices/2026/recruitments/Advertisement_DCA_NISER-RC-2026-NA-01.pdf?v=1.1",
-   "context": "11 . Recruitment : DCA (Apply before 27 Feb 2027)",
+   "context": "12 . Recruitment : DCA (Apply before 27 Feb 2027)",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,
@@ -15719,7 +15910,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -15730,7 +15921,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "051ec4a396b3",
@@ -15744,7 +15935,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Switzerland",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -15755,7 +15946,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "03424f30ed5c",
@@ -16145,7 +16336,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 24,
    "matched": [],
    "check_advt": false,
@@ -16156,7 +16347,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5949ed78a38b",
@@ -16251,7 +16442,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 69,
    "matched": [
     "bioinformatic"
@@ -16264,7 +16455,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "81d68e22b314",
@@ -16372,7 +16563,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1b3c4c11a36c",
@@ -16633,7 +16824,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "41ce908bbdd4",
@@ -16658,7 +16849,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e9b839a43ee2",
@@ -20150,7 +20341,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "eb7364f6ae36",
@@ -22987,7 +23178,7 @@
    "id": "73d2fe313e33",
    "title": "Research engineer within antibody technology and cellular therapies (PA2026/3701)",
    "url": "https://lu.varbi.com/en/what:job/jobID:1001750/type:job/where:4/apply:1",
-   "context": "Title: Research engineer within antibody technology and cellular therapies (PA2026/3701) Faculty of Engineering, LTH Date published: 15 Dec 2026 | Last application date: Last application date: 29 Dec 2026",
+   "context": "Title: Research engineer within antibody technology and cellular therapies (PA2026/3701) Faculty of Engineering, LTH Date published: 15 Dec 2026 | Last application date: Last application date: 4 Jan 2027",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
@@ -23016,14 +23207,14 @@
   },
   {
    "id": "6d0c6479ed74",
-   "title": "(PA2026/3704)",
+   "title": "Research engineer with focus on functional cell assays (PA2026/3704)",
    "url": "https://lu.varbi.com/en/what:job/jobID:1001760/type:job/where:4/apply:1",
-   "context": "Title: (PA2026/3704) Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 31 Dec 2026",
+   "context": "Title: Research engineer with focus on functional cell assays (PA2026/3704) Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 31 Dec 2026",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
    "deadline": null,
-   "category": "permanent",
+   "category": "project",
    "contract": false,
    "region": "abroad",
    "country": "Sweden",
@@ -23043,7 +23234,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c51f4abb8e45",
@@ -23442,6 +23633,33 @@
    "new": false
   },
   {
+   "id": "04cf630676a6",
+   "title": "Postdoctoral Associates in AI and Bioinformatics at Baylor College of Medicine, USA",
+   "url": "https://researchersjob.com/postdoctoral-associates-in-ai-and-bioinformatics/",
+   "context": "Two Postdoctoral Associate positions in AI for medicine and bioinformatics at Baylor College of Medicine, Houston, USA. Apply as soon as possible.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": null,
+   "details": "Summary: Two Postdoctoral Associate positions are open in the Artificial Intelligence in Health Laboratory (AIH-Lab) at Baylor College of Medicine in Houston, USA, in biomedical signal processing and bioinformatics. Interested candidates should apply as soon as possible. Designation Postdoctoral Associate (2 positions) Research Area Biomedical Signal Processing, Bioinformatics, Artificial Intelligence, Machine Learning and Sleep Research Location … Two Postdoctoral Associate positions are open in the Artificial Intelligence in Health Laboratory (AIH-Lab) at Baylor College of Medicine in Houston, USA, in biomedical signal processing and bioinformatics. … Designation Postdoctoral Associate (2 positions) Research Area Biomedical Signal Processing, Bioinformatics, Artificial Intelligence, Machine Learning and Sleep Research Location Baylor College of Medicine, Houston, TX, United States Eligibility/Qualification PhD in Biomedical Engineering, Electrical Engineering, Computer Science, Bioinformatics, or a related field; … 26932) and one in bioinformatics (Req. … Eligibility/Qualification ",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 52,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 52,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "b30b23444734",
    "title": "Postdoctoral Research Fellow – Brain Tumor Biology, RNA Splicing, and Cancer Immunology, USA",
    "url": "https://researchersjob.com/postdoctoral-research-fellow-brain-tumor-biology/",
@@ -23604,6 +23822,35 @@
    ],
    "check_advt": false,
    "score": 50,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "7e35a267acc7",
+   "title": "Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad.",
+   "url": "https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-II_NonMedical_BT_ICMR-Dec2026.pdf",
+   "context": "Start Date: 18-12-2026 | Advertisement: Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad. | End Date: 27-12-2026",
+   "source_id": "iit-hyderabad",
+   "source_name": "IIT Hyderabad",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 50,
+   "matched": [
+    "biotechnology",
+    "computational biology",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "      Date: 18.12.2026  \n                        \nSubject: Advertisement for the post of Project Research Scientist- II (Non-Medical) (Department of \nBiotechnology)  \nApplications are invited from Indian nationals with excellent academic and research backgrounds for the post \nof Project Research Scientist- II (Non-Medical) in an ICMR funded project. Details are given below:  \n  \nName of the Post  Project Research Scientist- II (Non-Medical)   \nNo … of Posts  One  \nProject Title    Center for Radiogenomics Research in Oncology for Theranostics Advancement   \nPeriod of Appointment  The appointment will be on a purely temporary basis for 11 months (starting as soon as \npossible). … Remuneration  INR 67,000/- + 30% HRA   \nRequired \nQualifications  \n  PhD (thesis submitted or awarded) in Computational Biology, Computer Science, Artificial \nIntelligence and related areas. … • Experience in developing AI/ML algorithms for large volume of multi-omics data of \ncancer patients \n• Experience in developing AI/ML algorithms for analyzing medical images e.g., \nMRI, CT, PET-CT or Mammograms.",
+   "details_checked": true,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "status": "open",
@@ -23857,7 +24104,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "74281cbd469b",
@@ -24358,7 +24605,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c53d26c9862b",
@@ -24415,6 +24662,37 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "830c0559013e",
+   "title": "KVASU Mannuthy Research Assistant Walk-in 19 Dec | Biotechnology, Microbiology, Biochemistry PG",
+   "url": "https://www.biotecnika.org/2026/12/kvasu-research-assistant-walk-in-2026/",
+   "context": "Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 Kerala Veterinary and Animal Sciences University (KVASU), Mannuthy invites applications for one KVASU Research Assistant position (Dheevara category) on a one-year contract. Master’s degree in Biotechnology, Biochemistry, Microbiology, Molecular Biology, Biological Sciences, BS-MS, Applied Biotechnology or Applied Microbiology required. Walk-in […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": null,
+   "details": "Table of Contents Toggle Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 KVASU Research Assistant Job Details Eligibility Criteria Walk-in Details KVASU Research Assistant Documents Required Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 Kerala Veterinary and Animal Sciences University (KVASU), Mannuthy invites applicat … computer, biostatistics or bioinformatics skills .",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 43,
+   "matched": [
+    "biochemistry",
+    "bioinformatic",
+    "biostatistic",
+    "biotechnology",
+    "microbiology"
+   ],
+   "check_advt": false,
+   "score": 43,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "f8a33ac19d86",
@@ -30439,7 +30717,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "baf926b790df",
@@ -30466,7 +30744,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "d5e3fac7414b",
@@ -30493,7 +30771,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7ca7bd2aea56",
@@ -30520,7 +30798,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "2d4dd561dae6",
@@ -31282,7 +31560,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "d68616b5a6cb",
@@ -32444,7 +32722,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "680d8b331e3b",
@@ -32469,7 +32747,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "adae4f2093af",
@@ -39194,7 +39472,7 @@
    "id": "70e639db21c2",
    "title": "Postdoctoral position in Mathematics (PA2026/3333)",
    "url": "https://lu.varbi.com/en/what:job/jobID:990716/type:job/where:4/apply:1",
-   "context": "Title: Postdoctoral position in Mathematics (PA2026/3333) Faculty of Engineering, LTH Date published: 16 Nov 2026 | Last application date: Last application date: 18 Dec 2026",
+   "context": "Title: Postdoctoral position in Mathematics (PA2026/3333) Faculty of Engineering, LTH Date published: 16 Nov 2026 | Last application date: Last application date: 4 Jan 2027",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
@@ -46221,7 +46499,7 @@
    "id": "33b566b8ee4f",
    "title": "Providing record of leave approved by the Competent in e-HRMS along with proposal for Ex-India Leave in respect of Directors / Outstanding Scientists / Distinguished Scientists - reg.",
    "url": "https://www.csir.res.in/sites/default/files/2026-12/ehrms_circular-eng_0.pdf",
-   "context": "S. No.: 8 | Title: Providing record of leave approved by the Competent in e-HRMS along with proposal for Ex-India Leave in respect of Directors / Outstanding Scientists / Distinguished Scientists - reg. | Subject Area: Internal Order | Date: 14-12-2026 | Download/Details: Download(256.73 KB)",
+   "context": "S. No.: 9 | Title: Providing record of leave approved by the Competent in e-HRMS along with proposal for Ex-India Leave in respect of Directors / Outstanding Scientists / Distinguished Scientists - reg. | Subject Area: Internal Order | Date: 14-12-2026 | Download/Details: Download(256.73 KB)",
    "source_id": "csir",
    "source_name": "CSIR Notifications",
    "published": null,
@@ -46888,9 +47166,9 @@
   },
   {
    "id": "c341064031a2",
-   "title": "Post-doctoral fellow in Physics; Nanofocused X-ray Diffraction for Ferroelectric Domain Dynamics (PA2026/3013)",
+   "title": "Post-doctoral fellow in Physics; Nanofocused X-ray Methods for Ferroelectric Domain Dynamics (PA2026/3013)",
    "url": "https://lu.varbi.com/en/what:job/jobID:981019/type:job/where:4/apply:1",
-   "context": "Title: Post-doctoral fellow in Physics; Nanofocused X-ray Diffraction for Ferroelectric Domain Dynamics (PA2026/3013) Science Faculty, Physics Department, Faculty of Science Date published: 16 Dec 2026 | Last application date: Last application date: 31 Jan 2027",
+   "context": "Title: Post-doctoral fellow in Physics; Nanofocused X-ray Methods for Ferroelectric Domain Dynamics (PA2026/3013) Science Faculty, Physics Department, Faculty of Science Date published: 16 Dec 2026 | Last application date: Last application date: 31 Jan 2027",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
@@ -47113,9 +47391,9 @@
   },
   {
    "id": "40e3386272b5",
-   "title": "Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER",
+   "title": "Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Support III for project “A Multi-centric Implementation Research to Integrate Oral Health Care into the NPHCE",
    "url": "https://jipmer.edu.in/announcement/jobs",
-   "context": "Jobs: Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the NPHCE Healthy Ageing Project – Department of Preventive and Social Medicine, JIPMER, Puducherry.",
+   "context": "Jobs: Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Support III for project “A Multi-centric Implementation Research to Integrate Oral Health Care into the NPHCE",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -47209,9 +47487,9 @@
   },
   {
    "id": "1eec2ba64f44",
-   "title": "Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the NPHCE Healthy Ageing Project –...",
+   "title": "Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the...",
    "url": "https://jipmer.edu.in/announcement/notice-eligible-candidates-attend-interview-post-project-research-scientist-i-medical",
-   "context": "Jobs: Notice for Eligible Candidates to Attend the Interview for the Post of Project Research Scientist-I (Medical) under the NPHCE Healthy Ageing Project – Department of Preventive and Social Medicine, JIPMER, Puducherry.",
+   "context": "",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -47678,7 +47956,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "02de4618a7c1",
@@ -47703,7 +47981,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5e3742722933",
@@ -47726,7 +48004,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "9d2d813a4a87",
@@ -47749,7 +48027,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e1dcf04eb65f",
@@ -47773,7 +48051,8 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false,
+   "details": null
   },
   {
    "id": "933976920f00",
@@ -47797,7 +48076,8 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false,
+   "details": null
   },
   {
    "id": "bdb0d21b5a80",
@@ -47817,6 +48097,131 @@
    "check_advt": false,
    "score": 10,
    "details": "A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. … This may be due to a browser extension, network issues, or browser settings.",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "145ea4df292e",
+   "title": "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1000858/type:job/where:4/apply:1",
+   "context": "Title: Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669) Department of experimental medical science, Faculty of Medicine Date published: 18 Dec 2026 | Last application date: Last application date: 1 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue Login and apply This content is hosted by a third party. By showing the external content you accept the cookie terms and conditions of www.youtube.com Lund University, Department of experimental medical science Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and ",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "6b7f74d86287",
+   "title": "Associate researcher in Skeletal Biology (PA2026/3707)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1001795/type:job/where:4/apply:1",
+   "context": "Title: Associate researcher in Skeletal Biology (PA2026/3707) Faculty of Medicine Date published: 18 Dec 2026 | Last application date: Last application date: 1 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Associate researcher in Skeletal Biology Login and apply Lund University, 009999 Lund University, 310000 MED Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse ",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "1af8008297a0",
+   "title": "Research Coordinator in Medical Humanities (PA2026/3741)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1003521/type:job/where:4/apply:1",
+   "context": "Title: Research Coordinator in Medical Humanities (PA2026/3741) Department of Experimental Medical Science, Faculty of Medicine Date published: 18 Dec 2026 | Last application date: Last application date: 1 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Research Coordinator in Medical Humanities Login and apply This content is hosted by a third party. By showing the external content you accept the cookie terms and conditions of www.youtube.com Lund University, Department of Experimental Medical Science Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We  … This area brings together medical humanities, health and social sciences, and design research. … Coordinating selected research group activities, such as research meetings, workshops and contacts with collaborators.",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "5d3eeb78441a",
+   "title": "2-5 PhD-candidate positions in Social Work (PA2026/3699)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1001726/type:job/where:4/apply:1",
+   "context": "Title: 2-5 PhD-candidate positions in Social Work (PA2026/3699) Faculty of Social Sciences Date published: 18 Dec 2026 | Last application date: Last application date: 8 Feb 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "2-5 PhD-candidate positions in Social Work Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We re … Both Swedish and English are used as languages within the PhD-programme, seminars and meetings.",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "0f8636f86b0a",
+   "title": "Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Suppo...",
+   "url": "https://jipmer.edu.in/announcement/notice-eligible-candidates-appear-interview-post-post-project-research-scientist-i-non",
+   "context": "Jobs: Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Support III for project “A Multi-centric Implementation Research to Integrate Oral Health Care into the NPHCE",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Home ❯ Announcement ❯ Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Support III for project “A Multi-centric Implementation Research to Integrate Oral Health Care into the NPHCE Notice for eligible candidates to appear for interview to the post of post of Project Research Scientist I (Non-Medical) & Project Technical Support III for project “A Multi-cen … Please tick as applicable \n(Following organs can only be donated after brain stem death) \n          (Following tissues can also be donated after \nbrain stem death as well as cardiac death)  \n \nHeart  \nLungs \nKidneys \nLiver  \nPancreas  \n \nCorneas/Eye Balls \nSkin  \nBones \nHeart Valves  \nBlood Vessels  \n \nAny Other Organ (Pl.",
    "details_checked": true,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -50301,7 +50706,7 @@
   },
   {
    "id": "23a6dc12697d",
-   "title": "PhD position in Modeling and Control of Nonlinear Dynamical Systems from Data 100%, Zurich, fixed-term 06.07.2026 | Institute for Mechanical Systems",
+   "title": "PhD position in Modeling and Control of Nonlinear Dynamical Systems from Data 100%, Zurich, fixed-term 18.12.2026 | Institute for Mechanical Systems",
    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_fV3FNoofTG427Xo88T",
    "context": "",
    "source_id": "ethz",
@@ -50317,7 +50722,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
    "new": false
@@ -64797,7 +65202,7 @@
    "id": "f21cbb59a4ef",
    "title": "Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6aec71ed3210f1793880557.pdf",
-   "context": "11. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
+   "context": "14. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -70858,14 +71263,14 @@
   },
   {
    "id": "36e607368368",
-   "title": "ADVT. NO.14/2026. RECRUITMENT OF TELESCOPE OPERATOR TRAINEE, OFFICE TRAINEE AND HINDI TRANSLATOR TRAINEE AT USO, UDAIPUR",
+   "title": "ADVT NO. 17/2026 APPLICATION FORM FOR EMPANELMENT AS AUTHORIZED MEDICAL OFFICER (AMO)- ALLOPATHY, FOR UDAIPUR SOLAR OBSERVATORY (USO)/ PHYSICAL RESEARCH LABORATORY (PRL) CONTRIBUTORY HEALTH SERVICE SCHEME (CHSS)",
    "url": "https://www.prl.res.in/prl-eng/advertisement",
-   "context": "Job Vacancy ADVERTISEMENT NO. 11/2026 FOR SELECTION TO THE POSITION OF TELESCOPE OPERATER TRAINEE AT MT. ABU INFRARED OBSERVATORY, MT. ABU",
+   "context": "Job Vacancy ADVT NO. 17/2026 APPLICATION FORM FOR EMPANELMENT AS AUTHORIZED MEDICAL OFFICER (AMO)- ALLOPATHY, FOR UDAIPUR SOLAR OBSERVATORY (USO)/ PHYSICAL RESEARCH LABORATORY (PRL) CONTRIBUTORY HEALTH SERVICE SCHEME (CHSS)",
    "source_id": "prl",
    "source_name": "PRL Ahmedabad",
    "published": null,
    "deadline": null,
-   "category": "junior",
+   "category": "other",
    "contract": false,
    "region": "india",
    "country": "India",
@@ -76967,7 +77372,7 @@
    "id": "a9e2b4354103",
    "title": "Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan]",
    "url": "https://www.niser.ac.in/storage/notices/2026/recruitments/Lib-Apprentice_Lib-Trainee_2026.pdf",
-   "context": "7 . Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan] Apply",
+   "context": "8 . Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan] Apply",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,
@@ -76990,7 +77395,7 @@
    "id": "a36dd936af80",
    "title": "Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan]",
    "url": "https://forms.gle/uTb6fBHNMJeWcgiSA",
-   "context": "7 . Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan] Apply",
+   "context": "8 . Lib. Apprentice & Prof. Trainee [Walk-in 04~05 Jan] Apply",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,
@@ -80043,7 +80448,7 @@
    "id": "09ce586a7d2b",
    "title": "Project Personnel for NHBIF (Walk-in: 12,13 Jan)",
    "url": "https://www.niser.ac.in/storage/notices/2026/recruitments/NISER-HBIF_Recruitment_Advt(03).pdf",
-   "context": "3 . Project Personnel for NHBIF (Walk-in: 12,13 Jan)",
+   "context": "5 . Project Personnel for NHBIF (Walk-in: 12,13 Jan)",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,
@@ -80908,7 +81313,7 @@
    "id": "4f08f189a9a5",
    "title": "Notice regarding the final list of Provisionally Eligible/ Not Eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
    "url": "https://drive.google.com/file/d/1fC1KReXSx23f9AtqaCK6E_muSEarrYn-/view?usp=sharing",
-   "context": "2. Notice regarding the final list of Provisionally Eligible/ Not Eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
+   "context": "5. Notice regarding the final list of Provisionally Eligible/ Not Eligible candidates for promotion to the post of Assistant Executive Engineer (Pay Level-10) through LDCE -2027",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -81111,7 +81516,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "a7f84e78efb6",
@@ -81136,7 +81541,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1f7a1f1e08b2",
@@ -81161,7 +81566,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "163e72876f0b",
@@ -81186,7 +81591,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "3a885c0a6782",
@@ -81211,7 +81616,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0200fd92efe7",
@@ -81234,7 +81639,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4435e27dcf2c",
@@ -81257,7 +81662,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "cca88d0dd346",
@@ -81280,7 +81685,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "79d5da937896",
@@ -81303,7 +81708,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4405cf9ad040",
@@ -81326,7 +81731,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "64429b2f0d65",
@@ -81349,7 +81754,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "dd22db84a9e3",
@@ -81372,7 +81777,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "339499486899",
@@ -81395,7 +81800,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "269ef2c579c9",
@@ -81418,7 +81823,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ef0153fa28f3",
@@ -81430,6 +81835,309 @@
    "published": null,
    "deadline": null,
    "category": "other",
+   "contract": true,
+   "region": "abroad",
+   "country": "Switzerland",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "2b97d4829a48",
+   "title": "Postdoctoral Researcher in Batteries and Energy Materials at Satbayev University, Kazakhstan",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-batteries-and-energy-materials/",
+   "context": "Postdoctoral position in batteries and energy materials at Satbayev University, Kazakhstan, starting January 2027. Apply as soon as possible.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": null,
+   "details": "Summary: The Engineering Profile Laboratory at Satbayev University in Almaty, Kazakhstan, is inviting applications for a postdoctoral position in batteries and supercapacitors, starting January 2027. Interested candidates should apply as soon as possible. Designation Postdoctoral Researcher (2–3 years, on-site) Research Area Batteries, Supercapacitors, Electrochemistry, Carbon Materials and Energy Storage Location Engineering Profile Laboratory,  … Job Description The postdoctoral researcher will fabricate and characterise carbon-based electrodes, assemble coin cells (CR2032), half-cells and full cells, operate an argon-filled glovebox, and carry out electrochemical testing including CV, GCD, EIS, rate capability, and long-term cycling, alongside publications and supervision of PhD and master’s students.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "9622b9a3968f",
+   "title": "Senior Lecturer in Health Economics",
+   "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=949582",
+   "context": "Senior Lecturer in Health Economics Department of Public Health and Caring Sciences Last application date: 11 January 2027",
+   "source_id": "uu",
+   "source_name": "Uppsala University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "384e218cef08",
+   "title": "Researcher in History of Knowledge (PA2026/3633)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1000001/type:job/where:4/apply:1",
+   "context": "Title: Researcher in History of Knowledge (PA2026/3633) Joint Faculties of Humanities and Theology Date published: 18 Dec 2026 | Last application date: Last application date: 8 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "e5cd646c732a",
+   "title": "Floor Coordinator at MAX IV, part-time position (PA2026/3720)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1002809/type:job/where:4/apply:1",
+   "context": "Title: Floor Coordinator at MAX IV, part-time position (PA2026/3720) MAX IV, Science, Floor Coordinator Group, Other Date published: 18 Dec 2026 | Last application date: Last application date: 10 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "67c078603580",
+   "title": "Machine Safety Engineer (PA2026/3738)",
+   "url": "https://lu.varbi.com/en/what:job/jobID:1003349/type:job/where:4/apply:1",
+   "context": "Title: Machine Safety Engineer (PA2026/3738) MAX IV, Safety, Other Date published: 18 Dec 2026 | Last application date: Last application date: 18 Jan 2027",
+   "source_id": "lund",
+   "source_name": "Lund University",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "d799288b574e",
+   "title": "Fully Funded PhD Positions | Life Sciences",
+   "url": "https://www.mpg.de/27163553/fully-funded-phd-positions-life-sciences",
+   "context": "Fully Funded PhD Positions | Life Sciences December 18, 2026 Max Planck Institute for Biology Tübingen, Tübingen",
+   "source_id": "mpg",
+   "source_name": "Max Planck Society job board",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 0,
+   "matched": [
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "a1f75f286895",
+   "title": "Notice regarding Question Papers along with Answer Keys for the post of Technical Officer (PL-10) & Assistant Executive Engineer (PL-10) for promotion through LDCE for the vacancy year 2027",
+   "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6b253858e2b641797601368.pdf",
+   "context": "1. Notice regarding Question Papers along with Answer Keys for the post of Technical Officer (PL-10) & Assistant Executive Engineer (PL-10) for promotion through LDCE for the vacancy year 2027",
+   "source_id": "iit-ism",
+   "source_name": "IIT (ISM) Dhanbad",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "58554d2c41a5",
+   "title": "Recruitment Notice for the Post of Project Technical Support-III under ICMR-Funded ASAL Trial, Department of Neurology",
+   "url": "https://jipmer.edu.in/announcement/recruitment-notice-post-project-technical-support-iii-under-icmr-funded-asal-trial",
+   "context": "Announcement Jobs Recruitment Notice for the Post of Project Technical Support-III under ICMR-Funded ASAL Trial, Department of Neurology",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "08dba2d8041d",
+   "title": "Walk in Interview for the post Senior Resident (HPB)",
+   "url": "https://actrec.gov.in/sites/default/files/2026-12/Final%20Advt%20-%20Senior%20Resident%20HPB%2023.12.26.pdf",
+   "context": "Walk in Interview for the post Senior Resident (HPB) 23 December 2026",
+   "source_id": "actrec",
+   "source_name": "ACTREC Navi Mumbai",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "ed8794e0054a",
+   "title": "Walk in interview for the post of Dentist (On project)",
+   "url": "https://actrec.gov.in/sites/default/files/2026-12/Advt%20Dentist%2006.01.2027%20%281%29.pdf",
+   "context": "Walk in interview for the post of Dentist (On project) 06 January 2027",
+   "source_id": "actrec",
+   "source_name": "ACTREC Navi Mumbai",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "c1b92085d788",
+   "title": "Walk in interview for the post of Counselor (On project)",
+   "url": "https://actrec.gov.in/sites/default/files/2026-12/Advt%20Counselor%2007.01.2027.pdf",
+   "context": "Walk in interview for the post of Counselor (On project) 07 January 2027",
+   "source_id": "actrec",
+   "source_name": "ACTREC Navi Mumbai",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "f2c0bd4989ec",
+   "title": "Advertisement No. 5631 dated 20.05.2026 for 03 Teaching in the Department of Economics and Culture & Media Studies under Direct Recruitment NEW",
+   "url": "https://curaj.ac.in/advertisement-no-5631-dated-20052026-03-teaching-department-economics-and-culture-media-studies",
+   "context": "Advertisement No. 5631 dated 20.05.2026 for 03 Teaching in the Department of Economics and Culture & Media Studies under Direct Recruitment",
+   "source_id": "curaj",
+   "source_name": "Central University of Rajasthan",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "5ebca8a61b53",
+   "title": "Three Doctoral Positions in Architectural History and Theory – SNSF Project “Thermal Domesticity in Switzerland” 100%, Zurich, fixed-term 18.12.2026 | Department of Architecture (D-ARCH), Institute for the History and Theory of Architecture (gta)",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VZF6PFilHaDDBT2kyy",
+   "context": "",
+   "source_id": "ethz",
+   "source_name": "ETH Zurich",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
    "contract": true,
    "region": "abroad",
    "country": "Switzerland",
@@ -106922,7 +107630,7 @@
    "id": "3e3d8c4ea627",
    "title": "PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec]",
    "url": "https://www.niser.ac.in/storage/notices/2026/academic/20261125160438.pdf",
-   "context": "12 . PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec] Apply",
+   "context": "13 . PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec] Apply",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,
@@ -106945,7 +107653,7 @@
    "id": "6839985e5077",
    "title": "PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec]",
    "url": "https://ims.niser.ac.in/OnlineApplicationRegistrationAndLogin",
-   "context": "12 . PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec] Apply",
+   "context": "13 . PhD Advt. (Round-II, SCS) 2026 Winter [until 17 Dec] Apply",
    "source_id": "niser",
    "source_name": "NISER Bhubaneswar",
    "published": null,

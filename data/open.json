@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:18+05:30",
+  "updated": "2026-12-18T23:25+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4860,
-   "open_matches": 472,
-   "urgent": 74,
-   "new_this_run": 12,
+   "total_indexed": 4888,
+   "open_matches": 480,
+   "urgent": 76,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 232,
-   "permanent_abroad": 53,
-   "sources_ok": 164,
+   "postdoc_abroad": 234,
+   "permanent_abroad": 52,
+   "sources_ok": 155,
    "sources_total": 209
   }
  },
@@ -242,6 +242,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "c726ca2b4277",
+   "title": "AIIMS Rishikesh Project Research Scientist-I Job | Life Sciences/Biotech PG with 3 Years or PhD, Rs 56,000 Apply by 19 Dec",
+   "url": "https://www.biotecnika.org/2026/12/aiims-rishikesh-project-research-scientist/",
+   "context": "AIIMS Rishikesh Project Research Scientist-I | Life Sciences/Biotech PG with 3 Years or PhD AIIMS Rishikesh invites applications for 1 contractual post of Project Research Scientist-I in its Multidisciplinary Research Unit (MRU), funded by DHR. First class postgraduate degree in Life Sciences, Biotechnology or related discipline with 3 years research experience, or PhD required. Consolidated […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": "2026-12-19",
+   "details": "AIIMS Rishikesh Project Research Scientist-I | Life Sciences/Biotech PG with 3 Years or PhD AIIMS Rishikesh invites applications for 1 contractual post of Project Research Scientist-I in its Multidisciplinary Research Unit (MRU), funded by DHR. First class postgraduate degree in Life Sciences, Biotechnology or related discipline with 3 years research experience, or PhD required. Consolidated pay Rs 56,000 plus HRA. Apply by 19 December 2026. Job  … First class postgraduate degree (including integrated PG) in Life Sciences, Biotechnology, Bioinformatics, Microbiology, Computational Biology or a related discipline with 3 years of experience in research or data management;",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 58,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 58,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "09990b08944c",
@@ -847,6 +876,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "e8a69922a06c",
+   "title": "IISER Bhopal Project Research Scientist-I Job | M.Sc Biochemistry/Biotechnology, miRNA Oral Cancer Biosensor ICMR Project Apply by 23 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/",
+   "context": "Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project Indian Institute of Science Education and Research (IISER) Bhopal invites applications for IISER Bhopal Jobs, including the Project Research Scientist-I role in an ICMR-funded miRNA biosensor project. M.Sc in Biochemistry/Biotechnology or equivalent required. Apply by 23 December 2026. IISER Bhopal Jobs: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": "2026-12-23",
+   "details": "Table of Contents Toggle Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project IISER Bhopal Jobs: Project Research Scientist-I Details Eligibility Criteria How to Apply Contact Information Project Research Scientist-I (Non-Medical) at IISER Bhopal | ICMR miRNA Oral Cancer Biosensor Project Indian Institute of Science Education and Research (IISER) Bhopal invites applications for IISER Bhopal Jobs, i … For IISER Bhopal Jobs, research experience in molecular biology , clinical sample handling , miRNA and RNA biology , bioinformatics and small RNA sequencing data analysis is desirable for the Project Research Scientist-I role.",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 64,
+   "matched": [
+    "biochemistry",
+    "bioinformatic",
+    "biotechnology",
+    "sequencing data"
+   ],
+   "check_advt": false,
+   "score": 64,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "8734c19893db",
@@ -1481,7 +1540,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0045e108a441",
@@ -1896,7 +1955,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "cb08d00df2de",
@@ -3020,7 +3079,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ac3fd13fd497",
@@ -3289,6 +3348,62 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "d2b6205210cb",
+   "title": "Research Engineer in Imaging Data Engineering and Modelling KTH",
+   "url": "https://www.scilifelab.se/career/research-engineer-in-imaging-data-engineering-and-modelling/",
+   "context": "Research Engineer in Imaging Data Engineering and Modelling KTH Application deadline: January 7, 2027 Read",
+   "source_id": "scilifelab",
+   "source_name": "SciLifeLab Careers (Sweden)",
+   "published": null,
+   "deadline": "2027-01-07",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 44,
+   "matched": [
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "details": "Research Engineer in Imaging Data Engineering and Modelling KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Imaging Data Engineering and Modelling KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will take advant … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly. … As research engineer in data engineering and modelling, you build the data infrastructure that links Alpha Cell’s imaging modalities in one coordinate system and connects them with transcriptomics and proteomics data, and develop physics-based simulations that generate synthetic data and test what the AI models learn. … Develop and maintain pipelines, formats, metadata and storage for large multimodal datasets (EM, cryo-E",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
+   "id": "178008b058be",
+   "title": "Research Engineer in Sample Preparation, Imaging and Annotation KTH",
+   "url": "https://www.scilifelab.se/career/research-engineer-in-sample-preparation-imaging-and-annotation/",
+   "context": "Research Engineer in Sample Preparation, Imaging and Annotation KTH Application deadline: January 7, 2027 Read",
+   "source_id": "scilifelab",
+   "source_name": "SciLifeLab Careers (Sweden)",
+   "published": null,
+   "deadline": "2027-01-07",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 44,
+   "matched": [
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "details": "Research Engineer in Sample Preparation, Imaging and Annotation KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Sample Preparation, Imaging and Annotation KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will tak … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly.",
+   "details_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "c62199ecfe09",
@@ -4428,6 +4543,34 @@
    "new": false
   },
   {
+   "id": "d895a2e96aa2",
+   "title": "Postdoctoral Researcher in Coral Genomics at HIFMB, Oldenburg, Germany",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-coral-genomics/",
+   "context": "HIFMB at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. Apply by 17 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": "2027-01-17",
+   "details": "Summary The Helmholtz Institute for Functional Marine Biodiversity (HIFMB) at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. Announced on LinkedIn by Kim de Luca, Marine Conservation, HIFMB, the role will explore how corals respond to changing oceans, including single-cell genomics of symbiotic cnidarians. Designation Postdoctoral Researcher Research Area Coral genomics, single-cell genomics, symbiotic cnidaria … Summary The Helmholtz Institute for Functional Marine Biodiversity (HIFMB) at the University of Oldenburg is hiring a Postdoctoral Researcher in coral genomics. … Announced on LinkedIn by Kim de Luca, Marine Conservation, HIFMB, the role will explore how corals respond to changing oceans, including single-cell genomics of symbiotic cnidarians. … Designation Postdoctoral Researcher Research Area Coral genomics, single-cell genomics, symbiotic cnidarians, marine conservation Location HIFMB, University of Oldenburg, Oldenburg, Germany Eligibility PhD in a relevant field such as genomics, marine biology, molecular biology or a related discipli",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 59,
+   "matched": [
+    "genomics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "d01f8d24f7b7",
    "title": "Senior Research Fellow in Human Genetic Variation in Infectious Diseases King's College London · United Kingdom ·",
    "url": "https://www.openpostdoc.org/position/69c30397-fc4c-410e-94a6-fac1e14e2023",
@@ -5126,7 +5269,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b0dcf1d963ea",
@@ -5156,7 +5299,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "3c0f3cb330a9",
@@ -5301,7 +5444,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Netherlands",
    "kw_score": 45,
    "matched": [
     "biophysics"
@@ -5314,7 +5457,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ceeb916edb5d",
@@ -5970,7 +6113,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 69,
    "matched": [
     "bioinformatic"
@@ -5983,7 +6126,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "a599d5d87f05",
@@ -6039,7 +6182,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "30298f233242",
@@ -9960,7 +10103,7 @@
    "id": "73d2fe313e33",
    "title": "Research engineer within antibody technology and cellular therapies (PA2026/3701)",
    "url": "https://lu.varbi.com/en/what:job/jobID:1001750/type:job/where:4/apply:1",
-   "context": "Title: Research engineer within antibody technology and cellular therapies (PA2026/3701) Faculty of Engineering, LTH Date published: 15 Dec 2026 | Last application date: Last application date: 29 Dec 2026",
+   "context": "Title: Research engineer within antibody technology and cellular therapies (PA2026/3701) Faculty of Engineering, LTH Date published: 15 Dec 2026 | Last application date: Last application date: 4 Jan 2027",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
@@ -9989,14 +10132,14 @@
   },
   {
    "id": "6d0c6479ed74",
-   "title": "(PA2026/3704)",
+   "title": "Research engineer with focus on functional cell assays (PA2026/3704)",
    "url": "https://lu.varbi.com/en/what:job/jobID:1001760/type:job/where:4/apply:1",
-   "context": "Title: (PA2026/3704) Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 31 Dec 2026",
+   "context": "Title: Research engineer with focus on functional cell assays (PA2026/3704) Faculty of Engineering, LTH Date published: 17 Dec 2026 | Last application date: Last application date: 31 Dec 2026",
    "source_id": "lund",
    "source_name": "Lund University",
    "published": null,
    "deadline": null,
-   "category": "permanent",
+   "category": "project",
    "contract": false,
    "region": "abroad",
    "country": "Sweden",
@@ -10016,7 +10159,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c51f4abb8e45",
@@ -10415,6 +10558,33 @@
    "new": false
   },
   {
+   "id": "04cf630676a6",
+   "title": "Postdoctoral Associates in AI and Bioinformatics at Baylor College of Medicine, USA",
+   "url": "https://researchersjob.com/postdoctoral-associates-in-ai-and-bioinformatics/",
+   "context": "Two Postdoctoral Associate positions in AI for medicine and bioinformatics at Baylor College of Medicine, Houston, USA. Apply as soon as possible.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-18",
+   "deadline": null,
+   "details": "Summary: Two Postdoctoral Associate positions are open in the Artificial Intelligence in Health Laboratory (AIH-Lab) at Baylor College of Medicine in Houston, USA, in biomedical signal processing and bioinformatics. Interested candidates should apply as soon as possible. Designation Postdoctoral Associate (2 positions) Research Area Biomedical Signal Processing, Bioinformatics, Artificial Intelligence, Machine Learning and Sleep Research Location … Two Postdoctoral Associate positions are open in the Artificial Intelligence in Health Laboratory (AIH-Lab) at Baylor College of Medicine in Houston, USA, in biomedical signal processing and bioinformatics. … Designation Postdoctoral Associate (2 positions) Research Area Biomedical Signal Processing, Bioinformatics, Artificial Intelligence, Machine Learning and Sleep Research Location Baylor College of Medicine, Houston, TX, United States Eligibility/Qualification PhD in Biomedical Engineering, Electrical Engineering, Computer Science, Bioinformatics, or a related field; … 26932) and one in bioinformatics (Req. … Eligibility/Qualification ",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 52,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 52,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "b30b23444734",
    "title": "Postdoctoral Research Fellow – Brain Tumor Biology, RNA Splicing, and Cancer Immunology, USA",
    "url": "https://researchersjob.com/postdoctoral-research-fellow-brain-tumor-biology/",
@@ -10577,6 +10747,35 @@
    ],
    "check_advt": false,
    "score": 50,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "7e35a267acc7",
+   "title": "Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad.",
+   "url": "https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-II_NonMedical_BT_ICMR-Dec2026.pdf",
+   "context": "Start Date: 18-12-2026 | Advertisement: Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad. | End Date: 27-12-2026",
+   "source_id": "iit-hyderabad",
+   "source_name": "IIT Hyderabad",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 50,
+   "matched": [
+    "biotechnology",
+    "computational biology",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "      Date: 18.12.2026  \n                        \nSubject: Advertisement for the post of Project Research Scientist- II (Non-Medical) (Department of \nBiotechnology)  \nApplications are invited from Indian nationals with excellent academic and research backgrounds for the post \nof Project Research Scientist- II (Non-Medical) in an ICMR funded project. Details are given below:  \n  \nName of the Post  Project Research Scientist- II (Non-Medical)   \nNo … of Posts  One  \nProject Title    Center for Radiogenomics Research in Oncology for Theranostics Advancement   \nPeriod of Appointment  The appointment will be on a purely temporary basis for 11 months (starting as soon as \npossible). … Remuneration  INR 67,000/- + 30% HRA   \nRequired \nQualifications  \n  PhD (thesis submitted or awarded) in Computational Biology, Computer Science, Artificial \nIntelligence and related areas. … • Experience in developing AI/ML algorithms for large volume of multi-omics data of \ncancer patients \n• Experience in developing AI/ML algorithms for analyzing medical images e.g., \nMRI, CT, PET-CT or Mammograms.",
+   "details_checked": true,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "status": "open",
@@ -10830,7 +11029,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "74281cbd469b",
@@ -11331,7 +11530,7 @@
    "last_seen": "2026-12-18",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c53d26c9862b",
@@ -11388,6 +11587,37 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "830c0559013e",
+   "title": "KVASU Mannuthy Research Assistant Walk-in 19 Dec | Biotechnology, Microbiology, Biochemistry PG",
+   "url": "https://www.biotecnika.org/2026/12/kvasu-research-assistant-walk-in-2026/",
+   "context": "Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 Kerala Veterinary and Animal Sciences University (KVASU), Mannuthy invites applications for one KVASU Research Assistant position (Dheevara category) on a one-year contract. Master’s degree in Biotechnology, Biochemistry, Microbiology, Molecular Biology, Biological Sciences, BS-MS, Applied Biotechnology or Applied Microbiology required. Walk-in […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-18",
+   "deadline": null,
+   "details": "Table of Contents Toggle Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 KVASU Research Assistant Job Details Eligibility Criteria Walk-in Details KVASU Research Assistant Documents Required Kerala Veterinary and Animal Sciences University (KVASU) Mannuthy Research Assistant Walk-in – 19 December 2026 Kerala Veterinary and Animal Sciences University (KVASU), Mannuthy invites applicat … computer, biostatistics or bioinformatics skills .",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 43,
+   "matched": [
+    "biochemistry",
+    "bioinformatic",
+    "biostatistic",
+    "biotechnology",
+    "microbiology"
+   ],
+   "check_advt": false,
+   "score": 43,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "f8a33ac19d86",

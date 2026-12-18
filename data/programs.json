@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:18+05:30",
+  "updated": "2026-12-18T23:25+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4860,
-   "open_matches": 472,
-   "urgent": 74,
-   "new_this_run": 12,
+   "total_indexed": 4888,
+   "open_matches": 480,
+   "urgent": 76,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 232,
-   "permanent_abroad": 53,
-   "sources_ok": 164,
+   "postdoc_abroad": 234,
+   "permanent_abroad": 52,
+   "sources_ok": 155,
    "sources_total": 209
   }
  },
@@ -229,7 +229,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-18",
-   "ok": true
+   "ok": false,
+   "error": "ConnectTimeout"
   },
   {
    "id": "wellcome-eca",
@@ -263,7 +264,7 @@
    "status": "check",
    "checked": "2026-12-18",
    "ok": false,
-   "error": "HTTP 403"
+   "error": "ConnectTimeout"
   },
   {
    "id": "kaust-pdf",
@@ -285,7 +286,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-18",
-   "ok": true
+   "ok": false,
+   "error": "ConnectTimeout"
   },
   {
    "id": "msca-pf",
@@ -304,10 +306,11 @@
    "region": "abroad",
    "country": "International",
    "url": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
-   "deadline": "2027-05-11",
-   "status": "open",
+   "deadline": null,
+   "status": "check",
    "checked": "2026-12-18",
-   "ok": true
+   "ok": false,
+   "error": "ConnectTimeout"
   },
   {
    "id": "humboldt",

@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-18T08:48:34Z</updated>
+  <updated>2026-12-18T17:55:17Z</updated>
+  <entry>
+    <title>AIIMS Rishikesh Project Research Scientist-I Job | Life Sciences/Biotech PG with 3 Years or PhD, Rs 56,000 Apply by 19 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/aiims-rishikesh-project-research-scientist/"/>
+    <id>urn:jobwatch:c726ca2b4277</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-19 · score 58</summary>
+  </entry>
+  <entry>
+    <title>IISER Bhopal Project Research Scientist-I Job | M.Sc Biochemistry/Biotechnology, miRNA Oral Cancer Biosensor ICMR Project Apply by 23 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/"/>
+    <id>urn:jobwatch:e8a69922a06c</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-23 · score 64</summary>
+  </entry>
   <entry>
     <title>NIBMG Kalyani Hiring Project Research Scientist | Single-Cell Cancer &amp; Dengue Projects</title>
     <link href="https://www.biotecnika.org/2026/12/nibmg-kalyani-project-research-scientist-ii-job-2026/"/>
@@ -25,6 +39,27 @@
     <summary>[phd] Researchersjob.com · Sweden · Deadline 2027-01-05 · score 40</summary>
   </entry>
   <entry>
+    <title>Research Engineer in Imaging Data Engineering and Modelling KTH</title>
+    <link href="https://www.scilifelab.se/career/research-engineer-in-imaging-data-engineering-and-modelling/"/>
+    <id>urn:jobwatch:d2b6205210cb</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-07 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Research Engineer in Sample Preparation, Imaging and Annotation KTH</title>
+    <link href="https://www.scilifelab.se/career/research-engineer-in-sample-preparation-imaging-and-annotation/"/>
+    <id>urn:jobwatch:178008b058be</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-07 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Coral Genomics at HIFMB, Oldenburg, Germany</title>
+    <link href="https://researchersjob.com/postdoctoral-researcher-in-coral-genomics/"/>
+    <id>urn:jobwatch:d895a2e96aa2</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2027-01-17 · score 59</summary>
+  </entry>
+  <entry>
     <title>Postdoctoral Researcher in Molecular Immunology at LMU Munich, Germany</title>
     <link href="https://researchersjob.com/postdoctoral-researcher-in-molecular-immunology-2/"/>
     <id>urn:jobwatch:2902ad01e282</id>
@@ -43,14 +78,14 @@
     <link href="https://euraxess.ec.europa.eu/jobs/488419"/>
     <id>urn:jobwatch:0b3d5d3f64c1</id>
     <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 45</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Netherlands · Deadline 2027-01-31 · score 45</summary>
   </entry>
   <entry>
     <title>Professor of Bioinformatics with a focus on Animal Science and Veterinary Medicine</title>
     <link href="https://euraxess.ec.europa.eu/jobs/488413"/>
     <id>urn:jobwatch:cf1568e2049d</id>
     <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-03-15 · score 69</summary>
+    <summary>[permanent] EURAXESS (EU-wide) · Sweden · Deadline 2027-03-15 · score 69</summary>
   </entry>
   <entry>
     <title>Postdoc Research Associate</title>
@@ -60,11 +95,18 @@
     <summary>[postdoc] Nature Careers · International · Deadline 2027-03-17 · score 58</summary>
   </entry>
   <entry>
-    <title>(PA2026/3704)</title>
+    <title>Research engineer with focus on functional cell assays (PA2026/3704)</title>
     <link href="https://lu.varbi.com/en/what:job/jobID:1001760/type:job/where:4/apply:1"/>
     <id>urn:jobwatch:6d0c6479ed74</id>
     <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 55</summary>
+    <summary>[project] Lund University · Sweden · Deadline: see advert · score 55</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Associates in AI and Bioinformatics at Baylor College of Medicine, USA</title>
+    <link href="https://researchersjob.com/postdoctoral-associates-in-ai-and-bioinformatics/"/>
+    <id>urn:jobwatch:04cf630676a6</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 52</summary>
   </entry>
   <entry>
     <title>Research Associate in Cancer Immunology at CRUK Cambridge Institute (de la Roche Group)</title>
@@ -72,6 +114,13 @@
     <id>urn:jobwatch:aa72e998d0c5</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline: see advert · score 50</summary>
+  </entry>
+  <entry>
+    <title>Advertisement for the post of Project Research Scientist-II (Non-Medical) (No. of Posts: One) in an ICMR funded project, Department of Biotechnology, IIT Hyderabad.</title>
+    <link href="https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-II_NonMedical_BT_ICMR-Dec2026.pdf"/>
+    <id>urn:jobwatch:7e35a267acc7</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] IIT Hyderabad · India · Deadline: see advert · score 50</summary>
   </entry>
   <entry>
     <title>Earn ₹9,13,920/Year with Govt Life Science Job Opening at CDSCO | Freshers Eligible | Apply Online Here</title>
@@ -86,6 +135,13 @@
     <id>urn:jobwatch:0ff00ecdb0e1</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 44</summary>
+  </entry>
+  <entry>
+    <title>KVASU Mannuthy Research Assistant Walk-in 19 Dec | Biotechnology, Microbiology, Biochemistry PG</title>
+    <link href="https://www.biotecnika.org/2026/12/kvasu-research-assistant-walk-in-2026/"/>
+    <id>urn:jobwatch:830c0559013e</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[junior] Biotecnika (life-science job news) · India · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
     <title>07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project</title>
@@ -996,61 +1052,5 @@
     <id>urn:jobwatch:b7077d700592</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>[permanent] Nature Careers · International · Deadline 2027-02-07 · score 62</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellowship in Statistical Genetics at University of Guelph and York University (CANSSI)</title>
-    <link href="https://researchersjob.com/postdoctoral-fellowship-in-statistical-genetics/"/>
-    <id>urn:jobwatch:1d03767fde73</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Canada · Deadline: see advert · score 88</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere University, Finland</title>
-    <link href="https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/"/>
-    <id>urn:jobwatch:26aa6fb8607e</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Finland · Deadline 2026-12-22 · score 54</summary>
-  </entry>
-  <entry>
-    <title>Senior Bioinformatics Research Scientist</title>
-    <link href="https://www.nature.com/naturecareers/job/12867509/senior-bioinformatics-research-scientist/"/>
-    <id>urn:jobwatch:55d285b1086f</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · International · Deadline 2027-02-04 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoc in Computational Biology and Machine Learning</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485630"/>
-    <id>urn:jobwatch:81c03b29276d</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Luxembourg · Deadline 2027-12-05 · score 100</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Experimental Neurodegeneration</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485631"/>
-    <id>urn:jobwatch:55e58fe2592a</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Luxembourg · Deadline 2027-12-05 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher - Human Genetics, Proteomics, and Multi-Omics for Drug Target Discovery McGill University · Montreal · rolling</title>
-    <link href="https://www.openpostdoc.org/position/247ce08b-b095-4c24-ad3a-7648b484ef23"/>
-    <id>urn:jobwatch:bf032b8f1c7e</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Canada · Deadline: see advert · score 100</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/1de41b96-5082-4162-a0e2-3c89cd50dac8"/>
-    <id>urn:jobwatch:c63093a97d23</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 84</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Computational Biology and Machine Learning – University of Luxembourg</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-in-computational-biology-6/"/>
-    <id>urn:jobwatch:ac48fac57b4b</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Luxembourg · Deadline: see advert · score 65</summary>
   </entry>
 </feed>
