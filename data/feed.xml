@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-19T08:36:51Z</updated>
+  <updated>2026-12-19T17:19:14Z</updated>
   <entry>
     <title>Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong ·</title>
     <link href="https://www.openpostdoc.org/position/12bdc40a-799c-421b-baba-f203f47039be"/>
@@ -15,7 +15,7 @@
     <link href="https://euraxess.ec.europa.eu/jobs/488852"/>
     <id>urn:jobwatch:d4bb077ec96a</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-01 · score 92</summary>
+    <summary>[permanent] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-01 · score 92</summary>
   </entry>
   <entry>
     <title>Research Associate – BBSRC DrEAMTiME (865184)</title>
@@ -36,14 +36,14 @@
     <link href="https://euraxess.ec.europa.eu/jobs/488853"/>
     <id>urn:jobwatch:6a5446263e11</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 94</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-31 · score 94</summary>
   </entry>
   <entry>
     <title>University Lecturer in Neurobiology</title>
     <link href="https://euraxess.ec.europa.eu/jobs/488855"/>
     <id>urn:jobwatch:52c0a92527ec</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 92</summary>
+    <summary>[permanent] EURAXESS (EU-wide) · Finland · Deadline 2027-02-01 · score 92</summary>
   </entry>
   <entry>
     <title>Bioinformatics Research Scientist</title>
@@ -58,6 +58,13 @@
     <id>urn:jobwatch:903aca38bea2</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <summary>[permanent] Nature Careers · International · Deadline 2027-02-16 · score 80</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in exosome-based cancer therapy and liquid biopsy development</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:998851/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:dac4a1dc987f</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 55</summary>
   </entry>
   <entry>
     <title>Bioinformatician in NGS at Clinical Genomics</title>
@@ -1045,12 +1052,5 @@
     <id>urn:jobwatch:bafad96ed0a9</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · abroad · Deadline 2026-12-31 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Postdoc: Digital Phenotyping for Plant Breeding Want to see how crops respond to drought, heat and salinity through the lens of sensors and smart data? Plant Breeding at Wageningen University &amp; Research is looking for a Researcher in Digital Phenotyping for Pl</title>
-    <link href="https://www.academictransfer.com/en/jobs/366172/postdoc-digital-phenotyping-for-plant-breeding/"/>
-    <id>urn:jobwatch:fb76d4a64bd6</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-01 · score 62</summary>
   </entry>
 </feed>

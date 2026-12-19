@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T14:06+05:30",
+  "updated": "2026-12-19T22:49+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4917,
-   "open_matches": 479,
+   "total_indexed": 4920,
+   "open_matches": 480,
    "urgent": 74,
-   "new_this_run": 9,
+   "new_this_run": 1,
    "saved": 0,
    "permanent_india": 89,
    "postdoc_india": 19,
-   "postdoc_abroad": 232,
+   "postdoc_abroad": 233,
    "permanent_abroad": 56,
-   "sources_ok": 163,
+   "sources_ok": 161,
    "sources_total": 209
   }
  },
@@ -2012,7 +2012,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e56f188ad94a",
@@ -4285,7 +4285,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0b379874df81",
@@ -5543,7 +5543,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 92,
    "matched": [
     "bioinformatic",
@@ -5558,7 +5558,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "620b7b0835b3",
@@ -6694,7 +6694,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "caa6bab19480",
@@ -8191,7 +8191,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0171b316bd9e",
@@ -8948,7 +8948,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 39,
    "matched": [],
    "check_advt": false,
@@ -8959,7 +8959,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "f5a09e7b3114",
@@ -9098,7 +9098,7 @@
    "category": "other",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 24,
    "matched": [
     "immunology"
@@ -9111,7 +9111,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "77e30a063726",
@@ -9125,7 +9125,7 @@
    "category": "other",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 24,
    "matched": [
     "immunology"
@@ -9138,7 +9138,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "880148da3714",
@@ -10082,6 +10082,31 @@
    "new": false
   },
   {
+   "id": "83f3013db4f1",
+   "title": "Postdoctoral Researcher in Inter-AI Morality at Cambridge Digital Minds, UK",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-inter-ai-morality/",
+   "context": "Summary: Cambridge Digital Minds, led by Assistant Professor Lucius Caviola, is hiring a postdoctoral researcher to work on Inter-AI morality — how AIs cooperate, compete and resolve conflicts, and why this will matter for both humans and AIs. The last date to apply is 10 January 2027. Institution Cambridge Digital Minds Location Cambridge, UK Supervisor […]",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-19",
+   "deadline": "2027-01-10",
+   "details": "Summary: Cambridge Digital Minds, led by Assistant Professor Lucius Caviola, is hiring a postdoctoral researcher to work on Inter-AI morality — how AIs cooperate, compete and resolve conflicts, and why this will matter for both humans and AIs. The last date to apply is 10 January 2027 . Institution Cambridge Digital Minds Location Cambridge, UK Supervisor Assistant Professor Lucius Caviola Last date 10 January 2027 Designation Postdoctoral Resear … Job Description The postdoctoral researcher will join Cambridge Digital Minds to research Inter-AI morality, alongside the launch of the Inter-AI Morality Prize.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "fc10d0f7f671",
    "title": "Computational Physicist / Tomography Scientist / Neutronics Engineer (m/f/d)",
    "url": "https://www.mpg.de/job-f76a72955affb8ad8080b05ad5ea8e79",
@@ -10673,7 +10698,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -10684,7 +10709,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "89d200a6656b",
@@ -10877,7 +10902,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e99709197066",
@@ -11491,7 +11516,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Finland",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -11502,7 +11527,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "83425c98edb5",
@@ -12395,7 +12420,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Poland",
    "kw_score": 20,
    "matched": [],
    "check_advt": false,
@@ -12406,7 +12431,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "2ef523b68ea7",
@@ -13343,7 +13368,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 94,
    "matched": [
     "bioinformatic",
@@ -13360,7 +13385,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "715de7efafbf",
@@ -14258,7 +14283,7 @@
    "category": "permanent",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Finland",
    "kw_score": 92,
    "matched": [
     "computational biology",
@@ -14273,7 +14298,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ceeb916edb5d",
@@ -14339,7 +14364,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Finland",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -14350,7 +14375,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e7f687f46f25",
@@ -14981,6 +15006,31 @@
    "new": false
   },
   {
+   "id": "e6d831f7c6d8",
+   "title": "Fully Funded PhD Position in Functional Materials for Nanophotonics at Uppsala University, Sweden",
+   "url": "https://researchersjob.com/hd-position-in-functional-materials-for-nanophotonics/",
+   "context": "Fully funded PhD position in Functional Materials for Nanophotonics at Uppsala University, Sweden. Four-year doctoral employment starting 1 September 2027. Apply by 11 February 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-19",
+   "deadline": "2027-02-11",
+   "details": "Summary Uppsala University, Sweden invites applications for a fully funded PhD position in Functional Materials for Nanophotonics. The four-year doctoral employment starts on 1 September 2027, or earlier by agreement. The last date to apply is 11 February 2027. Designation PhD Position / Doctoral Student in Functional Materials for Nanophotonics Position PhD Position in Functional Materials for Nanophotonics Institution Uppsala University Locatio",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "5b4944fbf5f5",
    "title": "Research Associate in Computational Biology (Fixed Term) University of Cambridge · United Kingdom ·",
    "url": "https://www.openpostdoc.org/position/722cc7aa-7d9b-4179-a321-2ae3c2b83de3",
@@ -15090,7 +15140,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ec0e8dd1f4e3",
@@ -15198,7 +15248,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b7506cf0897d",
@@ -20684,7 +20734,7 @@
    "details": "← Positions Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Fischer Lab at Dana-Farber Cancer Institute is a Structural and Chemical Biology lab that combines molecular biology, computa … ← Positions Postdoctoral Research Fellow – Fischer Lab Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Fischer Lab at Dana-Farber Cancer Institute is a Structural and Chemical Biology lab that combines molecular biology, computational biology, structural biology and chemistry with various ‘Omics’ techniques such as proteomics to study the pathways and protein complexes involved in protein homeostasis and the ubiquitin proteasome system often associated with human diseases, inclu",
    "details_checked": true,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
    "new": false
@@ -20801,7 +20851,7 @@
    "details": "← Positions Postdoctoral Fellow - Asthma Research Center Mass General Brigham · 🇺🇸 United States Medicine Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Asthma Research Center (ARC) in the Division of Pulmonary and Critical Care Medicine at Brigham and Women’s Hospital is looking for … ← Positions Postdoctoral Fellow - Asthma Research Center Mass General Brigham · 🇺🇸 United States Medicine Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Asthma Research Center (ARC) in the Division of Pulmonary and Critical Care Medicine at Brigham and Women’s Hospital is looking for an exceptional postdoctoral fellow to advance research in asthma precision medicine, with a focus on bioinformatics and multi-omics, under the supervision of ARC Director Dr. … The fellow will work on one of seve … Full description on the original postin",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
    "new": false
@@ -22997,6 +23047,35 @@
    "new": false
   },
   {
+   "id": "dac4a1dc987f",
+   "title": "Postdoctoral Researcher in exosome-based cancer therapy and liquid biopsy development",
+   "url": "https://ki.varbi.com/en/what:job/jobID:998851/type:job/where:4/apply:1",
+   "context": "Position: Postdoctoral Researcher in exosome-based cancer therapy and liquid biopsy development | Organisation: Department of Laboratory Medicine | Last application date Sort descending: 2026-12-28",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 55,
+   "matched": [
+    "genomic",
+    "proteomics",
+    "rna-seq"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "details": "Postdoctoral Researcher in exosome-based cancer therapy and liquid biopsy development Login and apply Do you want to contribute to top quality medical research? Our research involves developing novel and innovative drug delivery technologies that can carry therapies to the target tissues safely and efficiently. In this connection, we engineer exosomes with enhanced delivery and targeting capacities and screen our wide array of exosome designs in  … Tumor derived exosomes can be found in all body fluids and can act as a fingerprint, carrying genomic and proteomic information of the cancer. … RNA-sequencing and/or experience with molecular cloning, extensive knowledge regarding cell culture work including generation of stable cell clones for protein expression. … Secondly, experience in proteomics and flow cytometric analysis of protein expression are wanted. … Flemingsberg Choose to work at KI – Ten reasons why Application An employment application must contain the following documents in English or Swedish:",
+   "details_checked": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "c51f4abb8e45",
    "title": "Life Sciences Project Associate / Research Associate Jobs at BRIC-NIBMG Kalyani | Oral Cancer Digital Twin Project | Earn up to Rs 58,000/- + HRA",
    "url": "https://www.biotecnika.org/2026/11/nibmg-project-associate-jobs-kalyani/",
@@ -23642,7 +23721,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "51e30421af2e",
@@ -29289,7 +29368,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "55f21383f842",
@@ -30763,7 +30842,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "b9db25a0961c",
@@ -32448,7 +32527,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "adae4f2093af",
@@ -46791,7 +46870,7 @@
    "id": "e188d5d31612",
    "title": "Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
    "url": "https://jipmer.edu.in/announcement/recruitment-advertisement-posts-project-research-scientist-iii-project-research",
-   "context": "Announcement Jobs Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
+   "context": "Jobs: Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nurse-II under the ICMR-Funded HUMANE Study – JIPMER, Puducherry.",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -46807,7 +46886,7 @@
    "details": "Home ❯ Announcement ❯ Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nurse-II under the ICMR-Funded HUMANE Study – JIPMER, Puducherry. Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nurse-II under the ICMR-Funded HUMANE Study – JIPMER, Puducherry.  … Please tick as applicable \n(Following organs can only be donated after brain stem death) \n          (Following tissues can also be donated after \nbrain stem death as well as cardiac death)  \n \nHeart  \nLungs \nKidneys \nLiver  \nPancreas  \n \nCorneas/Eye Balls \nSkin  \nBones \nHeart Valves  \nBlood Vessels  \n \nAny Other Organ (Pl.",
    "details_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
    "new": false
@@ -48044,7 +48123,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "dcbe2d9c4138",
@@ -66055,7 +66134,7 @@
    "details": "Faculty Students and Staff Faculty , Faculty Handbook Students , Student Handbook , SOI Staff Resources Campus Life Policies RTI Complaints © Indian Institute of Science, Bengaluru Contact Phone: +91 80 2293 2228 Maps & Directions Feedback Email Login Submit Content INDIAN INSTITUTE OF SCIENCE \nBANGALORE - 560 012 \nSCHEME \nApproved by the Government of India \nREGULATIONS \nApproved by the Visitor \nand \nBY\nE-LAWS \nFramed by the Council of the Insti … 15 \n“ 18 Legal Proceedings………………………………………….... … 18 \n“ 24 Acts and Proceedings not to be \nInvalidated by vacancies, etc……………………………….. … 23 \n“   7 Buildings and Works Committee…………………………… 23 \n“   8 Rules of Business……………………………………………. … 41 \n“   8 Director………………………………………………………… 42 \n“   9 Buildings and Works Committee…………………………....",
    "details_checked": true,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
    "new": false
@@ -77319,7 +77398,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
    "new": false
@@ -81287,7 +81366,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e788a7e9a688",
@@ -81310,7 +81389,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "680755b22337",
@@ -81333,7 +81412,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e5a34f441d5d",
@@ -81356,7 +81435,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4fcbce16094c",
@@ -81379,7 +81458,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "afef21524092",
@@ -81402,7 +81481,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "69afd152b05d",
@@ -81425,7 +81504,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "da904dd1b99f",
@@ -81448,7 +81527,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "b25a73f8b3de",
@@ -81471,7 +81550,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4a30dd02d22c",
@@ -81494,7 +81573,7 @@
    "last_seen": "2026-12-19",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4ed2ef3a11dc",
