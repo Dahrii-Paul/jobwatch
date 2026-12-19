@@ -2,7 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-18T17:55:17Z</updated>
+  <updated>2026-12-19T08:36:51Z</updated>
+  <entry>
+    <title>Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong ·</title>
+    <link href="https://www.openpostdoc.org/position/12bdc40a-799c-421b-baba-f203f47039be"/>
+    <id>urn:jobwatch:736e7f4bdff2</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Hong Kong · Deadline 2026-12-24 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Assistant Researcher in Neurodegenerative Disease</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488852"/>
+    <id>urn:jobwatch:d4bb077ec96a</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-01 · score 92</summary>
+  </entry>
+  <entry>
+    <title>Research Associate – BBSRC DrEAMTiME (865184)</title>
+    <link href="https://www.jobs.ac.uk/job/DUA235/research-associate-bbsrc-dreamtime-865184"/>
+    <id>urn:jobwatch:eea5d3b3fffc</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-04 · score 62</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow in RNA Modification at University of Oslo, Norway</title>
+    <link href="https://researchersjob.com/postdoctoral-research-fellow-in-rna-modification/"/>
+    <id>urn:jobwatch:ad768cdee677</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Norway · Deadline 2027-01-07 · score 67</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral position in viral immunology at Lund University Virus Centre</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488853"/>
+    <id>urn:jobwatch:6a5446263e11</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 94</summary>
+  </entry>
+  <entry>
+    <title>University Lecturer in Neurobiology</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/488855"/>
+    <id>urn:jobwatch:52c0a92527ec</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 92</summary>
+  </entry>
+  <entry>
+    <title>Bioinformatics Research Scientist</title>
+    <link href="https://www.nature.com/naturecareers/job/12867844/bioinformatics-research-scientist/"/>
+    <id>urn:jobwatch:55577354fd12</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · International · Deadline 2027-02-15 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1</title>
+    <link href="https://www.nature.com/naturecareers/job/12866917/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/"/>
+    <id>urn:jobwatch:903aca38bea2</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · International · Deadline 2027-02-16 · score 80</summary>
+  </entry>
+  <entry>
+    <title>Bioinformatician in NGS at Clinical Genomics</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:997886/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:1a2ccfb66d03</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 49</summary>
+  </entry>
   <entry>
     <title>AIIMS Rishikesh Project Research Scientist-I Job | Life Sciences/Biotech PG with 3 Years or PhD, Rs 56,000 Apply by 19 Dec</title>
     <link href="https://www.biotecnika.org/2026/12/aiims-rishikesh-project-research-scientist/"/>
@@ -142,13 +205,6 @@
     <id>urn:jobwatch:830c0559013e</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>[junior] Biotecnika (life-science job news) · India · Deadline: see advert · score 43</summary>
-  </entry>
-  <entry>
-    <title>07 Dec 2026 Adv. 30/2026: Project Associate –I Applications are invited from suitable candidates (Indian Citizens) for four positions of Project Associate –I to work in the DST funded project</title>
-    <link href="https://www.rgcb.res.in/adv-2026-30"/>
-    <id>urn:jobwatch:f57bab3f5146</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[project] BRIC-RGCB Thiruvananthapuram · India · Deadline 2026-12-18 · score 44</summary>
   </entry>
   <entry>
     <title>JRF Life Sciences Job at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA | Apply by 25 Dec</title>
@@ -396,13 +452,6 @@
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 84</summary>
   </entry>
   <entry>
-    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
-    <link href="https://www.openpostdoc.org/position/865dc416-376d-443e-b32f-58967b8de8f3"/>
-    <id>urn:jobwatch:50dce250943d</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-04 · score 50</summary>
-  </entry>
-  <entry>
     <title>Senior Postdoctoral Research Assistant in Bioinformatics</title>
     <link href="https://www.jobs.ac.uk/job/DTZ130/senior-postdoctoral-research-assistant-in-bioinformatics"/>
     <id>urn:jobwatch:c3e5b2d729fa</id>
@@ -436,6 +485,13 @@
     <id>urn:jobwatch:4eff3c81b124</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-12 · score 100</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
+    <link href="https://www.openpostdoc.org/position/865dc416-376d-443e-b32f-58967b8de8f3"/>
+    <id>urn:jobwatch:50dce250943d</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-20 · score 50</summary>
   </entry>
   <entry>
     <title>Tenured Full Professor in Medical Microbiology</title>
@@ -977,20 +1033,6 @@
     <summary>[permanent] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 69</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Research Associate in Topological Data Analysis and Machine Learning at University of Augsburg &amp; MPI of Biochemistry</title>
-    <link href="https://researchersjob.com/postdoctoral-research-associate-in-topological-data/"/>
-    <id>urn:jobwatch:d33c0f6a5919</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2026-12-18 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Adv. 30/2026: Project Associate –I</title>
-    <link href="https://rgcb.res.in/adv-2026-30"/>
-    <id>urn:jobwatch:ad564eb06881</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[project] BRIC — work with us · India · Deadline 2026-12-18 · score 44</summary>
-  </entry>
-  <entry>
     <title>Assistant Researcher (Investigador Colaborador) I-PI 105-26</title>
     <link href="https://euraxess.ec.europa.eu/jobs/485671"/>
     <id>urn:jobwatch:2d1c3ce44487</id>
@@ -1010,47 +1052,5 @@
     <id>urn:jobwatch:fb76d4a64bd6</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-01 · score 62</summary>
-  </entry>
-  <entry>
-    <title>Advertisement (Hindi) ( 940.01 KB) View</title>
-    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf"/>
-    <id>urn:jobwatch:a2764d3547e7</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2027-01-04 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Research Associate in Epigenomics Imperial College London · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/e8f47790-fd93-4dd5-9082-910bdb628ba0"/>
-    <id>urn:jobwatch:ac3fd13fd497</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-06 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate (Darwin Tree of Life Project) Marine Biological Association of the UK · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/4c6401e5-4b53-40a6-bc84-6eb62396eb38"/>
-    <id>urn:jobwatch:a29b62e7a9eb</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-08 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Position: Predicting Gene Combinations that Reverse Autism-Associated Cell States – ETH Zurich</title>
-    <link href="https://researchersjob.com/postdoctoral-position-predicting-gene/"/>
-    <id>urn:jobwatch:f89d005daa78</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · abroad · Deadline 2027-01-15 · score 63</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow / Senior Research Fellow in Translational Genomic Informatics University of Southampton · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/6ab9136c-4855-4e49-894d-8d675d1656c0"/>
-    <id>urn:jobwatch:f4211fef94df</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[junior] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-22 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Faculty positions in International Center for Aging and Cancer</title>
-    <link href="https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:b7077d700592</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · International · Deadline 2027-02-07 · score 62</summary>
   </entry>
 </feed>
