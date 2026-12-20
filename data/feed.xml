@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-20T08:45:00Z</updated>
+  <updated>2026-12-20T17:30:41Z</updated>
   <entry>
     <title>Associate/Full Project Scientist – Protist Cultivation and Genomics – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·</title>
     <link href="https://www.openpostdoc.org/position/5e316f5c-62b9-4cc0-97fc-fcc70986f824"/>
@@ -11,11 +11,32 @@
     <summary>[project] OpenPostdoc — bioinformatics · International · Deadline 2027-01-04 · score 65</summary>
   </entry>
   <entry>
+    <title>Postdoctoral researcher in electrolyte and materials studies for LMFP batteries</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489020"/>
+    <id>urn:jobwatch:3f1356558289</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-22 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Artificial Intelligence and Machine Learning for Clinical Decision Support (re-advertisement)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489025"/>
+    <id>urn:jobwatch:bd992df48adf</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-24 · score 70</summary>
+  </entry>
+  <entry>
     <title>Novo Nordisk-Oxford Postdoctoral Research Fellow University of Oxford · Oxford ·</title>
     <link href="https://www.openpostdoc.org/position/da1dab04-ae10-41db-bb04-48053153e43b"/>
     <id>urn:jobwatch:c0e3a9d07006</id>
     <updated>2026-12-20T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-25 · score 50</summary>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-25 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Bioinformatics – The Y chromosome and piRNAs</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489024"/>
+    <id>urn:jobwatch:ac17209abf99</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 69</summary>
   </entry>
   <entry>
     <title>Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong ·</title>
@@ -1031,26 +1052,5 @@
     <id>urn:jobwatch:9bb5e4642e80</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <summary>[phd] Researchersjob.com · Austria · Deadline: see advert · score 42</summary>
-  </entry>
-  <entry>
-    <title>Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_2026</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485716"/>
-    <id>urn:jobwatch:86db5ae3f967</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-22 · score 45</summary>
-  </entry>
-  <entry>
-    <title>Doctoral Researcher in Functional Cancer Genomics</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418439/doctoral-researcher-in-functional-cancer-genomics/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:26e6663185be</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>[permanent] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Assistant Researcher (Investigador Colaborador) I-PI 105-26</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485671"/>
-    <id>urn:jobwatch:2d1c3ce44487</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>[other] EURAXESS (EU-wide) · Europe · Deadline 2026-12-22 · score 52</summary>
   </entry>
 </feed>

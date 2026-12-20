@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T14:15+05:30",
+  "updated": "2026-12-20T23:00+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,14 +10,14 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4921,
-   "open_matches": 477,
+   "total_indexed": 4935,
+   "open_matches": 480,
    "urgent": 77,
-   "new_this_run": 2,
+   "new_this_run": 3,
    "saved": 0,
    "permanent_india": 88,
    "postdoc_india": 19,
-   "postdoc_abroad": 233,
+   "postdoc_abroad": 236,
    "permanent_abroad": 56,
    "sources_ok": 161,
    "sources_total": 209
@@ -722,6 +722,33 @@
    "new": false,
    "details": "Job Summary Cornell University’s Department of Microbiology in the College of Agriculture and Life Sciences (CALS) is seeking a highly collaborative scholar for a tenure-track Assistant Professor position. This role is part of a strategic cohort hire titled Harnessing the Power of Synthetic Biology , focusing on using bacteria to address 21st-century challenges in health, industry, and the environment. The successful candidate will join an inclus",
    "details_checked": true
+  },
+  {
+   "id": "dbaa7211def1",
+   "title": "Britton Postdoctoral Fellowship in Statistics at McMaster University, Canada",
+   "url": "https://researchersjob.com/britton-postdoctoral-fellowship-in-statistics/",
+   "context": "Britton Postdoctoral Fellowship 2027 at McMaster University, Canada, in model-based clustering and statistical learning. Salary at least $63,000 plus $4,000 research grant. Last date: 21 December 2026.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-20",
+   "deadline": "2026-12-21",
+   "details": "The Department of Mathematics and Statistics at McMaster University , Hamilton, Canada, invites applications for the Britton Postdoctoral Fellowship 2027 . The fellow will work in model-based clustering and statistical learning, with opportunities to collaborate across the department. Designation Britton Postdoctoral Fellow Research Area Statistics, model-based clustering, statistical learning Location McMaster University, Hamilton, Ontario, Cana … Official CANSSI Ontario / McMaster Britton Fellowship page Explore more Postdoc Jobs | Postdoc Abroad | PhD Positions Check the Postdoctoral Job Board for the latest openings.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Canada",
+   "kw_score": 20,
+   "matched": [
+    "statistics"
+   ],
+   "check_advt": false,
+   "score": 20,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "b57030e0178b",
@@ -5051,6 +5078,31 @@
    "new": false
   },
   {
+   "id": "f9622461382e",
+   "title": "Postdoctoral Fellow in Hydrology at University of Alabama CIROH",
+   "url": "https://researchersjob.com/postdoctoral-fellow-in-hydrology/",
+   "context": "CIROH Postdoctoral Fellow (531417) in hydrology at the University of Alabama, Tuscaloosa, USA. Last date: 31 December 2026.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-20",
+   "deadline": "2026-12-31",
+   "details": "The Cooperative Institute for Research to Operations in Hydrology ( CIROH ) at the University of Alabama invites applications for a Postdoctoral Fellow (531417) in Tuscaloosa, Alabama, USA. A second Postdoctoral Fellow opening (531418) is also listed by CIROH with the same closing date. Designation Postdoctoral Fellow – 531417 Research Area Hydrology, water resources, research to operations Location University of Alabama, Tuscaloosa, Alabama, USA … Publish research and present findings at scientific meetings. … Official University of Alabama CIROH Postdoctoral Fellow 531417 listing Explore more Postdoc Jobs | Postdoc Abroad | PhD Positions Check the Postdoctoral Job Board for the latest openings.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "136d18002132",
    "title": "Competition for the position of assistant professor (job offer no. 4010) (Ref. No. 4010)",
    "url": "https://euraxess.ec.europa.eu/jobs/483864",
@@ -5348,7 +5400,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "d4bb077ec96a",
@@ -5593,6 +5645,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "679ff8494151",
+   "title": "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue",
+   "url": "https://euraxess.ec.europa.eu/jobs/489028",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-01",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 35,
+   "matched": [],
+   "check_advt": false,
+   "score": 35,
+   "details": "20 Dec 2026 Job Information Organisation/Company Lunds universitet Department Lund University, Department of experimental medical science Research Field Mathematics Medical sciences Physics Researcher Profile Recognised Researcher (R2) First Stage Researcher (R1) Application Deadline 1 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by ",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "4f8f1c8a05c5",
@@ -6484,7 +6561,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1d2b43c62667",
@@ -7374,7 +7451,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "469aca208ce0",
@@ -7844,7 +7921,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "047c0c0da6f4",
@@ -9262,6 +9339,31 @@
    "new": false
   },
   {
+   "id": "6da0163c3131",
+   "title": "Researcher in History of Knowledge",
+   "url": "https://euraxess.ec.europa.eu/jobs/489027",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-08",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "20 Dec 2026 Job Information Organisation/Company Lunds universitet Department Lund University Research Field History » Other Researcher Profile Recognised Researcher (R2) Application Deadline 8 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Not Applicable Job Status Part-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "52dc4c7142b8",
    "title": "INST Recruitment for Biotech & Life Sciences Candidates – JRF Vacancy",
    "url": "https://www.biotecnika.org/2026/08/inst-recruitment-for-biotech-life-sciences-jrf-vacancy/",
@@ -9901,6 +10003,33 @@
    "new": false
   },
   {
+   "id": "cac83c624520",
+   "title": "Research assistant in immunology: immunodeficiency and cancer predisposition",
+   "url": "https://euraxess.ec.europa.eu/jobs/489022",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-10",
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 24,
+   "matched": [
+    "immunology"
+   ],
+   "check_advt": false,
+   "score": 24,
+   "details": "20 Dec 2026 Job Information Organisation/Company Karolinska Institutet (KI) Research Field Medical sciences » Medicine Researcher Profile First Stage Researcher (R1) Application Deadline 10 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Not Applicable Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Off … HERM is a research unit within the Department of Medicine Huddinge which brings together basic and clinical research competences to pursue cutting-edge research improving the understanding of mechanisms involved in normal and malignant hematopoiesis. … A) Essential requirements Master’s degree in in biotechnology, immunology, cell biology or similar Experience in immunology, stem cell or developmental biology Excellent proficiency of spoken and written English Strong organizational skills and detail-oriented Flow cytometry experience (multi-color) Extensive cell culture experience (cell lines and primary cells) B) Desired requirements Docu",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "89086a4d639c",
    "title": "Assistant Professor in the field of mathematical analysis, functional analysis, or dynamical systems",
    "url": "https://euraxess.ec.europa.eu/jobs/483926",
@@ -9924,6 +10053,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "872a68eed9c4",
+   "title": "Postdoctoral Researcher in Protometabolism at IMol Warsaw",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-protometabolism/",
+   "context": "Postdoctoral Researcher in protometabolism and origin of life at IMol, Polish Academy of Sciences, Warsaw, Poland. Salary approx. PLN 9,650 gross/month. Last date: 10 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-20",
+   "deadline": "2027-01-10",
+   "details": "The International Institute of Molecular Mechanisms and Machines ( IMol ), Polish Academy of Sciences, Warsaw, invites applications for a Postdoctoral Researcher in the group of Prof. Nicola de Franceschi, working on the origin of life and protometabolism. Designation Postdoctoral Researcher Research Area Origin of life, protometabolism, biochemistry, biophysics Location IMol, Polish Academy of Sciences, Warsaw, Poland Eligibility PhD in biology, … Official IMol postdoctoral listing on EURAXESS Explore more Postdoc Jobs | Postdoc Abroad | PhD Positions Check the Postdoctoral Job Board for the latest openings.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Poland",
+   "kw_score": 18,
+   "matched": [],
+   "check_advt": false,
+   "score": 18,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "05a428cedae1",
@@ -12725,6 +12879,33 @@
    "new": false
   },
   {
+   "id": "3f1356558289",
+   "title": "Postdoctoral researcher in electrolyte and materials studies for LMFP batteries",
+   "url": "https://euraxess.ec.europa.eu/jobs/489020",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-22",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 50,
+   "matched": [
+    "ngs"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "20 Dec 2026 Job Information Organisation/Company Uppsala universitet Department Uppsala University, Department of Chemistry - Ångström Laboratory Research Field Chemistry » Other Researcher Profile Recognised Researcher (R2) Application Deadline 22 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to s … 20 Dec 2026 Job Information Organisation/Company Uppsala universitet Department Uppsala University, Department of Chemistry - Ångström Laboratory Research Field Chemistry » Other Researcher Profile Recognised Researcher (R2) Application Deadline 22 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Are you interested in working with batteries of the future, with the support of competent and friendly colleagues in an internat",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "e73846b4fcf5",
    "title": "Research Fellow / Senior Research Fellow in Translational Genomic Informatics",
    "url": "https://www.timeshighereducation.com/unijobs/listing/418319/research-fellow-senior-research-fellow-in-translational-genomic-informatics/?LinkSource=PremiumListing",
@@ -12861,6 +13042,35 @@
    "new": false
   },
   {
+   "id": "bd992df48adf",
+   "title": "Postdoc in Artificial Intelligence and Machine Learning for Clinical Decision Support (re-advertisement)",
+   "url": "https://euraxess.ec.europa.eu/jobs/489025",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-24",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 70,
+   "matched": [
+    "artificial intelligence",
+    "biostatistic",
+    "machine learning"
+   ],
+   "check_advt": false,
+   "score": 70,
+   "details": "20 Dec 2026 Job Information Organisation/Company Aalborg Universitet Department The Faculty of Engineering and Science, Department of Materials and Production, Section of Applied Systems Research, Artificial Intelligence for Operations Research Research Field Technology Researcher Profile Recognised Researcher (R2) Application Deadline 24 Jan 2027 - 22:59 (UTC) Country Denmark Type of Contract Temporary Job Status Full-time Is the job funded thro … The candidate will collaborate closely with a multidisciplinary and international team, including clinical researchers (radiologists and oncologists), AI/ML researchers, and biostatisticians. … Experience working with clinical data and medical image or participating in projects within a clinical context, including the integration of heterogeneous clinical data and the validation of developed AI/ML-based solutions in real-world clinical settings, will also be considered an advantage. … Your competencies You should demonstrate a strong computational profile and hands-on experience working with complex datasets, alongside high proficiency in ",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "57f9000f09e3",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/?LinkSource=PremiumListing",
@@ -12899,7 +13109,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "International",
+   "country": "United Kingdom",
    "kw_score": 50,
    "matched": [
     "bioinformatic"
@@ -12912,7 +13122,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "9d27c393557c",
@@ -14224,6 +14434,33 @@
    "new": false
   },
   {
+   "id": "ac17209abf99",
+   "title": "Postdoctoral Researcher in Bioinformatics – The Y chromosome and piRNAs",
+   "url": "https://euraxess.ec.europa.eu/jobs/489024",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-01",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 69,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 69,
+   "details": "20 Dec 2026 Job Information Organisation/Company Copenhagen University Hospital - Rigshospitalet Research Field Biological sciences Researcher Profile Recognised Researcher (R2) Application Deadline 1 Feb 2027 - 23:00 (UTC) Country Denmark Type of Contract To be defined Job Status Full-time Hours Per Week To be defined Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position  … 20 Dec 2026 Job Information Organisation/Company Copenhagen University Hospital - Rigshospitalet Research Field Biological sciences Researcher Profile Recognised Researcher (R2) Application Deadline 1 Feb 2027 - 23:00 (UTC) Country Denmark Type of Contract To be defined Job Status Full-time Hours Per Week To be defined Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description The Almstrup group at the Department of Growth and Reproduction, Copenhagen University Hospital – Rigshospitalet, Denmark, is seeking a skille",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "ceeb916edb5d",
    "title": "Research Scientist: Organic Chemistry & High-Throughput Dye Development | Deep Tech Spin-off",
    "url": "https://euraxess.ec.europa.eu/jobs/488352",
@@ -14848,6 +15085,31 @@
    "new": false
   },
   {
+   "id": "3ba161826794",
+   "title": "2-5 PhD-candidate positions in Social Work",
+   "url": "https://euraxess.ec.europa.eu/jobs/489029",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-08",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "20 Dec 2026 Job Information Organisation/Company Lunds universitet Department Lund University Research Field Sociology Researcher Profile First Stage Researcher (R1) Application Deadline 8 Feb 2027 - 22:59 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Des … Both Swedish and English are used as languages within the PhD-programme, seminars and meetings.",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "cd74d59f7844",
    "title": "Internship at P&G",
    "url": "https://www.biotecnika.org/2026/11/p-g-r-d-internship-mumbai/",
@@ -15201,6 +15463,31 @@
    "new": false
   },
   {
+   "id": "5d2a36972845",
+   "title": "Postdoctoral Fellowship in Chronic Pain Research in Canada",
+   "url": "https://researchersjob.com/postdoctoral-fellowship-in-chronic-pain-research/",
+   "context": "$70,000 Postdoctoral Fellow salary award in chronic pain research at the Chronic Pain Centre of Excellence for Canadian Veterans, Canada. Last date: 16 February 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-20",
+   "deadline": "2027-02-16",
+   "details": "The Chronic Pain Centre of Excellence for Canadian Veterans invites applications for a Postdoctoral Fellow salary award supporting clinical, health services and policy research on chronic pain in Canadian Veterans. Designation Postdoctoral Fellow Research Area Chronic pain, clinical research, health services, health policy Location Canada Eligibility Postdoctoral researcher in a relevant clinical or health research field Salary $70,000 for one ye … Official Chronic Pain Centre of Excellence funding page Explore more Postdoc Jobs | Postdoc Abroad | PhD Positions Check the Postdoctoral Job Board for the latest openings.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Canada",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "c2d62b804f77",
    "title": "Associate Senior Lecturer (Assistant Professor) in Biological Control",
    "url": "https://euraxess.ec.europa.eu/jobs/488415",
@@ -15301,6 +15588,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "f35f1f7a0fe9",
+   "title": "Postdoctoral scholarship (2 years) within 3D X-ray characterisation of biochar for sustainable phosphorus recycling",
+   "url": "https://euraxess.ec.europa.eu/jobs/489026",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-18",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 35,
+   "matched": [],
+   "check_advt": false,
+   "score": 35,
+   "details": "20 Dec 2026 Job Information Organisation/Company Umeå universitet stipendiemodul Department Faculty of Science and Technology, Department of Applied Physics and Electronics Research Field Physics » Applied physics Researcher Profile First Stage Researcher (R1) Application Deadline 18 Feb 2027 - 22:59 (UTC) Country Sweden Type of Contract Not Applicable Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded ",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "2c6715647e9e",
@@ -18676,7 +18988,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0f2f75b89779",
@@ -18921,6 +19233,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "5bbd31d273df",
+   "title": "Postdoctoral Researcher in Number Theory & Arithmetic Geometry",
+   "url": "https://euraxess.ec.europa.eu/jobs/489023",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-12-19",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 35,
+   "matched": [],
+   "check_advt": false,
+   "score": 35,
+   "details": "20 Dec 2026 Job Information Organisation/Company University of Luxembourg Research Field Mathematics » Algebra Mathematics » Number theory Researcher Profile Recognised Researcher (R2) Application Deadline 19 Dec 2027 - 06:13 (UTC) Country Luxembourg Type of Contract Permanent Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infr",
+   "details_checked": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "cc753290e72f",
@@ -24853,7 +25190,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": true,
    "new": false,
@@ -24879,7 +25216,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": true,
    "new": false
@@ -27194,7 +27531,7 @@
    "details": "Skip to main content People Faculty RCB Faculty Adjunct Faculty Staff Management Administration Academics Technical Young Researchers Project BBB ATPC IBDC HRD BSU Consultants Academics Consultants Technical Consultants Resource Corner eLibrary Annual reports Careers in Life Science Opportunities Work with Us News & Events RCB News Upcoming Events Research Highlights Past Events Awards & Honours Seminars Workshops Technologies@RCB Alumni Outreach … Beena Pillai National Institute of Biomedical genomics (NIBMG) Dr.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false
@@ -31344,7 +31681,7 @@
    "details": "Skip to main content People Faculty RCB Faculty Adjunct Faculty Staff Management Administration Academics Technical Young Researchers Project BBB ATPC IBDC HRD BSU Consultants Academics Consultants Technical Consultants Resource Corner eLibrary Annual reports Careers in Life Science Opportunities Work with Us News & Events RCB News Upcoming Events Research Highlights Past Events Awards & Honours Seminars Workshops Technologies@RCB Alumni Outreach",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false
@@ -40215,7 +40552,7 @@
    "score": 10,
    "details_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false,
@@ -46449,31 +46786,6 @@
    "new": false
   },
   {
-   "id": "d2a64124501d",
-   "title": "Jobs/ Recruitments",
-   "url": "https://www.niper.gov.in/jobs",
-   "context": "RECRUITMENT NOTICE: ADVERTISEMENT FOR ONLINE RECRUITMENT FOR NON-FACULTY POST \"Deputy Registrar (Finance & Accounts)\" (Advt. No. 24/2026; Dated: 08-Aug-2026)",
-   "source_id": "niper",
-   "source_name": "NIPER Mohali",
-   "published": null,
-   "deadline": null,
-   "category": "permanent",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 10,
-   "matched": [],
-   "check_advt": false,
-   "score": 10,
-   "details": " ORGANISATION CHART : ADMINISTRATIVE STRUCTURE \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNIPER COUNCIL \nBoard of Governors (BOGs)  \nAssociate Dean  \n(Academics Affairs) \nDean \nDirector \nRegistrar \nAssociate Dean  \n(Students Affairs) \nHoDs/Departmental  \nIn-charges \nEstablishment Section Stores & Purchase Section \nFinance & Accounts \nSection  \nEngineering Section \nAcademics & \nExamination Section \nHindi cell \nGuest House\n  \nSecurity & Estate\n  \nLegal",
-   "details_checked": true,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "match": false,
-   "new": false
-  },
-  {
    "id": "c341064031a2",
    "title": "Post-doctoral fellow in Physics; Nanofocused X-ray Methods for Ferroelectric Domain Dynamics (PA2026/3013)",
    "url": "https://lu.varbi.com/en/what:job/jobID:981019/type:job/where:4/apply:1",
@@ -46527,7 +46839,7 @@
    "id": "e188d5d31612",
    "title": "Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
    "url": "https://jipmer.edu.in/announcement/recruitment-advertisement-posts-project-research-scientist-iii-project-research",
-   "context": "Jobs: Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nurse-II under the ICMR-Funded HUMANE Study – JIPMER, Puducherry.",
+   "context": "Announcement Jobs Recruitment Advertisement for the Posts of Project Research Scientist-III, Project Research Scientist-II, Project Technical Support-III and Project Nu...",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -47586,7 +47898,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1b2c4b61265d",
@@ -47611,7 +47923,7 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ecaf0c3589b4",
@@ -48245,6 +48557,31 @@
    "check_advt": false,
    "score": 3,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "d2a64124501d",
+   "title": "Jobs/ Recruitments",
+   "url": "https://www.niper.gov.in/jobs",
+   "context": "Jobs/ Recruitments Research",
+   "source_id": "niper",
+   "source_name": "NIPER Mohali",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "details": " ORGANISATION CHART : ADMINISTRATIVE STRUCTURE \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNIPER COUNCIL \nBoard of Governors (BOGs)  \nAssociate Dean  \n(Academics Affairs) \nDean \nDirector \nRegistrar \nAssociate Dean  \n(Students Affairs) \nHoDs/Departmental  \nIn-charges \nEstablishment Section Stores & Purchase Section \nFinance & Accounts \nSection  \nEngineering Section \nAcademics & \nExamination Section \nHindi cell \nGuest House\n  \nSecurity & Estate\n  \nLegal",
+   "details_checked": true,
+   "first_seen": "2026-11-03",
    "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
@@ -55154,7 +55491,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false
@@ -55177,7 +55514,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false
@@ -62799,7 +63136,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "open",
    "match": false,
    "new": false
@@ -81118,6 +81455,29 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "9b3f8d962be3",
+   "title": "PhD researcher in International and European Law",
+   "url": "https://euraxess.ec.europa.eu/jobs/489021",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "86a4bd3a7d93",
