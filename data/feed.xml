@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-21T09:41:57Z</updated>
+  <updated>2026-12-21T21:18:52Z</updated>
+  <entry>
+    <title>Associate Professor in Machine Learning (ref 313886)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489302"/>
+    <id>urn:jobwatch:a846641cb21e</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-17 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellowship in Cancer Immunotherapy (ref 312212)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489305"/>
+    <id>urn:jobwatch:2119cf0086c6</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-05 · score 84</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Position: Bioinformatics</title>
     <link href="https://euraxess.ec.europa.eu/jobs/489078"/>
@@ -942,34 +956,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>Recruitment of Administrative &amp; Technical Staff - Direct Recruitment Basis Apply Online Pay Fees</title>
-    <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-815-apply online2.pdf"/>
-    <id>urn:jobwatch:2dad7e57115f</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2026-12-21 · score 44</summary>
-  </entry>
-  <entry>
-    <title>( 89.90 KB )</title>
-    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-505-apply online2.pdf"/>
-    <id>urn:jobwatch:1287fe72c27a</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2026-12-21 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Recruitment of Administrative &amp; Technical Staff - Direct Recruitment Basis Apply Online Pay Fees</title>
-    <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-284-pay fees2.pdf"/>
-    <id>urn:jobwatch:4e9e8c76e585</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2026-12-21 · score 40</summary>
-  </entry>
-  <entry>
-    <title>( 286.51 KB )</title>
-    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-348-pay fees2.pdf"/>
-    <id>urn:jobwatch:3b3efe076935</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2026-12-21 · score 40</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral Research Assistant in Computational Microbiome Science</title>
     <link href="https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science"/>
     <id>urn:jobwatch:d469645138a5</id>
@@ -1052,5 +1038,19 @@
     <id>urn:jobwatch:86db5ae3f967</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-22 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Doctoral Researcher in Functional Cancer Genomics</title>
+    <link href="https://www.timeshighereducation.com/unijobs/listing/418439/doctoral-researcher-in-functional-cancer-genomics/?LinkSource=PremiumListing"/>
+    <id>urn:jobwatch:26e6663185be</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>[permanent] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Assistant Researcher (Investigador Colaborador) I-PI 105-26</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485671"/>
+    <id>urn:jobwatch:2d1c3ce44487</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>[other] EURAXESS (EU-wide) · Europe · Deadline 2026-12-22 · score 52</summary>
   </entry>
 </feed>
