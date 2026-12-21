@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-20 23:00
+## Live stats · updated 2026-12-21 15:11
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **480** |
+| 🎯 Open matches | **475** |
 | 🏛️ Permanent posts — India | **88** |
 | 🔬 Postdocs / fellowships — India | **19** |
-| ✈️ Postdocs / fellowships — abroad | **236** |
+| ✈️ Postdocs / fellowships — abroad | **233** |
 | 🌍 Permanent / faculty — abroad | **56** |
-| ⏰ Closing within 14 days | **77** |
-| 🆕 New this run | **3** |
-| 📡 Sources working | **161 / 209** |
+| ⏰ Closing within 14 days | **96** |
+| 🆕 New this run | **2** |
+| 📡 Sources working | **156 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Assistant/Associate Project Scientist – Microbial Genetics and Microbiome Engineering – In](https://www.openpostdoc.org/position/253ebb3b-3831-41d4-ac6a-56726be29bb7) | project | International | 2026-12-20 |
-| 🔴 **0d** | [Research Associate in T Cell Immunology & CRISPR Functional Genomics (Fixed Term) Universi](https://www.openpostdoc.org/position/d900aeed-f730-40c6-8fc0-213c3664a725) | postdoc | United Kingdom | 2026-12-20 |
-| 🔴 **0d** | [University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary posit](https://euraxess.ec.europa.eu/jobs/487076) | other | Austria | 2026-12-20 |
-| 🔴 **0d** | [Research Fellow ( Ophthalmic Education and Knowledge Exchange) University College London ·](https://www.openpostdoc.org/position/fc0a9095-22b5-4b8b-9d77-4f99765c80a2) | postdoc | United Kingdom | 2026-12-20 |
-| 🔴 **0d** | [PhD Position in Molecular Microbiology at LMU Munich, Germany](https://researchersjob.com/phd-position-in-molecular-microbiology-3/) | phd | Germany | 2026-12-20 |
-| 🔴 **1d** | [Postdoctoral Fellow in Microbial Evolution Stockholm University](https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution/) | postdoc | Sweden | 2026-12-21 |
-| 🔴 **1d** | [Recruitment of Administrative & Technical Staff - Direct Recruitment Basis Apply Online Pa](https://nabi.res.in/backend/web/img/jobs/addendum/jobs-815-apply online2.pdf) | permanent | India | 2026-12-21 |
-| 🔴 **1d** | [( 89.90 KB )](https://nabi.res.in/backend/web/img/jobs/jobs-505-apply online2.pdf) | permanent | India | 2026-12-21 |
-| 🔴 **1d** | [Postdoctoral scholarship (2 years) within Discrete Mathematics](https://euraxess.ec.europa.eu/jobs/478779) | postdoc | Sweden | 2026-12-21 |
-| 🔴 **1d** | [Recruitment of Administrative & Technical Staff - Direct Recruitment Basis Apply Online Pa](https://nabi.res.in/backend/web/img/jobs/addendum/jobs-284-pay fees2.pdf) | permanent | India | 2026-12-21 |
-| 🔴 **1d** | [( 286.51 KB )](https://nabi.res.in/backend/web/img/jobs/jobs-348-pay fees2.pdf) | permanent | India | 2026-12-21 |
-| 🔴 **2d** | [Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)](https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
-| 🔴 **2d** | [Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)](https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
-| 🔴 **2d** | [Postdoctoral Research Assistant in Computational Microbiome Science](https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science) | postdoc | United Kingdom | 2026-12-22 |
-| 🔴 **2d** | [Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Be](https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647) | postdoc | International | 2026-12-22 |
+| 🔴 **0d** | [Postdoctoral Fellow in Microbial Evolution Stockholm University](https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution/) | postdoc | Sweden | 2026-12-21 |
+| 🔴 **0d** | [Recruitment of Administrative & Technical Staff - Direct Recruitment Basis Apply Online Pa](https://nabi.res.in/backend/web/img/jobs/addendum/jobs-815-apply online2.pdf) | permanent | India | 2026-12-21 |
+| 🔴 **0d** | [( 89.90 KB )](https://nabi.res.in/backend/web/img/jobs/jobs-505-apply online2.pdf) | permanent | India | 2026-12-21 |
+| 🔴 **0d** | [Postdoctoral scholarship (2 years) within Discrete Mathematics](https://euraxess.ec.europa.eu/jobs/478779) | postdoc | Sweden | 2026-12-21 |
+| 🔴 **0d** | [Recruitment of Administrative & Technical Staff - Direct Recruitment Basis Apply Online Pa](https://nabi.res.in/backend/web/img/jobs/addendum/jobs-284-pay fees2.pdf) | permanent | India | 2026-12-21 |
+| 🔴 **0d** | [( 286.51 KB )](https://nabi.res.in/backend/web/img/jobs/jobs-348-pay fees2.pdf) | permanent | India | 2026-12-21 |
+| 🔴 **1d** | [Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)](https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
+| 🔴 **1d** | [Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)](https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
+| 🔴 **1d** | [Postdoctoral Research Assistant in Computational Microbiome Science](https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science) | postdoc | United Kingdom | 2026-12-22 |
+| 🔴 **1d** | [Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Be](https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647) | postdoc | International | 2026-12-22 |
+| 🔴 **1d** | [Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tam](https://researchersjob.com/postdoctoral-research-fellow-in-ai-2/) | postdoc | Finland | 2026-12-22 |
+| 🔴 **1d** | [Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere](https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/) | postdoc | Finland | 2026-12-22 |
+| 🔴 **1d** | [Assistant Researcher (Investigador Colaborador) I-PI 105-26](https://euraxess.ec.europa.eu/jobs/485671) | other | Europe | 2026-12-22 |
+| 🔴 **1d** | [Assistant Professor in History and Philosophy of the Life Sciences](https://euraxess.ec.europa.eu/jobs/482070) | permanent | Netherlands | 2026-12-22 |
+| 🔴 **1d** | [Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_](https://euraxess.ec.europa.eu/jobs/485716) | postdoc | Europe | 2026-12-22 |
 <!-- STATS:END -->
 
 ---
