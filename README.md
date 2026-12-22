@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-22 15:04
+## Live stats · updated 2026-12-23 01:10
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **473** |
+| 🎯 Open matches | **466** |
 | 🏛️ Permanent posts — India | **83** |
-| 🔬 Postdocs / fellowships — India | **20** |
-| ✈️ Postdocs / fellowships — abroad | **233** |
-| 🌍 Permanent / faculty — abroad | **58** |
-| ⏰ Closing within 14 days | **100** |
-| 🆕 New this run | **7** |
-| 📡 Sources working | **163 / 209** |
+| 🔬 Postdocs / fellowships — India | **21** |
+| ✈️ Postdocs / fellowships — abroad | **228** |
+| 🌍 Permanent / faculty — abroad | **57** |
+| ⏰ Closing within 14 days | **93** |
+| 🆕 New this run | **3** |
+| 📡 Sources working | **152 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)](https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
-| 🔴 **0d** | [Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)](https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing) | postdoc | International | 2026-12-22 |
-| 🔴 **0d** | [Postdoctoral Research Assistant in Computational Microbiome Science](https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science) | postdoc | United Kingdom | 2026-12-22 |
-| 🔴 **0d** | [Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Be](https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647) | postdoc | International | 2026-12-22 |
-| 🔴 **0d** | [Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tam](https://researchersjob.com/postdoctoral-research-fellow-in-ai-2/) | postdoc | Finland | 2026-12-22 |
-| 🔴 **0d** | [Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere](https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/) | postdoc | Finland | 2026-12-22 |
-| 🔴 **0d** | [Assistant Researcher (Investigador Colaborador) I-PI 105-26](https://euraxess.ec.europa.eu/jobs/485671) | other | Europe | 2026-12-22 |
-| 🔴 **0d** | [Assistant Professor in History and Philosophy of the Life Sciences](https://euraxess.ec.europa.eu/jobs/482070) | permanent | Netherlands | 2026-12-22 |
-| 🔴 **0d** | [Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_](https://euraxess.ec.europa.eu/jobs/485716) | postdoc | Europe | 2026-12-22 |
-| 🔴 **0d** | [JRF Vacancies at BRIC-ILS / 17 Positions Available](https://www.biotecnika.org/2026/10/bric-ils-bhubaneswar-jrf-vacancy-phd-program-2026/) | junior | India | 2026-12-22 |
-| 🔴 **1d** | [Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology ](https://www.nature.com/naturecareers/job/12866060/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/) | permanent | International | 2026-12-23 |
-| 🔴 **1d** | [IISER Bhopal Project Research Scientist-I Job / M.Sc Biochemistry/Biotechnology, miRNA Ora](https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/) | project | India | 2026-12-23 |
-| 🔴 **1d** | [Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosqui](https://euraxess.ec.europa.eu/jobs/483850) | postdoc | Europe | 2026-12-23 |
-| 🔴 **1d** | [CALL FOR APPLICATIONS FOR THE RECRUITMENT OF AN ASSOCIATE RESEARCHER AT THE FUNDACIÓN DE I](https://euraxess.ec.europa.eu/jobs/486228) | other | Spain | 2026-12-23 |
-| 🔴 **2d** | [Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong](https://www.openpostdoc.org/position/12bdc40a-799c-421b-baba-f203f47039be) | postdoc | Hong Kong | 2026-12-24 |
+| 🔴 **0d** | [Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology ](https://www.nature.com/naturecareers/job/12866060/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/) | permanent | International | 2026-12-23 |
+| 🔴 **0d** | [IISER Bhopal Project Research Scientist-I Job / M.Sc Biochemistry/Biotechnology, miRNA Ora](https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/) | project | India | 2026-12-23 |
+| 🔴 **0d** | [Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosqui](https://euraxess.ec.europa.eu/jobs/483850) | postdoc | Europe | 2026-12-23 |
+| 🔴 **0d** | [CALL FOR APPLICATIONS FOR THE RECRUITMENT OF AN ASSOCIATE RESEARCHER AT THE FUNDACIÓN DE I](https://euraxess.ec.europa.eu/jobs/486228) | other | Spain | 2026-12-23 |
+| 🔴 **1d** | [Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong](https://www.openpostdoc.org/position/12bdc40a-799c-421b-baba-f203f47039be) | postdoc | Hong Kong | 2026-12-24 |
+| 🔴 **2d** | [CAES - Postdoc in Soil Molecular Biology and Microbial Diversity](https://www.timeshighereducation.com/unijobs/listing/418029/caes-postdoc-in-soil-molecular-biology-and-microbial-diversity/?LinkSource=PremiumListing) | postdoc | International | 2026-12-25 |
+| 🔴 **2d** | [Postdoctoral or PhD Position in Computational Genomics – RWTH Aachen University, Germany](https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics-2/) | postdoc | Germany | 2026-12-25 |
+| 🔴 **2d** | [ICGEB Recruitment 2026: 03 Research Associate (RA-I) Positions in Space Biotechnology, Ind](https://researchersjob.com/03-research-associate-ra-i-positions/) | postdoc | India | 2026-12-25 |
+| 🔴 **2d** | [Research Associate (RA-I) at ICGEB New Delhi / Apply Online Here](https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/) | postdoc | India | 2026-12-25 |
+| 🔴 **2d** | [Project Research Scientist & Technical Support Vacancies at JNU, New Delhi, India](https://researchersjob.com/project-research-scientist-technical-support/) | project | India | 2026-12-25 |
+| 🔴 **2d** | [Postdoctoral or PhD Position in Computational Genomics at RWTH Aachen University, Germany](https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics/) | postdoc | Germany | 2026-12-25 |
+| 🔴 **2d** | [JRF Life Sciences Job at IISER Thiruvananthapuram / DBT Project Heart Disease Genomics / R](https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jrf-job-2026/) | junior | India | 2026-12-25 |
+| 🔴 **3d** | [TMC HBCH&RC Muzaffarpur Project Research Scientist-I (Non-Medical) Walk-in 28 Dec 2026 / M](https://www.biotecnika.org/2026/12/tmc-muzaffarpur-project-research-scientist-jobs-2026/) | project | India | 2026-12-26 |
+| 🟠 **4d** | [Postdoctoral researcher - First Team - Maciej Cieśla group 12/2026](https://euraxess.ec.europa.eu/jobs/484627) | postdoc | Europe | 2026-12-27 |
+| 🟠 **4d** | [Project Research Scientist-II (Non-Medical) in Radiogenomics and AI at IIT Hyderabad](https://researchersjob.com/project-research-scientist-ii-iit-hyderabad/) | project | India | 2026-12-27 |
 <!-- STATS:END -->
 
 ---

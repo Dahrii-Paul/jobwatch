@@ -2,7 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-22T09:34:18Z</updated>
+  <updated>2026-12-22T19:40:12Z</updated>
+  <entry>
+    <title>Research Fellow (Infection Biology)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB216/research-fellow-infection-biology"/>
+    <id>urn:jobwatch:f4c9e29ca744</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-11 · score 62</summary>
+  </entry>
+  <entry>
+    <title>Research Associate - Bornelöv Group (Fixed Term)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term"/>
+    <id>urn:jobwatch:1a729517bb60</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-20 · score 92</summary>
+  </entry>
+  <entry>
+    <title>BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/nipgr-research-associate-jobs-walk-in-2027/"/>
+    <id>urn:jobwatch:fd37ad7b042a</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline: see advert · score 50</summary>
+  </entry>
   <entry>
     <title>Project Research Scientist-II (Non-Medical) in Radiogenomics and AI at IIT Hyderabad</title>
     <link href="https://researchersjob.com/project-research-scientist-ii-iit-hyderabad/"/>
@@ -1005,13 +1026,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>Postdoctoral Research Assistant in Computational Microbiome Science</title>
-    <link href="https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science"/>
-    <id>urn:jobwatch:d469645138a5</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2026-12-22 · score 84</summary>
-  </entry>
-  <entry>
     <title>CALL FOR APPLICATIONS FOR THE RECRUITMENT OF AN ASSOCIATE RESEARCHER AT THE FUNDACIÓN DE INVESTIGACIÓN BIOMÉDICA DEL HOSPITAL UNIVERSITARIO DE LA PRINCESA</title>
     <link href="https://euraxess.ec.europa.eu/jobs/486228"/>
     <id>urn:jobwatch:74be37cfc07f</id>
@@ -1038,19 +1052,5 @@
     <id>urn:jobwatch:e179b917bd98</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · Finland · Deadline 2027-01-10 · score 77</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Functional Cancer Genomics</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418480/postdoctoral-researcher-in-functional-cancer-genomics/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:2f0d5cea2d9b</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Finland · Deadline 2027-01-15 · score 77</summary>
-  </entry>
-  <entry>
-    <title>Multiple Research Positions at National Centre for Cell Science, Pune | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/12/nccs-pune-recruitment-2026/"/>
-    <id>urn:jobwatch:4545a322ccac</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2029-11-04 · score 55</summary>
   </entry>
 </feed>

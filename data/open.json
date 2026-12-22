@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T15:04+05:30",
+  "updated": "2026-12-23T01:10+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,302 +10,20 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5005,
-   "open_matches": 473,
-   "urgent": 100,
-   "new_this_run": 7,
+   "total_indexed": 5038,
+   "open_matches": 466,
+   "urgent": 93,
+   "new_this_run": 3,
    "saved": 0,
    "permanent_india": 83,
-   "postdoc_india": 20,
-   "postdoc_abroad": 233,
-   "permanent_abroad": 58,
-   "sources_ok": 163,
+   "postdoc_india": 21,
+   "postdoc_abroad": 228,
+   "permanent_abroad": 57,
+   "sources_ok": 152,
    "sources_total": 209
   }
  },
  "jobs": [
-  {
-   "id": "16e8203550b7",
-   "title": "Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses)",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418196/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses) Tampere (Kaupunki), Pirkanmaa (FI) A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month. TAMPERE UNIVERSITY We are looking for a Postdoctoral Research Fellow specializing in AI and Mechanistic Modelling of Biological Responses ... View details Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses) 9 days ago",
-   "source_id": "thejobs",
-   "source_name": "Times Higher Education Jobs",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "International",
-   "kw_score": 92,
-   "matched": [
-    "bioinformatic",
-    "multi-omics",
-    "systems biology"
-   ],
-   "check_advt": false,
-   "score": 92,
-   "details": "Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses) Employer TAMPERE UNIVERSITY Location Tampere (Kaupunki), Pirkanmaa (FI) Salary A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month. Closing date 22 Dec 2026 View more categories View less categories Academic Discipline Biological Sciences , Life sciences Job Type Academic Posts , Research Fellowships , Postdocs Contract Type Fixed Te … The Faculty of Medicine and Health Technology (MET) brings together biomedical sciences, health technology and clinical research. … FHAIVE combines systems biology, toxicology, bioinformatics, artificial intelligence, multi-omics and human-relevant New Approach Methodologies (NAMs). … The position connects advanced AI/ML with network science, systems biology and human-relevant experimental evidence to predict biological responses across molecular, cellular, tissue and individual scales. … The primary data modalities are molecular, multi-omics, cellular, clinical, phenotypic and exposure data.",
-   "details_checked": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "8aed6bb246dc",
-   "title": "Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics)",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418197/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics) Tampere (Kaupunki), Pirkanmaa (FI) A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month. TAMPERE UNIVERSITY We are looking for a Postdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics to join our FHAIVE research group. View details Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics) 9 days ago",
-   "source_id": "thejobs",
-   "source_name": "Times Higher Education Jobs",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "International",
-   "kw_score": 87,
-   "matched": [
-    "immunology",
-    "multi-omics"
-   ],
-   "check_advt": false,
-   "score": 87,
-   "details": "Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics) Employer TAMPERE UNIVERSITY Location Tampere (Kaupunki), Pirkanmaa (FI) Salary A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month. Closing date 22 Dec 2026 View more categories View less categories Academic Discipline Biological Sciences , Life sciences Job Type Academic Posts , Research Fellowships , Postdocs Contract Type Fixed Term H … Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics) Employer TAMPERE UNIVERSITY Location Tampere (Kaupunki), Pirkanmaa (FI) Salary A typical starting salary of Postdoctoral Researcher is around 4000-4200 EUR/month. … Send job Job Details Company Job Details We are looking for a Postdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics, to join our FHAIVE research group at the Faculty of Medicine and Health Technology (MET). … The Faculty of Medicine and Health Technology (MET) brings together biomedical sciences, health technology and clinical research. … FHAIVE combines syste",
-   "details_checked": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "d469645138a5",
-   "title": "Postdoctoral Research Assistant in Computational Microbiome Science",
-   "url": "https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science",
-   "context": "Postdoctoral Research Assistant in Computational Microbiome Science Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS) University of Oxford Location: Oxford Salary: £40,178 to £48,700 per annum: Grade 7 Date Placed: 09 Dec Closes 22 Dec Save",
-   "source_id": "jobsacuk",
-   "source_name": "jobs.ac.uk (UK)",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "United Kingdom",
-   "kw_score": 84,
-   "matched": [
-    "bioinformatic",
-    "computational biology",
-    "metagenomic"
-   ],
-   "check_advt": false,
-   "score": 84,
-   "details": "Skip to main content Back to search results Postdoctoral Research Assistant in Computational Microbiome Science University of Oxford - Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS) Location: Oxford Salary: £40,178 to £48,700 per annum: Grade 7 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 9th December 2026 Closes: 22nd December 2026 Job Ref: 190358 Grade 7: Salary in the range of £40,178- … Computational Biology, Bioinformatics, Data Science, Computer Science, Microbiome Science or a related field). … You will have specialist knowledge in the computational analysis of microbiome data, including one or more of shotgun metagenomics, metatranscriptomics, metabolomics or metaproteomics. … A strong academic track record relative to career stage, demonstrated through peer-reviewed publications and/or contributions to computational methods, software or bioinformatics resources, is essential. … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like to receive email commu",
-   "details_checked": true,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "098b31825a26",
-   "title": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley ·",
-   "url": "https://www.openpostdoc.org/position/cd4ac711-a607-46d9-8047-b8dfa915d647",
-   "context": "Postdoc Employee – Systems Biology – Molecular & Cell Biology University of California, Berkeley · Berkeley · closes 2026-12-22",
-   "source_id": "openpostdoc",
-   "source_name": "OpenPostdoc — bioinformatics",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "International",
-   "kw_score": 65,
-   "matched": [
-    "systems biology"
-   ],
-   "check_advt": false,
-   "score": 65,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "cd03e3cb3cf5",
-   "title": "Postdoctoral Research Fellow in AI and Mechanistic Modelling of Biological Responses – Tampere University, Finland",
-   "url": "https://researchersjob.com/postdoctoral-research-fellow-in-ai-2/",
-   "context": "Tampere University is inviting applications for a full-time Postdoctoral Research Fellow position specializing in AI and Mechanistic Modelling of Biological Responses. The…",
-   "source_id": "researchersjob",
-   "source_name": "Researchersjob.com",
-   "published": "2026-12-05",
-   "deadline": "2026-12-22",
-   "details": "Tampere University is inviting applications for a full-time Postdoctoral Research Fellow position specializing in AI and Mechanistic Modelling of Biological Responses . The position is hosted by the Finnish Hub for Development and Validation of Integrated Approaches (FHAIVE) within the Faculty of Medicine and Health Technology (MET) at the Kauppi Campus in Tampere, Finland. Overview Table Position Postdoctoral Research Fellow (Tutkijatohtori) Res … €4,000 – €4,200 per month (Job demands levels 5–6) Application Deadline December 22, 2026 (23:59 EET / UTC+2) Designation Postdoctoral Research Fellow (Tutkijatohtori) Research Area Artificial Intelligence, Machine Learning, Mechanistic Computational Modelling, Multi-omics, Systems Biology, Bioinformatics, Computational Toxicology, and New Approach Methodologies (NAMs). … Integrating multi-omics (transcriptomic, epigenomic, proteomic, metabolomic), exposure, and phenotypic data into predictive frameworks. … Collaborating with cross-disciplinary teams, including toxicologists, immunologists, computational biologists, and clinicians. … Publi",
-   "details_checked": true,
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "Finland",
-   "kw_score": 63,
-   "matched": [
-    "bioinformatic",
-    "computational biologist",
-    "epigenomic",
-    "multi-omics",
-    "systems biology",
-    "transcriptomic"
-   ],
-   "check_advt": false,
-   "score": 63,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "26aa6fb8607e",
-   "title": "Postdoctoral Research Fellow in Computational Systems Immunology and Multi-omics – Tampere University, Finland",
-   "url": "https://researchersjob.com/postdoctoral-research-fellow-in-computational-systems/",
-   "context": "Tampere University invites applications for a Postdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics to join the Finnish Hub for…",
-   "source_id": "researchersjob",
-   "source_name": "Researchersjob.com",
-   "published": "2026-12-06",
-   "deadline": "2026-12-22",
-   "details": "Tampere University invites applications for a Postdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics to join the Finnish Hub for Development and Validation of Integrated Approaches (FHAIVE) research group at the Faculty of Medicine and Health Technology (MET). This full-time, fixed-term position offers an exceptional opportunity to investigate how chemical and pharmacological exposures affect human health th … Tampere University invites applications for a Postdoctoral Research Fellow specializing in Computational Systems Immunology and Multi-omics to join the Finnish Hub for Development and Validation of Integrated Approaches (FHAIVE) research group at the Faculty of Medicine and Health Technology (MET). … Position Overview Feature Details Designation Postdoctoral Research Fellow (Tutkijatohtori) Research Area Computational Systems Immunology, Multi-omics, Molecular Epidemiology & Toxicology Host Institution Tampere University (Faculty of Medicine and Health Technology – MET) Research Group FHAIVE (Finnish Hub for Development and Validation of I",
-   "details_checked": true,
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "Finland",
-   "kw_score": 54,
-   "matched": [
-    "immunology",
-    "multi-omics"
-   ],
-   "check_advt": false,
-   "score": 54,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "2d1c3ce44487",
-   "title": "Assistant Researcher (Investigador Colaborador) I-PI 105-26",
-   "url": "https://euraxess.ec.europa.eu/jobs/485671",
-   "context": "",
-   "source_id": "euraxess",
-   "source_name": "EURAXESS (EU-wide)",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "other",
-   "contract": false,
-   "region": "abroad",
-   "country": "Europe",
-   "kw_score": 52,
-   "matched": [
-    "bioinformatic",
-    "metagenomic"
-   ],
-   "check_advt": false,
-   "score": 52,
-   "details": "Dear User, please be advised that the EURAXESS and HR Excellence in Research portals will be unavailable for scheduled maintenance on 08 Dec 2026, from 09:00 to 14:00 CET . We apologize for any inconvenience this may cause and appreciate your understanding. 7 Dec 2026 Job Information Organisation/Company Universidad de Alicante Department Department of Physiology, Genetics and Microbiology Research Field Biological sciences » Biodiversity Researc … Not have been dismissed, following disciplinary proceedings, from the service of public administrations, public universities or constitutional or statutory bodies, nor have been totally or specially disqualified from public service by a court decision. … therefore, candidates are advised to check the UA website for the latest updates on weather warnings. … · Bioinformatic and statistical analysis of the genomic and metagenomic data obtained. … · Bioinformatic analysis of microbial genomes and metagenomes.",
-   "details_checked": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "0721e3fe6ab2",
-   "title": "Assistant Professor in History and Philosophy of the Life Sciences",
-   "url": "https://euraxess.ec.europa.eu/jobs/482070",
-   "context": "",
-   "source_id": "euraxess",
-   "source_name": "EURAXESS (EU-wide)",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "permanent",
-   "contract": false,
-   "region": "abroad",
-   "country": "Netherlands",
-   "kw_score": 45,
-   "matched": [
-    "life sciences"
-   ],
-   "check_advt": false,
-   "score": 45,
-   "details": "21 Nov 2026 Job Information Organisation/Company Utrecht University Research Field History » History of philosophy History » History of science Researcher Profile Leading Researcher (R4) Established Researcher (R3) Application Deadline 22 Dec 2026 - 22:59 (UTC) Country Netherlands Type of Contract Temporary Job Status Not Applicable Hours Per Week 40.0 Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is  … We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology.",
-   "details_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-22",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "86db5ae3f967",
-   "title": "Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_2026",
-   "url": "https://euraxess.ec.europa.eu/jobs/485716",
-   "context": "",
-   "source_id": "euraxess",
-   "source_name": "EURAXESS (EU-wide)",
-   "published": null,
-   "deadline": "2026-12-22",
-   "category": "postdoc",
-   "contract": false,
-   "region": "abroad",
-   "country": "Europe",
-   "kw_score": 45,
-   "matched": [
-    "artificial intelligence"
-   ],
-   "check_advt": false,
-   "score": 45,
-   "details": "Dear User, please be advised that the EURAXESS and HR Excellence in Research portals will be unavailable for scheduled maintenance on 08 Dec 2026, from 09:00 to 14:00 CET . We apologize for any inconvenience this may cause and appreciate your understanding. 7 Dec 2026 Job Information Organisation/Company Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa Research Field Geography Researcher Profile First Stage Researcher ",
-   "details_checked": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
-   "id": "06c90edc47aa",
-   "title": "JRF Vacancies at BRIC-ILS | 17 Positions Available",
-   "url": "https://www.biotecnika.org/2026/10/bric-ils-bhubaneswar-jrf-vacancy-phd-program-2026/",
-   "context": "BRIC-ILS Recruitment | JRF Vacancy A rare JRF vacancy has emerged at the BRIC-Institute of Life Sciences (BRIC-ILS), Bhubaneswar, inviting applications for 17 Junior Research Fellow (JRF) positions leading to a Ph.D. program. Candidates with M.Sc., M.Tech qualifications in Life Sciences are encouraged to apply before the deadline. About the Institute BRIC-Institute of Life Sciences […]",
-   "source_id": "biotecnika",
-   "source_name": "Biotecnika (life-science job news)",
-   "published": "2026-10-14",
-   "deadline": "2026-12-22",
-   "category": "junior",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 42,
-   "matched": [
-    "bioinformatic",
-    "genomics",
-    "multi-omics"
-   ],
-   "check_advt": false,
-   "score": 42,
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-11-06",
-   "status": "open",
-   "match": true,
-   "new": false,
-   "details": "BRIC-ILS Recruitment | JRF Vacancy A rare JRF vacancy has emerged at the BRIC-Institute of Life Sciences (BRIC-ILS), Bhubaneswar, inviting applications for 17 Junior Research Fellow (JRF) positions leading to a Ph.D. program. Candidates with M.Sc., M.Tech qualifications in Life Sciences are encouraged to apply before the deadline. About the Institute BRIC-Institute of Life Sciences (BRIC-ILS), located in Bhubaneswar, is an autonomous institute un … The institute is dedicated to advanced research in life sciences, focusing on various disciplines including genomics, molecular biology, and biochemistry. … Punit Prasad Epigenetics of AML & Multi-omics Approach to Understand Relapse Biology in AML* 2 8 Dr. … Raghav Multi-omics to Identify Prognosis Markers in Systemic Lupus Erythematosus and Tuberculosis 2 10 Dr. … / M.Tech or equivalent in Life Sciences and allied subjects (Biochemistry/ Biotechnology/ Bioinformatics/ Biophysics/ Microbiology) with at least 55% marks.",
-   "details_checked": true
-  },
   {
    "id": "415facf2dc58",
    "title": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain",
@@ -328,7 +46,7 @@
    "details": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 23 Dec 2026 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This wil … Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 23 Dec 2026 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 seconds) Save job Click to add the job to your shortlist You need to sign in or create an account ",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -358,7 +76,7 @@
    "check_advt": false,
    "score": 64,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -441,7 +159,7 @@
    "details": "← Positions Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong · 🇭🇰 Hong Kong Bioinformatics Biology Chemistry Deadline 2026-12-24 · 5 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Duties The appointee will assist the project … ← Positions Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong · 🇭🇰 Hong Kong Bioinformatics Biology Chemistry Deadline 2026-12-24 · 5 days left ↗ Aggregated listing Collected from the institution's own careers page. … The project investigates the metabolic changes of microalgae under different culture conditions for biofuel … Full description on the original posting ↗ Research topics Proteomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -561,7 +279,7 @@
    "check_advt": false,
    "score": 67,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -648,7 +366,7 @@
    "check_advt": false,
    "score": 55,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -679,7 +397,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -739,7 +457,7 @@
    "last_seen": "2026-12-22",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4944130eb4b4",
@@ -794,7 +512,7 @@
    "details": "← Positions Postdoctoral Position in Pulmonary - Belperio Lab 2026-2027 University of California, Los Angeles · Los Angeles · 🇺🇸 United States Biology Medicine Bioinformatics Deadline 2026-12-30 · 57 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position medicine-pulmonary disease / david geffen school of me … ← Positions Postdoctoral Position in Pulmonary - Belperio Lab 2026-2027 University of California, Los Angeles · Los Angeles · 🇺🇸 United States Biology Medicine Bioinformatics Deadline 2026-12-30 · 57 days left ↗ Aggregated listing Collected from the institution's own careers page. … Monday, Sep 14, 2026 at 11:59pm (Pacific Time) Applications received after this date will be reviewed by the search committee if the position has not yet been f … Full description on the original posting ↗ Research topics Proteomics Bioinformatics Immunology Microbiology Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -822,7 +540,7 @@
    "details": "← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position p … ← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. … Percent t … Full description on the original posting ↗ Research topics Genomics Distributed Systems Data Systems Bioinformatics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -851,7 +569,7 @@
    "details": "  \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. UH/LS/DOSCB/PRS/IA-DBT-WT/JRF/03 Date: 15th Dec 2026 \n \nApplications are invited from eligible candidates (Indian Nationals only) on a plain paper or in the attached \nformat (Form B) for the following position in the research project “Centre for translational research and \ntraining on endocrine pancreas and Type 2 diabetes in India” \n \n(1 …   \nUniversity of Hyderabad \n \nDepartment of Systems and Computational Biology \nSchool of Life Sciences \n \nNo. … Rs 37200 (Consolidated including HRA) \n(4) Tenure of the Post 2 year (can be extended for further period subject to review)  \n(5) Job description \nTo undertake proposed research involving data analysis, \ncomputational modeling  and programming (R/Python \n/Matlab) for the clinical data on diabetes \n(5) Essential Qualifications \nM.Tech/ MSc in Bioinformatics/ Computational Biology/ \nSystems Biology/ Biotechnology OR  M.Tech  \nBiomedical engineering / AI and data science with \nminimum 55% marks and qualified NET/GATE  \n(6) Desirable",
    "details_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -881,7 +599,7 @@
    "check_advt": false,
    "score": 55,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -909,7 +627,7 @@
    "details": "Alumni Scientist Directory BRIC RGCB Mail Search Temporary Position Available Adv. 27/2026 | 01.12.2026 Applications are invited from suitable candidates (Indian Citizens) for one position of Project Research Scientist-II (Non-Medical) in the ICMR Small grant project entitled, “A study to develop a small molecule inhibitor to target TRIM33 (TIF1γ) to prevent oral cancer recurrence” , under the guidance of Dr. Tessy Thomas Maliekal , Scientist F a … Essential Qualifications PhD in any branch of life science and experience in mammalian cell culture Desirable Qualifications Experience in (1) transcriptomics analysis (2) Immunofluorescence/immunohistochemistry (3) FRET (4) qPCR and (5) Molecular cloning (6) handling small animals. … 1283841 This website belongs to BRIC - RGCB Department of Biotechnology, Government of India. … Advertisement for Technical positions LABORATORY TECHNOLOGIST INTERN Project Research Scientist - I Junior Research Fellow 2nd National Symposium on Mass Spectrometry-Based Omics in Disease Biology (NSMS 2027) PhD Admission - January 2027 ▶ ❚❚",
    "details_checked": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -937,7 +655,7 @@
    "details": "Alumni Scientist Directory BRIC BRIC-RGCB Event Calendar RGCB Mail Search Temporary Position Available Adv. 27/2026 | 01.12.2026 Corrigendum In reference to the advertisement published in the RGCB website on December 1, 2026 for one position of Project Research Scientist-II (Non- Medical) [ Advt No. 27/2026] in the ICMR Small grant project entitled, “A study to develop a small molecule inhibitor to target TRIM33 (TIF1γ) to prevent oral cancer rec … Essential Qualifications PhD in any branch of life science and experience in mammalian cell culture Desirable Qualifications Experience in (1) transcriptomics analysis (2) Immunofluorescence/immunohistochemistry (3) FRET (4) qPCR and (5) Molecular cloning (6) handling small animals. … 1370213 This website belongs to BRIC - RGCB Department of Biotechnology, Government of India. … Advertisement for Technical positions LABORATORY TECHNOLOGIST INTERN Project Research Scientist-II (Non-Medical) Research Associate - I Project Associate –II Project Associate –I Project Assistant 2nd National Symposium on Mass Spectrometry-Based Omics in Disease B",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -992,7 +710,7 @@
    "details": "← Positions Research Fellow (CBDS/SXY) National University of Singapore · Singapore · 🇸🇬 Singapore Computer Science Medicine Bioinformatics Deadline 2026-12-31 · 58 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Duke-NUS Centre for Biomedical Data Science (CBDS) serves as a central hub for Duke-N … ← Positions Research Fellow (CBDS/SXY) National University of Singapore · Singapore · 🇸🇬 Singapore Computer Science Medicine Bioinformatics Deadline 2026-12-31 · 58 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The Duke-NUS Centre for Biomedical Data Science (CBDS) serves as a central hub for Duke-NUS faculty specialising in Biostatistics, Bioinformatics, Systems Biology, Artificial Intelligence (AI), and other quantitative and data-driven sciences. … CBDS functions as a strategic platform for cutting-edge research, education, and services in data s",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1049,7 +767,7 @@
    "check_advt": false,
    "score": 74,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1077,7 +795,7 @@
    "details": "← Positions Postdoctoral Associate Cornell University, School of Integrative Plant Science - Section of Plant Pathology and Plant-Microbe Biology · 🇺🇸 United States Biology Microbiology Bioinformatics Deadline 2026-12-31 · 53 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Academic Job Description Pla … ← Positions Postdoctoral Associate Cornell University, School of Integrative Plant Science - Section of Plant Pathology and Plant-Microbe Biology · 🇺🇸 United States Biology Microbiology Bioinformatics Deadline 2026-12-31 · 53 days left ↗ Aggregated listing Collected from the institution's own careers page. … The … Full description on the original posting ↗ Research topics Genomics Bioinformatics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1105,7 +823,7 @@
    "details": "← Positions Postdoctoral Associate Broad Institute of MIT and Harvard, GaMBiT Initiative · 🇺🇸 United States Biology Bioinformatics Computer Science Deadline 2026-12-31 · 53 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Klarman Fellowship, a postdoctoral research program within the GaMBiT Initiat … ← Positions Postdoctoral Associate Broad Institute of MIT and Harvard, GaMBiT Initiative · 🇺🇸 United States Biology Bioinformatics Computer Science Deadline 2026-12-31 · 53 days left ↗ Aggregated listing Collected from the institution's own careers page. … The GaMBiT Initiat … Full description on the original posting ↗ Research topics Genomics Immunology Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1220,7 +938,7 @@
    "check_advt": false,
    "score": 59,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1249,7 +967,7 @@
    "score": 55,
    "details_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1276,7 +994,7 @@
    "score": 49,
    "details_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1303,7 +1021,7 @@
    "score": 49,
    "details_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1330,7 +1048,7 @@
    "score": 45,
    "details_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1357,7 +1075,7 @@
    "score": 45,
    "details_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -1367,7 +1085,7 @@
    "id": "92a8c8a23a65",
    "title": "Advertisement (English) ( 526.44 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
-   "context": "Serial Number: 4 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 7 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1383,7 +1101,7 @@
    "details": "1 | P a g e  \n \nLAST DATE FOR RECEIPT OF APPLICATIONS: 31.12.2026 \n \n \nFor Website \n \nINDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI \n \nAdv.No.ICMR/Rectt/Sc-D/02/2026-RPCell \n \nRECRUITMENT NOTICE FOR SCIENTIST-D POSITIONS \n  \n  Indian Council of Medical Research (ICMR) is an Autonomous Organization, under the \nDepartment of Health Research, Ministry of Health & Family Welfare, Govt. of India. ICMR is \ndealing with biomedical/ health research in va … At the time of personal discussion, the applicants working in Centre/State Government \nDepartment/ Public Sector Undertakings & Govt.",
    "details_checked": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1408,7 +1126,7 @@
    "details": "1 | P a g e  \n \nLAST DATE FOR RECEIPT OF APPLICATIONS: 31.12.2026 \n \n \nFor Website \n \nINDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI \n \nAdv.No.ICMR/Rectt/Sc-D/02/2026-RPCell \n \nRECRUITMENT NOTICE FOR SCIENTIST-D POSITIONS \n  \n  Indian Council of Medical Research (ICMR) is an Autonomous Organization, under the \nDepartment of Health Research, Ministry of Health & Family Welfare, Govt. of India. ICMR is \ndealing with biomedical/ health research in va … At the time of personal discussion, the applicants working in Centre/State Government \nDepartment/ Public Sector Undertakings & Govt.",
    "details_checked": true,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1466,7 +1184,7 @@
    "last_seen": "2026-12-22",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "422856de7faa",
@@ -1491,7 +1209,7 @@
    "check_advt": false,
    "score": 43,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1516,7 +1234,7 @@
    "details": "ICMR Recruitment Portal Login for the post of Scientist-D (Non-Medical)(ICMR-NIRBI) Forgot Password New User Registration",
    "details_checked": true,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1525,7 +1243,7 @@
    "id": "3980b3c47ab4",
    "title": "Advertisement (Hindi) ( 378.68 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795607733_advertisementrpcellscientist-dnon-medical-hindi.pdf",
-   "context": "Serial Number: 4 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 7 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1541,7 +1259,7 @@
    "details": "वेबसाइट के ͧलए \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद, नई Ǒदãलȣ \nͪव£ापन सं. आईसीएमआर/भतȸ/वै£ाǓनक-डी/02/2026-आरपीसेल \n \nवै£ाǓनक-डी के पदɉ हेतु भतȸ सूचना \n \n       \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद (आईसीएमआर), èवाèØय अनुसंधान ͪवभाग, èवाèØय एवं \nपǐरवार कãयाण मंğालय, भारत सरकार के अधीन एक èवायƣ संगठन है। आईसीएमआर, नई Ǒदãलȣ \nिèथत मुÉयालय तथा देश भर मɅ िèथत अपने 29 संèथानɉ/कɅ ġɉ तथा åयापक संÉया मɅ अपने फȧã ड \nèटेशनɉ के माÚयम से राçĚȣय/अंतरराçĚȣय एजɅͧसयɉ के सह",
    "details_checked": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1623,7 +1341,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1811,7 +1529,7 @@
    "check_advt": false,
    "score": 95,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1839,10 +1557,10 @@
    "details": "← Positions Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil · 🌎 Latin America Computer Science Bioinformatics Biology Deadline 2027-01-03 · 12 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The overall objective is to develop and  … ← Positions Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil · 🌎 Latin America Computer Science Bioinformatics Biology Deadline 2027-01-03 · 12 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The overall objective is to develop and internally validate machine learning algorithms for adverse outcomes in the Network's two largest cohorts, quantifying the added value of genomics beyond clinical and laboratory information.",
    "details_checked": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d9e2ce8cf1ab",
@@ -1895,7 +1613,7 @@
    "details": "Skip to main content Back to search results Research Fellow - Immunology and Immunotherapy University of Birmingham Location: Birmingham Salary: £39,560 to £46,970 with potential progression once in post to £52,788 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 3rd January 2027 Job Ref: 108502 We are seeking a motivated researcher to join our Diabetes Research Group, contributing to innovative translatio … The role will focus on regulatory T cell (Treg) immunology, combining advanced flow cytometry, functional assays and bioinformatic analysis to improve understanding of immune regulation. … Collect, analyse and interpret experimental data using established and novel bioinformatic approaches. … Present and disseminate findings through academic journals, seminars, conferences and posters. … Experience developing and implementing bioinformatic analysis pipelines, including tools such as R.",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2090,7 +1808,7 @@
    "details": "← Positions Postdoctoral Research Associate University of Oxford · Oxford · United Kingdom · 🌍 Europe Biology Bioinformatics Deadline 2027-01-04 · 41 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position About the role. We are seeking enthusiastic and highly motivated Postdoctoral Research Associates to joi … ← Positions Postdoctoral Research Associate University of Oxford · Oxford · United Kingdom · 🌍 Europe Biology Bioinformatics Deadline 2027-01-04 · 41 days left ↗ Aggregated listing Collected from the institution's own careers page. … About you The successful applicant will hold a relevant PhD or DPhil, together with relevant research experience in the plant molecular biology, genetics, and genomics.",
    "details_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2120,7 +1838,7 @@
    "last_seen": "2026-12-22",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "f93caaa9e4cc",
@@ -2197,7 +1915,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2222,7 +1940,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2272,7 +1990,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2297,7 +2015,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2322,10 +2040,10 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1d2b43c62667",
@@ -2376,7 +2094,7 @@
    "details": "Skip to main content Back to search results Research Associate – BBSRC DrEAMTiME (865184) University of Strathclyde - Strathclyde Institute of Pharmacy and Biomedical Sciences Location: Glasgow Salary: £38,448 per annum (limited due to funding) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 18th December 2026 Closes: 4th January 2027 Job Ref: 865184 FTE : 1 FTE Term : Fixed (until 01/01/2030) We are seeking a highly motivated Post … Investigating the evolution and functional diversification of Amt/Mep/Rh ammonium transporters using phylogenetic and bioinformatics approaches. … Integrating experimental findings with structural and computational data generated by collaborators. … Candidate requirements Applicants should hold a PhD (or equivalent relevant experience) in biochemistry, molecular biology, microbiology, bioinformatics or a closely related discipline. … Familiarity with bioinformatics, phylogenetics, computational analysis or electrophysiological techniques would be advantageous.",
    "details_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2412,7 +2130,7 @@
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
-   "context": "Serial Number: 3 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 6 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2428,7 +2146,7 @@
    "details": "1 | P a g e  \n \nLAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) \n \nFor Website \nINDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI \n \nNo.ICMR/Rectt/CHAMP/01/2026-RPCell \n \nRECRUITMENT NOTICE FOR SCIENTIFIC POSITIONS \n  \n Indian Council of Medical Research (ICMR) is an Autonomous Organization, under the \nDepartment of Health Research, Ministry of Health & Family Welfare, Govt. of India. ICMR is dealing \nwith biomedical/ health research … At the time of personal discussion, the applicants working in Centre/State Government \nDepartment/ Public Sector Undertakings & Govt.",
    "details_checked": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2453,7 +2171,7 @@
    "details": "1 | P a g e  \n \nLAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) \n \nFor Website \nINDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI \n \nNo.ICMR/Rectt/CHAMP/01/2026-RPCell \n \nRECRUITMENT NOTICE FOR SCIENTIFIC POSITIONS \n  \n Indian Council of Medical Research (ICMR) is an Autonomous Organization, under the \nDepartment of Health Research, Ministry of Health & Family Welfare, Govt. of India. ICMR is dealing \nwith biomedical/ health research … At the time of personal discussion, the applicants working in Centre/State Government \nDepartment/ Public Sector Undertakings & Govt.",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2560,7 +2278,7 @@
    "details": "ICMR Recruitment Portal Login for the post of Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) Forgot Password New User Registration",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2585,7 +2303,7 @@
    "details": "ICMR Recruitment Portal Login for the post of Scientist-C (Non-Medical) (ICMR-CHAMP, Keylong, H.P.) Forgot Password New User Registration",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2610,7 +2328,7 @@
    "details": "ICMR Recruitment Portal Login for the post of Scientist-C (NonMedical) (ICMR iDRONE Initiative, ICMR Hqrs., New Delhi) Forgot Password New User Registration",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2619,7 +2337,7 @@
    "id": "a2764d3547e7",
    "title": "Advertisement (Hindi) ( 940.01 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
-   "context": "Serial Number: 3 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 6 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2635,7 +2353,7 @@
    "details": "वेबसाइट हेतु \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद, नई Ǒदãलȣ \nसंÉया: आईसीएमआर/भतȸ/CHAMP/01/2026-आरपीसेल \nवै£ाǓनक पदɉ पर भतȸ हेतु सूचना \nआवेदन ĤाÜत करने कȧ अंǓतम तारȣख: 04.01.2027 (अपराéन 5:30 बजे तक) \n \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद (आईसीएमआर), èवाèØय अनुसंधान ͪवभाग, èवाèØय एवं \nपǐरवार कãयाण मंğालय, भारत सरकार के अधीन एक èवायƣ संगठन है। पǐरषद अपने नई Ǒदãलȣ िèथत \nमुÉयालय और देश भर मɅ िèथत अपने 29 संèथानɉ/कɅ ġɉ तथा å यापक संÉया मɅ अपने फȧã ड èटेशनɉ के",
    "details_checked": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2663,7 +2381,7 @@
    "details": "← Positions Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Neuroscience Bioinformatics Deadline 2026-11-22 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position neurology / school of medicine. Position descri … ← Positions Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Neuroscience Bioinformatics Deadline 2026-11-22 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page. … This role is expected to provide research expertise in neuroimaging, statistical genetics, data generation and analysis, bioinformatics, machine … Full description on the original posting ↗ Research topics Neuroscience Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2802,7 +2520,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2827,7 +2545,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2852,7 +2570,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3045,7 +2763,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3102,7 +2820,7 @@
    "details": "Research Engineer in Imaging Data Engineering and Modelling KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Imaging Data Engineering and Modelling KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will take advant … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly. … As research engineer in data engineering and modelling, you build the data infrastructure that links Alpha Cell’s imaging modalities in one coordinate system and connects them with transcriptomics and proteomics data, and develop physics-based simulations that generate synthetic data and test what the AI models learn. … Develop and maintain pipelines, formats, metadata and storage for large multimodal datasets (EM, cryo-E",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3130,7 +2848,7 @@
    "details": "Research Engineer in Sample Preparation, Imaging and Annotation KTH Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Research Engineer in Sample Preparation, Imaging and Annotation KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health Job description Alpha Cell is a flagship research program at SciLifeLab . The program will tak … The team is responsible for building a multimodal 3D reference dataset of the human cell from electron and light microscopy, linked where possible with transcriptomics and proteomics, made model-ready and shared openly.",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3157,7 +2875,7 @@
    "details": "Postdoc in population genomics – adaptation in landrace rye Swedish University of Agricultural Sciences (SLU) Share: Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Postdoc in population genomics – adaptation in landrace rye Department of Forest Mycology and Plant Pathology Join the Department of Forest Mycology and Plant Pathology at the Swedish University of Agricultural Sciences ( … Postdoc in population genomics – adaptation in landrace rye Swedish University of Agricultural Sciences (SLU) Share: … Facebook Twitter LinkedIn Email Application deadline January 7, 2027 Read more and apply SciLifeLab / Careers / Postdoc in population genomics – adaptation in landrace rye Department of Forest Mycology and Plant Pathology Join the Department of Forest Mycology and Plant Pathology at the Swedish University of Agricultural Sciences (SLU) for a two-year postdoctoral position using population genomics to discover how rye adapts to different environments and what role its microbiota play. … You will lead the genomic work in the",
    "details_checked": true,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3214,7 +2932,7 @@
    "check_advt": false,
    "score": 100,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3296,7 +3014,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3327,7 +3045,7 @@
    "details": "Postdoctoral Fellow in Microbial Evolution Stockholm University Share: Facebook Twitter LinkedIn Email Application deadline January 8, 2027 Read more and apply SciLifeLab / Careers / Postdoctoral Fellow in Microbial Evolution The Department of Ecology, Environment and Plant Sciences (DEEP) conducts research and education at the Arrhenius Laboratories on the Frescati campus. We are approximately 100 staff members, including doctoral students and p … Environmental sampling, and cultivation and co-cultivation of unicellular eukaryotes and prokaryotes Microscopy, including time-lapse and high-content imaging, along with single-cell isolation and sorting Molecular laboratory work, including sample preparation for sequencing Analysis of large-scale genomic, transcriptomic, and single-cell sequencing data Phylogenetic and comparative genomic analyses Publication of results and presentation at international conferences Qualification requirements In order to qualify for a Postdoctoral position, applicants are required to hold a Swedish doctoral degree or an equivalent relevant degree from ano",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3355,7 +3073,7 @@
    "details": "← Positions Postdoctoral Research Associate (Darwin Tree of Life Project) Marine Biological Association of the UK · United Kingdom · 🌍 Europe Biology Ecology & Environment Bioinformatics Deadline 2027-01-08 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Contract Type: Fixed-term from 1 March 202 … ← Positions Postdoctoral Research Associate (Darwin Tree of Life Project) Marine Biological Association of the UK · United Kingdom · 🌍 Europe Biology Ecology & Environment Bioinformatics Deadline 2027-01-08 · 32 days left ↗ Aggregated listing Collected from the institution's own careers page. … The post holder will work as part of a small team to d … Full description on the original posting ↗ Research topics Genomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3411,7 +3129,7 @@
    "details": "Faculty Positions in Systems Hub, HKUST (GZ) Employer The Hong Kong University of Science and Technology (Guangzhou) Location The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary Salary is highly competitive of international standard and will be commensurate with qualifications and experience. Closing date 8 Jan 2027 View more categories View less catego … Molecular Cell Biology Tissue Engineering Neuroscience Chemical Biology Synthetic Biology Biomaterial Science Bioengineering Biomedical Engineering Bioinformatics and C omputational B iology Applications from distinguished individuals specializing in other subfields of bioscience, bioengineering, and biomedical engineering will also be actively considered. … Advanced Air Mobility (AAM) AI-empowered Transportation Connected and Autonomous Vehicles (CAV) Embodied AI in Transportation Human Factors in Transportation Logistics and Freight Transportation Mobility as a Service (MaaS) Transportation Economics Transportation Electrification and Su",
    "details_checked": true,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3528,7 +3246,7 @@
    "details": "Associate or Senior Editor, Nature Genetics Employer Springer Nature Ltd Location Shanghai, Beijing, Milan, or Pune, Hybrid working model Salary Competitive salary + excellent benefits package Closing date 10 Jan 2027 View more categories View less categories Discipline Biomedicine , Life Science Job Type Editor Employment - Hours Full time Duration Permanent Qualification PhD Sector Industry Apply on website (This will open in a new window from  … About The Role Nature Genetics is a leading scientific journal that publishes the very highest quality research in genetics and genomics. … Nature Genetics is looking for an Associate or Senior Editor to join the editorial team and cover the broad areas of human genetics/genomics and bioinformatics. … Select and participate in, and potentially co-organize, international scientific meetings and conferences that are relevant to the journal’s scope. … in human genetics/genomics and/or computational biology, or a Ph.D.",
    "details_checked": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3611,7 +3329,7 @@
    "check_advt": false,
    "score": 48,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3668,10 +3386,37 @@
    "details": "Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: Oxford Salary: £50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8) Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 11th January 2027 Job Ref: 190527 Location: Building for Gen … Skip to main content Back to search results Senior Bioinformatics Research Software Engineer University of Oxford - Centre for Human Genetics Location: … Building for Genomic Medicine, Roosevelt Drive, Oxford, OX3 7BN We are seeking a highly motivated Senior Bioinformatics Research Software Engineer to join the Oxford-GSK Institute of Molecular & Computational Medicine (IMCM), a flagship partnership combining expertise from the University of Oxford and GSK. … You will contribute to multidisciplinary research using genetics, genomics, multi-omics, imaging and computational approaches to better understand disease, with current projects focus",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "f4c9e29ca744",
+   "title": "Research Fellow (Infection Biology)",
+   "url": "https://www.jobs.ac.uk/job/DUB216/research-fellow-infection-biology",
+   "context": "Research Fellow (Infection Biology) School of Medicine, Dentistry and Biomedical Sciences Queen's University Belfast Location: Belfast Salary: £42,972 to £46,936 per annum Date Placed: 22 Dec Closes 11 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-11",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 62,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 62,
+   "details": "Skip to main content Back to search results Research Fellow (Infection Biology) Queen's University Belfast - School of Medicine, Dentistry and Biomedical Sciences Location: Belfast Salary: £42,972 to £46,936 per annum Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 22nd December 2026 Closes: 11th January 2027 Job Ref: 26/113802 About the job: The group of Dr Andrea Puhar at the Wellcome-Wolfson Institute for Experimental Medicine i … The group of Dr Andrea Puhar at the Wellcome-Wolfson Institute for Experimental Medicine is looking for an ambitious, highly motivated and productive individual with demonstrated research experience in bacteria-host interactions using cellular infection models, with strong molecular microbiology, biochemistry, and bioinformatics skills. … *must be obtained within 3 months of commencement in post Significant, relevant recent research experience in state-of-the-art molecular and cellular infections in eukaryotic cells, microbiology, cell culture, genetics, and bioinformatic approaches. … Any personal data you provide in setting up this alert",
+   "details_checked": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "5b0f4fd776d1",
@@ -3696,7 +3441,7 @@
    "check_advt": false,
    "score": 100,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3755,7 +3500,7 @@
    "details": "← Positions Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · 🌍 Europe Bioinformatics Deadline 2027-01-12 · 29 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The position is part of a five-year research pr … ← Positions Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History (Naturhistoriska Riksmuseet) · 🌍 Europe Bioinformatics Deadline 2027-01-12 · 29 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The position is part of a five-year research program funded through the SciLifeLab and Wallenberg National Program for Data-Driven Life Science, which aims to develop and apply AI and related computational approaches to understand the evolution of biodiversity (see the lab website for more details: … ",
    "details_checked": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3785,7 +3530,7 @@
    "details": "Postdoctor in AI for transposable elements (TEs), genome evolution and biodiversity Swedish Museum of Natural History Share: Facebook Twitter LinkedIn Email Application deadline January 12, 2027 Read more and apply SciLifeLab / Careers / Postdoctor in AI for transposable elements (TEs), genome evolution and biodiversity About the workplace The Swedish Museum of Natural History is a government agency with a mandate to promote knowledge, research a … The position is part of a five-year research program funded through the SciLifeLab and Wallenberg National Program for Data-Driven Life Science, which aims to develop and apply AI and related computational approaches to understand the evolution of biodiversity (see the lab website for more details: … This could include advancing approaches to pangenome analysis and moving beyond the limitations of traditional reference-based methods. … Develop and conduct an independent research project in computational evolutionary genomics. … Analyse large-scale genomic and biodiversity datasets using bioinformatic, phylogenetic and comparative genomic a",
    "details_checked": true,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3813,7 +3558,7 @@
    "details": "← Positions Postdoctoral Scientist – Chromatin Regulation in Cancer The University of Manchester · United Kingdom · 🌍 Europe Biology Medicine Bioinformatics Deadline 2027-01-12 · 28 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Starting salary in the range: £39,253 - £47,543 per annum, dependent upo … ← Positions Postdoctoral Scientist – Chromatin Regulation in Cancer The University of Manchester · United Kingdom · 🌍 Europe Biology Medicine Bioinformatics Deadline 2027-01-12 · 28 days left ↗ Aggregated listing Collected from the institution's own careers page. … You’ … Full description on the original posting ↗ Research topics Oncology Policy Genomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3841,7 +3586,7 @@
    "details": "chevron_left Übersicht Postdoctoral position: Linking proteotype to phenotype with proteome-wide de novo minibinder effector libraries 100%, Basel, fixed-term print Drucken Inducing synthetic interactions between two proteins (“induced proximity”) – where target proteins are degraded, relocalized, or functionally altered – is emerging as a promising therapeutic area. However, efforts to identify induced proximity pairs have been limited. Here, we … Job description De novo minibinder design High throughput in cell evaluation of minibinders Engineer minibinder effectors Establish minibinder effector libraries Perform pooled minibinder effector pooled screens Deep characterization of specific minibinders and minibinder effectors in the context of biological and therapeutic questions of interest Profile PhD in biotechnology, biology, molecular biology, or a related field Extensive track record in both experimental (molecular cloning, cell culture) and computational (bioinformatics, statistics, and programming computational biology) methods Experience with de novo protein design, high thr",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3900,7 +3645,7 @@
    "details": "Skip to main content Back to search results Bioinformatician University of Glasgow - College of Medical, Veterinary and Life Sciences - School of Infection & Immunity Location: Glasgow Salary: Grade 6/7 £34,630 - £38,448 /£41,885- £46,970 per annum Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 16th December 2026 Closes: 13th January 2027 Job Ref: 214874 We are seeking a highly motivated Bioinformatician to join our dynamic transl … Skip to main content Back to search results Bioinformatician University of Glasgow - College of Medical, Veterinary and Life Sciences - School of Infection & Immunity Location: … 214874 We are seeking a highly motivated Bioinformatician to join our dynamic translational research team. … This initial 18-month post offers a unique opportunity to support the analysis and interpretation of cutting-edge single-cell and spatial transcriptomic datasets generated from studies of inflammatory rheumatic diseases as part of our synovial biopsy research programme. … Working under the leadership of Professors Stefan Siebert and Professor Carl Goodyear,",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -3928,7 +3673,7 @@
    "details": "Skip to main content Back to search results Research Associate - Human NK Cell Development and Disease (Fixed Term) University of Cambridge - Department of Medicine Location: Cambridge Salary: £38,448 to £46,970 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 17th December 2026 Closes: 13th January 2027 Job Ref: RC52087 Natural killer (NK) cells are central to anti-viral immunity and tumour surveillance, yet the genes that build an … Prepare samples for single-cell multi-omic assays, including Perturb-seq. … Work collaboratively with the Research Associate (Bioinformatics) to analyse the data, ensuring all metadata required for analysis is captured. … You will work alongside a Research Assistant and a Research Associate (Bioinformatics), and closely with our collaborators including Prof Matthew Cook (CITIID), Prof Sarah Teichmann and Prof Adam Wilkinson (Cambridge Stem Cell Institute), and Dr Gosia Trynka (Wellcome Sanger Institute and Open Targets). … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4066,7 +3811,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4097,7 +3842,7 @@
    "details": "Postdoctoral Fellow in Microbial Evolution Stockholm University Share: Facebook Twitter LinkedIn Email Application deadline January 15, 2027 Read more and apply SciLifeLab / Careers / Postdoctoral Fellow in Microbial Evolution The Department of Ecology, Environment and Plant Sciences (DEEP) conducts research and education at the Arrhenius Laboratories on the Frescati campus. We are approximately 100 staff members, including doctoral students and  … Environmental sampling, and cultivation and co-cultivation of unicellular eukaryotes and prokaryotes Microscopy, including time-lapse and high-content imaging, along with single-cell isolation and sorting Molecular laboratory work, including sample preparation for sequencing Analysis of large-scale genomic, transcriptomic, and single-cell sequencing data Phylogenetic and comparative genomic analyses Publication of results and presentation at international conferences Qualification requirements In order to qualify for a Postdoctoral position, applicants are required to hold a Swedish doctoral degree or an equivalent relevant degree from ano",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4156,7 +3901,7 @@
    "details": "chevron_left Übersicht Postdoctoral position: Estimating, understanding, and forecasting pathogen dynamics using wastewater 100%, Basel, fixed-term print Drucken Wastewater contains information about pathogens circulating in human populations, making it an attractive system to both identify emerging and monitor established pathogens as well as address fundamental epidemiological questions. In particular, dynamics of clinically understudied pathog … In a Swiss-wide consortium, we routinely quantify pathogens in wastewater through ddPCR and obtain detailed genomic information through next-generation sequencing. … The advertised postdoc fellowship project will shed light on pathogen dynamics, co-circulation patterns, and their anticipated hospital health burden, through the joint modelling of the wastewater-based ddPCR and sequencing datasets as well as additional clinical and environmental variables. … We use ddPCR data to model and forecast epidemic waves and amplicon sequencing data to obtain variant-specific mutations and relative growth advantages . … In this project, the postdocto",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4211,7 +3956,7 @@
    "details": "chevron_left Übersicht Postdoctoral position: Wastewater-based pathogen phylogenetics 100%, Basel, fixed-term print Drucken Wastewater contains information about pathogens circulating in human populations, making it an attractive system to both monitor and identify pathogen threats as well as to address fundamental epidemiological questions. Recent laboratory advances enable both short-read and long-read sequencing of pathogen genomes from wastew … Recent laboratory advances enable both short-read and long-read sequencing of pathogen genomes from wastewater, using amplicon or metagenomic approaches. … The goal of the postdoc fellowship project is to turn the sequencing data into scientific and public health knowledge through the development of novel statistical and computational phylogenetic tools and their careful application to our collected sequencing data. … Thus far, we quantify fitness advantages of viral variants based on wastewater sequencing data without taking evolutionary history into account. … Wastewater-based sequencing data is comes from a whole population rather than ",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4267,7 +4012,7 @@
    "details": "chevron_left Übersicht Postdoctoral position: Engineering Homeostatic Control of Human Hematopoietic Stem Cells 100%, Basel, fixed-term print Drucken Human hematopoietic stem cells (HSCs) progressively lose their self-renewal and long-term repopulating capacity during in vitro culture, limiting their potential for cell engineering and regenerative medicine. This project aims to develop genetically encoded feedback controllers that actively mainta … Combine longitudinal single-cell analysis with functional assays to assess self-renewal, multilineage potential, and maintenance during prolonged culture. … Profile A PhD in stem cell biology, synthetic biology, bioengineering, systems biology, or a related discipline. … Expertise in HSC biology, regulation of self-renewal and differentiation, and quantitative single-cell analysis, providing the biological foundation for identifying and validating suitable sensors and actuators. … Further information about the Control Theory and Systems Biology Laboratory and Cell Systems Dynamics Group can be found on the respective websites.",
    "details_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4352,7 +4097,7 @@
    "details": "← Positions Senior Research Fellow in Human Genetic Variation in Infectious Diseases King's College London · United Kingdom · 🌍 Europe Medicine Bioinformatics Biology Deadline 2027-01-18 · 34 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position About Us We are seeking an outstanding Senior Research Fellow  … ← Positions Senior Research Fellow in Human Genetic Variation in Infectious Diseases King's College London · United Kingdom · 🌍 Europe Medicine Bioinformatics Biology Deadline 2027-01-18 · 34 days left ↗ Aggregated listing Collected from the institution's own careers page. … About The Role This is a senior scientific role with the opportunity to establish and lead an internationally recognised programme of statistical genetics and computational genomics research within MultiMAP-SEPSIS. … You will investigate how human genetic variation influences susceptib … Full description on the original posting ↗ Research topics Genomics Immunology Pub",
    "details_checked": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4377,7 +4122,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4405,7 +4150,7 @@
    "details": "← Positions Senior Research Fellow in Functional Genomics and Sepsis Biology King's College London · United Kingdom · 🌍 Europe Biology Bioinformatics Deadline 2027-01-18 · 34 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position About Us We are seeking a talented functional genomics researcher to play a lea … ← Positions Senior Research Fellow in Functional Genomics and Sepsis Biology King's College London · United Kingdom · 🌍 Europe Biology Bioinformatics Deadline 2027-01-18 · 34 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position About Us We are seeking a talented functional genomics researcher to play a leading scientific role in MultiMAP-SEPSIS, an ambitious international programme seeking to transform our understanding of the biology of sepsis. … About … Full description on the original posting ↗ Research topics Genomics Immunology Compiled from the insti",
    "details_checked": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4433,7 +4178,7 @@
    "details": "Postdoc in AI for protein structure prediction Linköping University Share: Facebook Twitter LinkedIn Email Application deadline January 18, 2027 Read more and apply SciLifeLab / Careers / Postdoc in AI for protein structure prediction Back to available jobs Ref IFM-2026-00540 We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of t … The project is funded through the DDLS–WASP collaboration (Data-Driven Life Science and the Wallenberg AI, Autonomous Systems and Software Program). … We are seeking a candidate with a PhD in bioinformatics, computer science, machine learning, structural biology, biophysics or a related field. … The workplace The position is placed in the Structural Bioinformatics Group at the Bioinformatics Division, IFM (Department of Physics, Chemistry and Biology) at Linköping University. … The group is composed of dedicated and motivated researchers, including PhD students, postdocs and senior scientists, all committed to advancing the field of struct",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4496,6 +4241,35 @@
    "new": false
   },
   {
+   "id": "1a729517bb60",
+   "title": "Research Associate - Bornelöv Group (Fixed Term)",
+   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
+   "context": "Research Associate - Bornelöv Group (Fixed Term) Department of Biochemistry University of Cambridge Location: Cambridge Salary: £38,448 to £46,970 Date Placed: 22 Dec Closes 20 Jan Save",
+   "source_id": "jobsacuk",
+   "source_name": "jobs.ac.uk (UK)",
+   "published": null,
+   "deadline": "2027-01-20",
+   "category": "postdoc",
+   "contract": true,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 92,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "ngs"
+   ],
+   "check_advt": false,
+   "score": 92,
+   "details": "Skip to main content Back to search results Research Associate - Bornelöv Group (Fixed Term) University of Cambridge - Department of Biochemistry Location: Cambridge Salary: £38,448 to £46,970 Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 22nd December 2026 Closes: 20th January 2027 Job Ref: PH52129 We are seeking a postdoctoral research associate with a strong background in molecular biology and high-throughput cell-based assays … You will be part of a small team, led by Dr Susanne Bornelöv, which studies gene regulation using machine learning, evolutionary genomics, and bioinformatics. … The ideal candidate should have experience in molecular cloning, mammalian cell culture and NGS library preparation; … This position can also offer training in bioinformatics and modern deep learning approaches. … Any personal data you provide in setting up this alert is processed in accordance with our Privacy Notice I would like to receive email communication from jobs.ac.uk relating to Company News I would like to receive email communication from jobs.ac.uk relating to Conferenc",
+   "details_checked": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "5ac3f571efd0",
    "title": "Senior Bioinformatics Research Scientist",
    "url": "https://www.nature.com/naturecareers/job/12867046/senior-bioinformatics-research-scientist/",
@@ -4542,10 +4316,10 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "50dce250943d",
@@ -4569,7 +4343,7 @@
    "details": "← Positions Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden · 🌍 Europe Biology Bioinformatics Deadline 2027-01-04 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Postdoctoral scholarship - regeneration competence i … ← Positions Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden · 🌍 Europe Biology Bioinformatics Deadline 2027-01-04 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4653,7 +4427,7 @@
    "details": "Skip to main content Back to search results Research Fellow / Senior Research Fellow in Translational Genomic Informatics University of Southampton - Human Genetics & Genomic Medicine Location: Southampton Salary: £39,560 to £49,798 Per annum Hours: Full Time Contract Type: Fixed-Term/Contract Placed On: 4th December 2026 Closes: 22nd January 2027 Job Ref: 3535326AF-R Full-Time Fixed-Term until 31/08/2029 The Faculty of Medicine Genomic Informati … Skip to main content Back to search results Research Fellow / Senior Research Fellow in Translational Genomic Informatics University of Southampton - Human Genetics & Genomic Medicine Location: … 3535326AF-R Full-Time Fixed-Term until 31/08/2029 The Faculty of Medicine Genomic Informatics Group invites applications for a full time fixed-term postdoctoral position ending August 2029 for Research Fellow or Senior Research Fellow in Genomic Informatics to join our dynamic research environment at the forefront of translational genomics applied to large cohorts of patients diagnosed with immune-related disease. … The appointee will be situated ",
    "details_checked": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4681,7 +4455,7 @@
    "details": "← Positions Research Fellow / Senior Research Fellow in Translational Genomic Informatics University of Southampton · United Kingdom · 🌍 Europe Bioinformatics Biology Computer Science Deadline 2027-01-22 · 46 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Full-Time Fixed-Term until 31/08/2029 The Fac … ← Positions Research Fellow / Senior Research Fellow in Translational Genomic Informatics University of Southampton · United Kingdom · 🌍 Europe Bioinformatics Biology Computer Science Deadline 2027-01-22 · 46 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position Full-Time Fixed-Term until 31/08/2029 The Faculty of Medicine Genomic Informatics Group invites applications for a full time fixed-term postdoctoral position ending August 2029 for Research Fellow or Senior Research Fellow in Genomic Informatics to join our dynamic research environment at the forefr",
    "details_checked": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4848,7 +4622,7 @@
    "details": "Faculty Position in Microbial Systems Bioinformatics Employer Laval University Location Laval University, Quebec, Canada (CA) Salary Annual salary (12 months) ranging from $102,030 to $183,063 Closing date 25 Jan 2027 View more categories View less categories Discipline Life Science Job Type Professor Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You nee … Faculty Position in Microbial Systems Bioinformatics Employer Laval University Location Laval University, Quebec, Canada (CA) Salary Annual salary (12 months) ranging from $102,030 to $183,063 Closing date 25 Jan 2027 View more categories View less categories Discipline Life Science Job Type Professor Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details Faculty Position in Microbial Systems Bioinformatics. … The Department of Biochemistry, Microbiology, and Bioinformatics in t",
    "details_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4875,7 +4649,7 @@
    "details": "← Positions Novo Nordisk-Oxford Postdoctoral Research Fellow University of Oxford · Oxford · United Kingdom · 🌍 Europe Biology Medicine Bioinformatics Deadline 2027-01-25 · 36 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position We are seeking an outstanding Postdoctoral Research Fellow to join the Novo No … ← Positions Novo Nordisk-Oxford Postdoctoral Research Fellow University of Oxford · Oxford · United Kingdom · 🌍 Europe Biology Medicine Bioinformatics Deadline 2027-01-25 · 36 days left ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4903,7 +4677,7 @@
    "details": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Employer Baylor College of Medicine (BCM) Location Houston, Texas (US) Salary Commensurate with experience Closing date 26 Jan 2027 View more categories View less categories Discipline Biomedicine , Health Science Job Type Faculty Member Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the … DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Employer Baylor College of Medicine (BCM) Location Houston, Texas (US) Salary Commensurate with experience Closing date 26 Jan 2027 View more categories View less categories Discipline Biomedicine , Health Science Job Type Faculty Member Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details The Department of Molecular and Human Genetics at Baylor College of Medicine invites applicatio",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -4928,7 +4702,7 @@
    "check_advt": false,
    "score": 69,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5269,7 +5043,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5515,7 +5289,7 @@
    "details": "Senior Bioinformatics Research Scientist Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 4 Feb 2027 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This will open in a new window from which you will be automatically  … Senior Bioinformatics Research Scientist Employer St Jude Children's Research Hospital Location Memphis, Tennessee Salary $104,000 - $186,160 per year Closing date 4 Feb 2027 View more categories View less categories Discipline Health Science Job Type Health Professional Employment - Hours Full time Duration Permanent Qualification Undergraduate Sector Hospital Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 seconds) Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details The Senior Bioinformat",
    "details_checked": true,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5626,7 +5400,7 @@
    "details": "Faculty positions in International Center for Aging and Cancer Employer International Center for Aging and Cancer, ICAC Location Haikou, Hainan (CN) Salary Internationally competitive salary package Closing date 7 Feb 2027 View more categories View less categories Discipline Biomedicine , Clinical , Health Science , Life Science Job Type Faculty Member , Lecturer , Principal Investigator Employment - Hours Full time Duration Permanent Qualificati … Oncology, Aging Biology, Hematology, Bioinformatics, Cell Biology, Biochemistry & Molecular Biology, Regenerative Biomedicine, Basic Medicine, Immunology, Pharmaceutical Sciences, Artificial Intelligence, and related fields.",
    "details_checked": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5709,7 +5483,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5800,7 +5574,7 @@
    "last_seen": "2026-12-22",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "55577354fd12",
@@ -5880,7 +5654,7 @@
    "details": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Employer National Institutes of Health/National Library of Medicine Location Bethesda, Maryland Salary n Closing date 16 Feb 2027 View more categories View less categories Discipline Biomedicine Job Type Project Manager Employment - Hours Full time Duration Fixed term Qualification PhD Sector Government Apply now Save job Click to add the job to your shortlist You need to sign i … Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Employer National Institutes of Health/National Library of Medicine Location Bethesda, Maryland Salary n Closing date 16 Feb 2027 View more categories View less categories Discipline Biomedicine Job Type Project Manager Employment - Hours Full time Duration Fixed term Qualification PhD Sector Government Apply now Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … NCBI performs research in computational biology and creates and maintains information systems and computational tools for the biological research and clinica",
    "details_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5959,7 +5733,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -5984,7 +5758,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6104,7 +5878,7 @@
    "details": "← Positions Research Fellow (CBDS/CJM) National University of Singapore · Singapore · 🇸🇬 Singapore Medicine Computer Science Bioinformatics Deadline 2027-03-02 · 119 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Dr Chen Jinmiao is looking for a motivated Research Fellow to join her laboratory within … ← Positions Research Fellow (CBDS/CJM) National University of Singapore · Singapore · 🇸🇬 Singapore Medicine Computer Science Bioinformatics Deadline 2027-03-02 · 119 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position Dr Chen Jinmiao is looking for a motivated Research Fellow to join her laboratory within the Centre for Biomedical Data Science (CBDS). … The successful candidate will contribute to AI-powered analyses of single-cell and spatial omics to advance precision medicine. … Dr Chen’s research team develops AI algorithms for spatial and single-cell ",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6187,7 +5961,7 @@
    "details": "Postdoctoral Research Position in Computational Biology Employer The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Location Dallas, Texas (US) Salary Commensurate with experience Closing date 10 Mar 2027 View more categories View less categories Discipline Biomedicine Job Type Postdoctoral Employment - Hours Full time Duration Permanent Qualification PhD Sector Hospital Apply on website (This will open in a new  … Postdoctoral Research Position in Computational Biology Employer The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Location Dallas, Texas (US) Salary Commensurate with experience Closing date 10 Mar 2027 View more categories View less categories Discipline Biomedicine Job Type Postdoctoral Employment - Hours Full time Duration Permanent Qualification PhD Sector Hospital Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 seconds) Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. …",
    "details_checked": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6243,7 +6017,7 @@
    "details": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Employer University of Arizona Location Phoenix, Arizona Salary Competitive Closing date 17 Mar 2027 View more categories View less categories Discipline Biomedicine Job Type Faculty Member , Professor Employment - Hours Full time Duration Permanent Qualification PhD Sector Academia Apply on website (This will open in a new window from which you will  … Areas of emphasis include, but are not limited to, computational medicine, artificial intelligence (AI) and machine learning (ML) in healthcare and medicine, clinical informatics, digital health innovation, biomedical data science and data-driven implementation science, particularly as applied to complex diseases such as diabetes, cancer, and other chronic health conditions. … These hires are supported by the long-term strategic vision of the College and are aligned with the University’s priority to strengthen data science-driven innovations in healthcare, discovery science and precision medicine across the state. … Duties & Responsibiliti",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6270,7 +6044,7 @@
    "details": "Postdoc Research Associate Employer Brown University Location Providence, Rhode Island (US) Salary NIH guidelines Closing date 17 Mar 2027 View more categories View less categories Discipline Biomedicine , Life Science Job Type Postdoctoral Employment - Hours Full time Duration Fixed term Qualification PhD Sector Academia Apply on website (This will open in a new window from which you will be automatically redirected to an external site after 5 s … Potential projects in the Lee Lab will build on exciting recent findings including. … Preferred qualifications include experience and skills in immunology, molecular, cellular biology, and/or bioinformatics.",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6378,7 +6152,7 @@
    "check_advt": false,
    "score": 95,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6405,7 +6179,7 @@
    "details": "← Positions Research Fellow (Pharmacy and Pharmaceutical Sciences) National University of Singapore · Singapore · 🇸🇬 Singapore Biology Immunology Bioinformatics Deadline 2027-05-11 · 180 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position We are seeking a highly motivated and independent Research Fellow t … ← Positions Research Fellow (Pharmacy and Pharmaceutical Sciences) National University of Singapore · Singapore · 🇸🇬 Singapore Biology Immunology Bioinformatics Deadline 2027-05-11 · 180 days left ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6432,7 +6206,7 @@
    "details": "← Positions Postdoctoral Scholar-Department of Dermatology University of California, Irvine · Irvine · 🇺🇸 United States Biology Bioinformatics Deadline 2027-05-13 · 191 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position dermatology / school of medicine. Position overview Salary range: The salary range fo … ← Positions Postdoctoral Scholar-Department of Dermatology University of California, Irvine · Irvine · 🇺🇸 United States Biology Bioinformatics Deadline 2027-05-13 · 191 days left ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6461,7 +6235,7 @@
    "details": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Employer Westlake University School of Life Science Location Hangzhou, Zhejiang, China Salary Internationally competitive salary and startup package Closing date 14 May 2027 View more categories View less categories Discipline Biomedicine , Chemistry , Health Science , Life Science , Physics Job Type Faculty Member Employment - Hours Full time Dura … SLS has established state-of-the-art animal facilities and core technology platforms, including cryo-electron microscopy, mass spectrometry, flow cytometry, light microscopy, genomics, metabolism, bioinformatics, and high-throughput screening.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6490,7 +6264,7 @@
    "details": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Employer Westlake University School of Life Science Location Hangzhou, Zhejiang, China Salary Internationally competitive salary and startup package Closing date 14 May 2027 View more categories View less categories Discipline Biomedicine , Chemistry , Health Science , Life Science Job Type Faculty Member Employment - Hours Full time Duration Fixe … Successful applicants will be offered internationally competitive salaries and benefits, a generous start-up package, modern laboratory space, and access to state-of-the-art core facilities at WLLSB, including cryo-electron microscopy, mass spectrometry, flow cytometry, light microscopy, genomics, metabolism, bioinformatics, and high-throughput screening.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6576,7 +6350,7 @@
    "details": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Employer China National Center for Bioinformation Location Beijing (CN) Salary Case-by-case. Internationally competitive salary and benefits Closing date 23 Jun 2027 View more categories View less categories Discipline Biomedicine , Computing , Health Science , Life Science , Mathematics , Physics Job Type Bioinformatician , Postdoctoral , Principal Inves … Internationally competitive salary and benefits Closing date 23 Jun 2027 View more categories View less categories Discipline Biomedicine , Computing , Health Science , Life Science , Mathematics , Physics Job Type Bioinformatician , Postdoctoral , Principal Investigator , Professor Employment - Hours Full time Duration Fixed term Qualification PhD Sector Academia Apply now Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. … Send job Job Details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents China National Center for Bioinformation (CNCB) is",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6654,7 +6428,7 @@
    "details": "← Positions Open Positions - Specialist Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences. Position overview Salary range: A … ← Positions Open Positions - Specialist Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6682,7 +6456,7 @@
    "details": "← Positions Open Positions - Postdoctoral Scholar Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences. Position overview Salar … ← Positions Open Positions - Postdoctoral Scholar Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6710,7 +6484,7 @@
    "details": "← Positions Open Positions - Project Scientist Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences. Position overview Salary r … ← Positions Open Positions - Project Scientist Series University of California, Irvine · Irvine · 🇺🇸 United States Bioinformatics Biology Deadline 2027-06-30 · 239 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position systems biology / charlie dunlop school of biological sciences.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6735,7 +6509,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6760,7 +6534,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6871,7 +6645,7 @@
    "details": "Faculty Positions (Life Science and Technology) Employer ShanghaiTech University Location Shanghai (CN) Salary Competitive salary Closing date 25 Aug 2027 View more categories View less categories Discipline Biomedicine , Life Science Job Type Faculty Member Employment - Hours Full time Duration Fixed term Qualification PhD Sector Academia Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. Send … Biomedicine and Pharmacology Developmental and Regenerative Biology Genomics, Proteomics and Bioinformatics Metabolism and Physiology Molecular and Cellular Biology Neuroscience Computational Structural Biology Infection and Immunology We offer internationally competitive start-up funds, including provisions for Research Associates and Post-Doctoral fellows, and ensure that laboratory space aligns with the specific requirements of your research. … AI-driven drug design, De novo protein design, Bioinformatics, Medicinal chemistry, Chemical biology, Drug modality development . … iHuman brings together interdisciplinary research teams working",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -6898,7 +6672,7 @@
    "details": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Employer The Stomatology Hospital, Zhejiang University School of Medicine Location Hangzhou, Zhejiang (CN) Salary You can bid it! Closing date 29 Sep 2027 View more categories View less categories Discipline Clinical , Health Science , Life Science Job Type Faculty Member , Health Professional , Lecturer , Postdoctoral , Principal Investigator , Professor , Researcher Employment - Hours F … Send job Job Details Zhejiang University (ZJU), founded in 1897, ranks among the top 3 on Chinese mainland and within the top 100 in the Times Higher Education World Reputation Ranking and QS World University Rankings. … Bio-medical Science, Immunology, Stem Cell and Regenerative Medicine, Biomaterial, Engineering and Bioinformatics, Statistics as well as all other fields related with dental researches.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7123,7 +6897,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7181,7 +6955,7 @@
    "details": "← Positions Full Professional Researcher – Krummel lab University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Bioinformatics Biology Deadline 2028-02-06 · 460 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position pathology / school of medicine. Position description Full Professi … ← Positions Full Professional Researcher – Krummel lab University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Bioinformatics Biology Deadline 2028-02-06 · 460 days left ↗ Aggregated listing Collected from the institution's own careers page. … Position description Full Professional Researcher – Krummel lab The Krummel lab in the Department of Pathology seeks a computational scientist to help lead the UCSF Custom Immunoprofiler project (co-led by the Krummel and Combes labs at UCSF), applying single-cell genomics and machine learning to patient tumor samples and to in vivo and ex vivo perturbation models i … Full",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7264,7 +7038,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7349,7 +7123,7 @@
    "check_advt": false,
    "score": 55,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7519,7 +7293,7 @@
    "details": "← Positions Postdoctoral Fellow in Bioinformatics - Gastroenterology Johns Hopkins University · Baltimore, MD · 🇺🇸 United States Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position School of Medicine — Gastroenterology Postdoctoral Research Fellow - Bioinformatics The applicant will be fully proficie … ← Positions Postdoctoral Fellow in Bioinformatics - Gastroenterology Johns Hopkins University · Baltimore, MD · 🇺🇸 United States Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position School of Medicine — Gastroenterology Postdoctoral Research Fellow - Bioinformatics The applicant will be fully proficient in R programming, computer coding for genomic data biomarker analyses, familiar with handling large datasets, and a strong background in biostatistics. … Experience in epigenetic biomarker development and validation a plus Degree: … Must hold a doctora",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7550,7 +7324,7 @@
    "details": "← Positions Postdoctoral Research Fellow - Computational Biology - Ghobrial Lab Dana-Farber Cancer Institute · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The lab of Dr. Irene Ghobrial is seeking a highly motivated Postdoctoral Research Fellow to conduct computational … ← Positions Postdoctoral Research Fellow - Computational Biology - Ghobrial Lab Dana-Farber Cancer Institute · 🇺🇸 United States Bioinformatics Biology ↗ Aggregated listing Collected from the institution's own careers page. … Based on the mission of the Ghobrial lab, the successful candidate will be responsible for identifying novel biomarkers for tumor burden, tumor biology, and immune state in both the bone marrow and pe … Full description on the original posting ↗ Research topics Bioinformatics Machine Learning Genomics Proteomics Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7673,7 +7447,7 @@
    "details": "chevron_left Übersicht Postdoctoral Researcher in Computational Biology and Animal Genomics 100%, Zurich, fixed-term print Drucken The Animal Genomics group within the Institute of Agricultural Sciences at ETH Zurich investigates (epi-)genomes and transcriptomes of farm animals to identify trait-associated genomic features and causal sequence variants. To do so, we develop and apply bioinformatics and statistical methods to characterize populatio … chevron_left Übersicht Postdoctoral Researcher in Computational Biology and Animal Genomics 100%, Zurich, fixed-term print Drucken The Animal Genomics group within the Institute of Agricultural Sciences at ETH Zurich investigates (epi-)genomes and transcriptomes of farm animals to identify trait-associated genomic features and causal sequence variants. … To do so, we develop and apply bioinformatics and statistical methods to characterize population-scale short and long-read sequencing data. … You will join the Animal Genomics group led by Hubert Pausch. … Project background Interested in biobank-scale cohorts, pangenomes, pantranscriptome",
    "details_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7703,7 +7477,7 @@
    "details": "Assistant researcher within Computational Biology with a focus on Precision Medicine Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with  … Assistant researcher within Computational Biology with a focus on Precision Medicine Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. … Subject area Computational biology and precision medicine, with emphasis on multi-omics integration, proteomics and machine learning applied to human disease. … About the position The Fenyo Lab (https://fenyolab.org) develops computational and machine learning methods and applies them to integrate multi-omics, tissue imaging and electronic health record data in order to understand disease biology and improve patient care. … Mul",
    "details_checked": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -7967,7 +7741,7 @@
    "details": "Associate Researcher in Translational Oncogenomics and Bioinformatics Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgro … Associate Researcher in Translational Oncogenomics and Bioinformatics Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. … The Translational Oncogenomics research group conducts research in cancer genomics, bioinformatics, biomarkers and precision medicine, with close links to clinical practice. … The group provides an international and interdisciplinary research environment comprising researchers, doctoral students and bioinformaticians, with national and international collaborations. … Work duties and responsibilities We are seeking an experienced researcher wi",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8288,7 +8062,7 @@
    "check_advt": false,
    "score": 77,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -8318,7 +8092,7 @@
    "details": "Match Fellowships & Scholarships by Your Qualification & Eligibility Select your degree stage (B.Sc., M.Sc., Ph.D., Postdoc, or Faculty) and exam status to instantly see every Indian and international fellowship you qualify for — including stipend slabs, age/experience limits, and direct-entry fellowships that don't require NET/GATE. Browse All Open Scholarships Fellowship Proposal & SOP Support Galley Fellowship Eligibility Engine Select Your Qu … Pre-final year B.Tech, M.Sc., Integrated M.Sc., or B.Pharm students in Biotechnology, Life Sciences, Computational Biology, or allied areas with CGPA ≥ 8.0. … / M.Tech / MVSc / B.Tech in Biotechnology, Bioinformatics, Life Sciences, Microbiology, Biochemistry, Genetics, or allied disciplines with ≥60% marks. … or equivalent degree in Biomedical Sciences, Life Sciences, Microbiology, Genetics, Biotechnology, Biochemistry, Bioinformatics, or Public Health with ≥55% marks.",
    "details_checked": true,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8376,7 +8150,7 @@
    "check_advt": false,
    "score": 74,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -8463,7 +8237,7 @@
    "check_advt": false,
    "score": 74,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8492,7 +8266,7 @@
    "details": "Our people Almost 1,000 scientists, developers, engineers and skilled professionals work together to deliver the Sanger Institute’s cutting-edge genomic research. Find out more Careers Create a lasting legacy. Join us. We specialise in growing the next generation of genomics scientists, technicians, IT and support services Find out more Study We are committed to training the next generation of pioneering genome scientists and clinicians Find out  … Our people Almost 1,000 scientists, developers, engineers and skilled professionals work together to deliver the Sanger Institute’s cutting-edge genomic research. … We specialise in growing the next generation of genomics scientists, technicians, IT and support services Find out more Study We are committed to training the next generation of pioneering genome scientists and clinicians Find out more Explore our governance Sanger Leadership Team The Sanger Leadership Team is an Executive Committee that reports to the Director and the Genome Research Limited (GRL) Board.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8520,7 +8294,7 @@
    "check_advt": false,
    "score": 70,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8548,7 +8322,7 @@
    "check_advt": false,
    "score": 70,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8576,7 +8350,7 @@
    "details": "Senior Lecturer in Medical Bioinformatics with a Specialization in Computational Biology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants w … Senior Lecturer in Medical Bioinformatics with a Specialization in Computational Biology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. … Employment This is a permanent position as a senior lecturer in medical bioinformatics with a focus on computational biology, based at the Department of Laboratory Medicine (ILM), the Department of Translational Medicine (ITM), or the Department of Clinical Sciences, Malmö (IKVM). … Subject description Medical bioinformatics and computational biology encompass the development and application of computational methods for the",
    "details_checked": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8662,7 +8436,7 @@
    "check_advt": false,
    "score": 70,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8689,7 +8463,7 @@
    "check_advt": false,
    "score": 69,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -8905,7 +8679,7 @@
    "check_advt": false,
    "score": 69,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8963,7 +8737,7 @@
    "details": "Assistant Researcher in Neurodegenerative Disease Login and apply Lund University, Faculty of Medicine, Dept. Clinical Sciences, Malmö Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcome … We analyze large datasets collected from patients and cognitively unimpaired volunteers, who undergo extensive testing with neuroimaging, biomarker measurements and neuropsychological testing. … The position will relate to combining AI with proteomics data for the purposes of improving diagnosis and monitoring of neurodegenerative diseases across multiple platforms. … presenting data and findings at internal and external research meetings; … in engineering, machine learning, bioinformatics, neuroscience, physics, mathematics, statistics, quantitative biology, or a related discipline.",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -8990,7 +8764,7 @@
    "details": "← Positions Postdoctoral Position in Bioinformatics and Gene Regulation Ashwin Woodhoo - CiMUS USC · Spain · 🌍 Europe Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position We are recruiting a postdoctoral researcher to investigate gene regulation in Schwann cell biology, with a focus on demyeli … ← Positions Postdoctoral Position in Bioinformatics and Gene Regulation Ashwin Woodhoo - CiMUS USC · Spain · 🌍 Europe Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. … from 35.000€ gross salary Research topics Bioinformatics Policy Compiled from the institution's own careers or faculty pages.",
    "details_checked": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9189,7 +8963,7 @@
    "details": "Postdoctoral position in viral immunology at Lund University Virus Centre Login and apply Lund University, Department of Laboratory Medicine Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University w … Advanced methodologies, including state-of-the-art single-cell technologies, are employed to gain understanding of virus-host interactions that influence pathogenesis. … In the immunological characterization advanced high-parameter flow cytometry, transcriptomic, and proteomic platforms will be used. … The generated data will be analyzed with the help of bioinformatics and biostatistics, compiled and summarized in reports and manuscripts that are submitted to scientific journals for review and publication. … During the employment period, active participation in group meetings and project presentations is also expected, including own presen",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9220,7 +8994,7 @@
    "details": "chevron_left Übersicht Bioinformatician Spatial Transcriptomics and Single-Cell Analysis 80%-100%, Zurich, fixed-term print Drucken The Functional Genomics Center Zurich (FGCZ) is an interdisciplinary research and training center of the University of Zurich and ETH Zurich. We support life science research with state-of-the-art technologies for genomics, transcriptomics, proteomics, and metabolomics as well as high-end bioinformatics analysis. The … chevron_left Übersicht Bioinformatician Spatial Transcriptomics and Single-Cell Analysis 80%-100%, Zurich, fixed-term print Drucken The Functional Genomics Center Zurich (FGCZ) is an interdisciplinary research and training center of the University of Zurich and ETH Zurich. … We support life science research with state-of-the-art technologies for genomics, transcriptomics, proteomics, and metabolomics as well as high-end bioinformatics analysis. … The FGCZ bioinformatics group provides raw data processing, high-performance computing, statistical evaluation, interpretation, and integrated analysis of omics data as a service to and in collabo",
    "details_checked": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9336,7 +9110,7 @@
    "details": "Page 1 of 7  \n \n \n \n \n \n \n \n \nAdvertisement No. NIBMG/ ACAD/PROJECT RECT./2026-27/092 Date: 25-06-2026 \n \nPosition available \nProject name: Uncovering the functional significance of novel genetic variations in multi-ancestry Indian \npopulations through integrative genomics and proteomics analysis \n       Funding Agency: Department of Biotechnology, Govt of India \n \nPrincipal Investigator’s name: Prof Analabha Basu \nProject Description: How genomi … Uncovering the functional significance of novel genetic variations in multi-ancestry Indian \npopulations through integrative genomics and proteomics analysis \n       Funding Agency: … How genomic variation impacts phenotype is a fundamental problem of disease \ngenetics. … Efforts to understand genomic variants to gene \nexpression have been Eurocentric and hence its transability in understanding disease phenotype in \nother populations, like India has been limited. … Our goal is to \nidentify functional underpinnings of these novel genetic alterations through an integrated multi-omics \napproach.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9362,7 +9136,7 @@
    "check_advt": false,
    "score": 63,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -9482,7 +9256,7 @@
    "details": "Federico Abascal Staff Scientist Martincorena Group Dr Dominic Absolon Senior Computer Biologist Dr Hend Abu-Elmakarem Postdoctoral Fellow Blaxter Group Dr David Adams Head of the Somatic Genomics Programme and Senior Group Leader Adams Group Mr Timi Odimegwu Adewumi Advanced Research Assistant DNA Pipelines Tobi Ajenifuja Advanced Laboratory Automation Specialist DNA Pipelines Research and Development Prof Alfred Amambua-Ngwa International Fello … Federico Abascal Staff Scientist Martincorena Group Dr Dominic Absolon Senior Computer Biologist Dr Hend Abu-Elmakarem Postdoctoral Fellow Blaxter Group Dr David Adams Head of the Somatic Genomics Programme and Senior Group Leader Adams Group Mr Timi Odimegwu Adewumi Advanced Research Assistant DNA Pipelines Tobi Ajenifuja Advanced Laboratory Automation Specialist DNA Pipelines Research and Development Prof Alfred Amambua-Ngwa International Fellow at the Sanger Institute, and Professor at the Medical Research Unit The Gambia at LSHTM Dr Carl Anderson Head of Human Genetics and Senior Group Leader Anderson Group Holly Anderson Advanced Rese",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9544,7 +9318,7 @@
    "details": "Faculty Recruitments Faculty Recruitments Recruitment for Faculty Positions Detailed Advertisement (Dated 30-09-2026) Instructions for Online Recruitment Application Form Click here to fill Online Recruitment Application Form Recruitment for Lecturers on Contract Basis Detailed Advertisement (Dated 15-06-2026) Instructions for Online Recruitment Application Form Click here to fill Online Recruitment Application Form Corrigendum Recruitment for Le … 3 \n \ndesign and assembly of genetic circuits and de novo \npathway construction for novel biomolecule production, \nenabling sustainable bioengineering, AI/ML models for \nsystems biology (e.g., deep learning for protein folding \nprediction, network inference), bioinf ormatics pipelines, \nand big data analytics using Python, R, TensorFlow, and \nAlphaFold derivatives. … biomarker discovery, rational design of targeted \ntherapeutics and precision medicine via multi - omics \nintegration, AI-accelerated drug discovery. … Experie nce in \nresearch using clinical samples and collaborations with \nclinicians, bioinformaticians, and Industry. … high -\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9573,7 +9347,7 @@
    "check_advt": false,
    "score": 59,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -9780,7 +9554,7 @@
    "details": "      Date: 25.11.2026  \n                        \nSubject: Advertisement for the post of Research Associate-I (No. of Posts: One)  \nApplications are invited from Indian nationals with excellent academic and research backgrounds for the post \nof Research Associate-I in a DBT funded project. Details are given below:  \n  \nName of the Post  Research Associate-I \nNo. of Posts  One  \nProject Title    Identifying novel genetic variants and drug targets  … Remuneration  INR 58,000/- + 27% HRA   \nRequired Qualifications    PhD (awarded or thesis submitted) in Bioinformatics/Computational Biology/Computer \nScience/Mathematics/Statistics \nEssential/Desired \nExperience  \nCandidates with prior experience in the following areas will be given preference. … • Experience in analyzing high volume of multi-omics data \n• Experience in developing AI/ML algorithms for analyzing multi-omics data \n• Experience in handling clinical records/EHR data \n• Development of bioinformatics tools/databases/web-applications \nAge Limit  Not more than 35 years as on the last day of application, relaxations for SC/ST/OBC ",
    "details_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9808,7 +9582,7 @@
    "details": "Postdoctoral research fellow position in computational biology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds an … Postdoctoral research fellow position in computational biology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. … Description of the workplace The research group led by David Fenyö develops computational and machine learning methods and applies them to integrate multi-omics data, tissue imaging, and electronic health record data. … Description of the project Spatial omics technologies have developed more rapidly than the methods needed to analyse the data they generate. … We are now seeking a postdoctoral researcher to lead the development and application of co",
    "details_checked": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9863,7 +9637,7 @@
    "details": "Meet Our People: Working at Sanger Institute Explore what our employees, students, and alumni from across our Institute have to say about what they do, life at Sanger Institue and more Find out more Life at Sanger Join our rich, diverse culture with many opportunities to grow Find out more Postdoctoral Fellow Programme Training and developing our scientists is at heart of our research Find out more Technician Commitment Find out how we support ou … Learn how our legal team, led by Senior Legal Counsels Katie and Lilly, enables scientific innovation by supporting research agreements, navigating legal challenges, and fostering collaborations that drive genomic discovery.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9891,7 +9665,7 @@
    "details": "Meet Our People: Working at Sanger Institute Explore what our employees, students, and alumni from across our Institute have to say about what they do, life at Sanger Institue and more Find out more Life at Sanger Join our rich, diverse culture with many opportunities to grow Find out more Postdoctoral Fellow Programme Training and developing our scientists is at heart of our research Find out more Technician Commitment Find out how we support ou … Learn how our legal team, led by Senior Legal Counsels Katie and Lilly, enables scientific innovation by supporting research agreements, navigating legal challenges, and fostering collaborations that drive genomic discovery.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9919,7 +9693,7 @@
    "details": "Meet Our People: Working at Sanger Institute Explore what our employees, students, and alumni from across our Institute have to say about what they do, life at Sanger Institue and more Find out more Life at Sanger Join our rich, diverse culture with many opportunities to grow Find out more Postdoctoral Fellow Programme Training and developing our scientists is at heart of our research Find out more Technician Commitment Find out how we support ou … Learn how our legal team, led by Senior Legal Counsels Katie and Lilly, enables scientific innovation by supporting research agreements, navigating legal challenges, and fostering collaborations that drive genomic discovery.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -9950,7 +9724,7 @@
    "details": " \n \nAdvertisement No: NIBMG/ADMIN/ACADEMIC/PRJ RECT/2025-26/286            Date:02-01-2026 \n \nPosition available: Online Interview \nProject Title: Identification of potentially aggressive CTCs (Circulating Tumour Cells) using single cell \nmultiomics: Implications for prognostication and therapeutic target identification in Oral Squamous \nCell Carcinoma patients” \n \nProject Description: In this project, m ultiomic analysis of potentially aggressiv … Identification of potentially aggressive CTCs (Circulating Tumour Cells) using single cell \nmultiomics: … In this project, m ultiomic analysis of potentially aggressive circulating tumour cells  \n(OSCC) at the single-cell level will be undertaken to provide insights into the heterogeneity of CTCs and help \nidentify aggressive subpopulations of CTCs. … Demonst\nrated \nexperien\nce in \nsingle \ncell \ntranscrip\ntomics, \ncancer \ngenomics\n, human \ndisease \ngenomics \n2. … Publicati\non in at \nleast one \npeer \nreviewed \njournal   \nConduct single cell \ntranscriptomic and ATAC -\nSeq experiments and data \nanalysis, cell culture and \nother related work.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10096,7 +9870,7 @@
    "check_advt": false,
    "score": 55,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10127,7 +9901,7 @@
    "details": "Research engineer within antibody technology and cellular therapies Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgroun … The main research areas include immuno-oncology, sensitization, and biomarkers. … Advanced technologies are utilized within the department, including genomics and transcriptomics, antibody development based on phage display, large-scale mass spectrometry-based proteomics, and associated bioinformatics. … Every year, our researchers – many of whom work in world-leading profile areas – publish around 100 theses and 2 000 scientific findings.",
    "details_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10158,7 +9932,7 @@
    "details": "Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and dive … The department’s research activities include immuno-oncology, sensitization, and biomarkers. … Advanced technologies are employed within the department, including genomics and transcriptomics, spectral flow cytometry, phage display-based antibody development, mass spectrometry-based proteomics, and associated bioinformatics. … Every year, our researchers – many of whom work in world-leading profile areas – publish around 100 theses and 2 000 scientific findings.",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10187,7 +9961,7 @@
    "details": "Postdoctoral Researcher in exosome-based cancer therapy and liquid biopsy development Login and apply Do you want to contribute to top quality medical research? Our research involves developing novel and innovative drug delivery technologies that can carry therapies to the target tissues safely and efficiently. In this connection, we engineer exosomes with enhanced delivery and targeting capacities and screen our wide array of exosome designs in  … Tumor derived exosomes can be found in all body fluids and can act as a fingerprint, carrying genomic and proteomic information of the cancer. … RNA-sequencing and/or experience with molecular cloning, extensive knowledge regarding cell culture work including generation of stable cell clones for protein expression. … Secondly, experience in proteomics and flow cytometric analysis of protein expression are wanted. … Flemingsberg Choose to work at KI – Ten reasons why Application An employment application must contain the following documents in English or Swedish:",
    "details_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10382,7 +10156,7 @@
    "check_advt": false,
    "score": 53,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10693,7 +10467,7 @@
    "details": "← Positions Postdoctoral Research Fellow - Sethi Lab (JR-8290-1) Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The Sethi Laboratory at Dana-Farber Cancer Institute and Harvard Medical School is seeking an outstanding experimental  … ← Positions Postdoctoral Research Fellow - Sethi Lab (JR-8290-1) Dana-Farber Cancer Institute · 🇺🇸 United States Medicine Biology Bioinformatics ↗ Aggregated listing Collected from the institution's own careers page.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10778,10 +10552,38 @@
    "details": "      Date: 18.12.2026  \n                        \nSubject: Advertisement for the post of Project Research Scientist- II (Non-Medical) (Department of \nBiotechnology)  \nApplications are invited from Indian nationals with excellent academic and research backgrounds for the post \nof Project Research Scientist- II (Non-Medical) in an ICMR funded project. Details are given below:  \n  \nName of the Post  Project Research Scientist- II (Non-Medical)   \nNo … of Posts  One  \nProject Title    Center for Radiogenomics Research in Oncology for Theranostics Advancement   \nPeriod of Appointment  The appointment will be on a purely temporary basis for 11 months (starting as soon as \npossible). … Remuneration  INR 67,000/- + 30% HRA   \nRequired \nQualifications  \n  PhD (thesis submitted or awarded) in Computational Biology, Computer Science, Artificial \nIntelligence and related areas. … • Experience in developing AI/ML algorithms for large volume of multi-omics data of \ncancer patients \n• Experience in developing AI/ML algorithms for analyzing medical images e.g., \nMRI, CT, PET-CT or Mammograms.",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "fd37ad7b042a",
+   "title": "BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 Jan",
+   "url": "https://www.biotecnika.org/2026/12/nipgr-research-associate-jobs-walk-in-2027/",
+   "context": "BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 January 2027 BRIC-NIPGR, New Delhi is holding walk-in interviews for temporary Research Associate and Project Scientist positions in DBT projects. These NIPGR Research Associate Jobs are open to candidates with a PhD in biological or life sciences. Walk-in on 18 […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-22",
+   "deadline": null,
+   "details": "Table of Contents Toggle BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 January 2027 Job Details Job Description Eligibility Criteria Required Skills Salary NIPGR RA Recruitment: Walk-in Details Additional Information BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 January 2027 BRIC-NIPGR, New Delhi is holding walk-in interviews for temporary Rese … Table of Contents Toggle BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 January 2027 Job Details Job Description Eligibility Criteria Required Skills Salary NIPGR RA Recruitment: … Walk-in Details Additional Information BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 January 2027 BRIC-NIPGR, New Delhi is holding walk-in interviews for temporary Research Associate and Project Scientist positions in DBT projects.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 50,
+   "matched": [
+    "genomics",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "1a2ccfb66d03",
@@ -10807,7 +10609,7 @@
    "details": "Bioinformatician in NGS at Clinical Genomics Login and apply Karolinska Institutet, Department of Microbiology, Tumor and Cell Biology Do you want to work at the forefront of molecular precision diagnostics? Clinical Genomics Stockholm is looking for a bioinformatician who wants to develop, validate and operate the analysis pipelines that underpin genetic diagnostics and research. You will be a key member of a multidisciplinary team, working clos … Bioinformatician in NGS at Clinical Genomics Login and apply Karolinska Institutet, Department of Microbiology, Tumor and Cell Biology Do you want to work at the forefront of molecular precision diagnostics? Clinical Genomics Stockholm is looking for a bioinformatician who wants to develop, validate and operate the analysis pipelines that underpin genetic diagnostics and research. … You will be a key member of a multidisciplinary team, working closely with clinicians, molecular biologists, bioinformaticians and software developers, both within Clinical Genomics and together with Karolinska University Hospital and research groups at Karolin",
    "details_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10835,7 +10637,7 @@
    "details": " \n \n \nAdvertisement No: NIBMG/ADMIN/ESTB/2026-27/246            Date: 02-11-2026 \n         \n \nPosition available: Online Interview  \n \nBRIC-National Institute of Biomedical Genomics (NIBMG) Kalyani is an Institute of Government \nof India, Ministry of Science & Technology, Department of Biotechnology. The Institute has \ncreated the necessary physical infrastructure and critical platform technologies to support \nresearch, translation and training i … Online Interview  \n \nBRIC-National Institute of Biomedical Genomics (NIBMG) Kalyani is an Institute of Government \nof India, Ministry of Science & Technology, Department of Biotechnology. … The Institute has \ncreated the necessary physical infrastructure and critical platform technologies to support \nresearch, translation and training in biomedical genomics. … Applications are invited for the \nposition of Project Linked Person for extramural projects to be executed by the BRIC-National \nInstitute of Biomedical Genomics, Kalyani. … Leveraging multi-omics profiling, longitudinal cohorts, and computational genomics \npipelines established at N",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10862,7 +10664,7 @@
    "details": " \n_______________________________________________________________________________________________________ \n \nAdvertisement No.: NIBMG/ ACAD/PROJECT RECT./2026-27/094                 Date:25   - 06 -2026                                                                            \n                                                   \nPosition available: Online Interview \n \nBRIC-National Institute of Biomedical Genomics (NIBMG) Kalyani is an Institute  … Online Interview \n \nBRIC-National Institute of Biomedical Genomics (NIBMG) Kalyani is an Institute of Government of India, \nMinistry of Science & Technology, Department of Biotechnology. … The Institute has created the necessary \nphysical infrastructure and critical platform technologies to support research, translation and training\nin biomedical genomics. … Applications are invited f o r  the position o f  Project Linked Perso n (Senior Project Associate)  for \nextramural project to be executed by  the BRIC-National institute o f  Biomedical Genomics, Kalyani. … An Integrative-genomics framework to identify c o r e  genes casually driving",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10889,7 +10691,7 @@
    "details": " \nAdvertisement No: NIBMG/ADMIN/ESTB/2025-26/325                    Date: 03-02-2026 \nPosition available: Online Interview \nProject Title: Expansion of INSACOG - Wastewater Surveillance of SARS-CoV-2, Emerging Pathogens and \nAntimicrobial Resistance through Genomics-Based Methods  \nThe National Institute of Biomedical Genomics (NIBMG) is an Institute of Biotechnology Research and Innovation \nCouncil of Department of Biotechnology,  Government of  … Expansion of INSACOG - Wastewater Surveillance of SARS-CoV-2, Emerging Pathogens and \nAntimicrobial Resistance through Genomics-Based Methods  \nThe National Institute of Biomedical Genomics (NIBMG) is an Institute of Biotechnology Research and Innovation \nCouncil of Department of Biotechnology,  Government of India. … This is the first institution in India explicitly devoted \nto research, training, translation & service and capacity -building in Biomedical Genomics. … BRIC-NIBMG was an important core laboratory and integral partner of Indian SARS -CoV-2 Genomic Consortium \n(INSACOG) from its establishment during the COVID-19 pandemic, Dece",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -10916,7 +10718,7 @@
    "details": " \n \nAdvertisement No: NIBMG/ADMIN/ESTB/2025-26/227     Date: 11 - 11 -2025 \nPosition available: Online Interview \nProject Title: Expansion of INSACOG - Wastewater Surveillance of SARS-CoV-2, Emerging \nPathogens and Antimicrobial Resistance through Genomics-Based Methods  \nThe National Institute of Biomedical Genomics (NIBMG) is an Institute of Biotechnology Research and \nInnovation Council of Department of Biotechnology, Government of India. This … Expansion of INSACOG - Wastewater Surveillance of SARS-CoV-2, Emerging \nPathogens and Antimicrobial Resistance through Genomics-Based Methods  \nThe National Institute of Biomedical Genomics (NIBMG) is an Institute of Biotechnology Research and \nInnovation Council of Department of Biotechnology, Government of India. … This is the first institution in \nIndia explicitly devoted to research, training, translation & service and capacity -building in Biomedical \nGenomics. … BRIC-NIBMG was an import ant core laboratory and integral partner of Indian SARS -CoV-2 Genomic \nConsortium (INSACOG) from its establishment during the COVID-19 pandemic, Dec",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11028,7 +10830,7 @@
    "check_advt": false,
    "score": 48,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11058,7 +10860,7 @@
    "check_advt": false,
    "score": 45,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11115,7 +10917,7 @@
    "details": "Staff All Alumni (914) Current staff (579) Roles All roles Scientific (1063) Faculty (67) Information Technology (167) Pipelines (139) Board of Management (10) Non-science staff (205) International Fellow (12) Honorary Faculty (27) Associate Faculty (24) Career Development Fellow (4) Fellowship (1) Visiting worker (2) Clinician Scientist (2) Clinical Fellow (1) Programmes All programmes Parasites and Microbes (124) Somatic Genomics (157) Cellular … Staff All Alumni (914) Current staff (579) Roles All roles Scientific (1063) Faculty (67) Information Technology (167) Pipelines (139) Board of Management (10) Non-science staff (205) International Fellow (12) Honorary Faculty (27) Associate Faculty (24) Career Development Fellow (4) Fellowship (1) Visiting worker (2) Clinician Scientist (2) Clinical Fellow (1) Programmes All programmes Parasites and Microbes (124) Somatic Genomics (157) Cellular Genomics (122) Tree of Life (106) Malaria (25) Human Genetics (96) Open Targets (24) Cellular Operations (21) Informatics and Software Development (5) Strategy and Delivery (16) DNA Sequencing (17",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11169,7 +10971,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11197,7 +10999,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11224,7 +11026,7 @@
    "details": "Dr V. Arun Nagaraj, Scientist-F, BRIC-Institute ofLife Sciences, Bhubaneswar, has been elected as a Fellow of The National Academy of Sciences(NASI), India. October 14, 2025 0 INSTITUTE OF LIFE SCIENCES, BHUBANESWAR\nLIST OF GAZETTED HOLIDAYS DURING THE CALENDAR YEAR 2026\nSl. Gazetted Holiday Month & \nDate\nSaka Date Day of Week\nSAKA ERA 1947\n01. Republic Day January 26 Magha 06 Monday\n02. Holi March 04 Phalguna 13 Wednesday\n03. Id-ul-Fitr March 21",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11362,7 +11164,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11417,7 +11219,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11445,7 +11247,7 @@
    "check_advt": false,
    "score": 43,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11504,7 +11306,7 @@
    "check_advt": false,
    "score": 43,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11590,7 +11392,7 @@
    "check_advt": false,
    "score": 42,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11644,7 +11446,7 @@
    "details": "Skip to main content The People Research Groups Principal Investigators Project Investigators DBT-Wellcome Fellows CSIR Bhatnagar Fellows J C Bose Fellows INSA Scientists Ramanujan Faculty Fellows Principal Investigators A S Sreedhar Scientist-G Ajay Gaur Scientist-G Anant Bahadur Patel Scientist-G B Kiran Kumar Scientist-E Dhananjay Chaturvedi Scientist-E Divya Tej Sowpati Scientist-E G Umapathy Scientist-G Hitendra Kumar Patel Scientist-G Ishwa … Thakur Scientist-F DBT-Wellcome Fellows Dhananjay Chaturvedi Scientist-E Jahnavi Joshi Scientist-E Janesh Kumar Scientist-F CSIR Bhatnagar Fellows Amitabha Chattopadhyay CSIR Bhatnagar Fellow K Thangaraj CSIR Bhatnagar Fellow J C Bose Fellows G R Chandak J C Bose Fellow Manjula Reddy J C Bose Fellow Rajan Sankaranarayanan Outstanding Scientist Rakesh Kumar Mishra AcSIR Distinguished Emeritus Professor INSA Scientists Imran Siddiqi Emeritus Scientist Ramanujan Faculty Fellows Puja Banerjee Ramanujan Faculty Fellow Siddharth Shrikant Kulkarni Ramanujan Faculty Fellow modal-check Demo Title About CCMB Profile Charter Campuses Awards & Recogni",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11667,7 +11469,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11692,7 +11494,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11717,7 +11519,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11742,7 +11544,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11767,7 +11569,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11792,7 +11594,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11815,7 +11617,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11840,7 +11642,7 @@
    "details": "Skip to main content Open Positions",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11867,7 +11669,7 @@
    "details": "PhD Programmes We have a 4-year PhD programme and a Clinical PhD programme, registered with the University of Cambridge, which are open to UK and overseas applicants. Find out more 4-year PhD programme We welcome applications from students who wish to utilise genomic technologies to advance the understanding of biology and improve health. Find out more Clinical PhD programme Clinical PhD fellowships are available for clinical health professionals … Find out more 4-year PhD programme We welcome applications from students who wish to utilise genomic technologies to advance the understanding of biology and improve health. … Find out more Clinical PhD programme Clinical PhD fellowships are available for clinical health professionals with an aptitude for research and the potential to become future leaders in genomics, biomedicine and healthcare science.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11892,7 +11694,7 @@
    "details": "Loading... Careers/Opportunities - Scientist Positions Home Careers/Opportunities Scientist Positions Advt. No. Job Title Category Remarks Download(s) Action No information to display at present. Please visit later Back to Top Hrqt{ dTfr\nSE ffiffi s{TT{urq ulk ryqfirn qftqq\nGE fiqtltr+t ftrnq €rrcq\nBrorrcnNoLoGY RrsElRcH lNo lNNovATloN CouNctt-\nA DeplnrMENT or BtorrcHNoLoGY ORclNtzlttoN\nAr-990 1 1/1/2023-MED-DBT Dated: 24.09.2025\nOFFICE MEMORANDU … All monies received by the Society by way of grants, gifts, donations, \nendowments (as per provisions of IT Act 1961), sponsorships and/or other \nearnings (user charges, royalty, tech transfer fee etc)/  legally valid \ncontributions from individuals and bodies corporate or societies or other legal \nentities (National & International). … Page 4 \n \n4.2 At the Research Institution, officer authorized by the Director of the Research \nInstitution and t he Deputy Director-General (Administration) or any other \nofficer authorized by the Director -General for matters concerning BRIC \nSecretariat, shall have the power to file and defend suits and o",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11917,7 +11719,7 @@
    "details": "Congratulations to Drs. Dr. Sanjeeb Sahoo & Amaresh Panda for being featured in the world’s top 2% scientists list of 2025, as published by Ioannidis, John P.A. (2025), “August 2025 data-update for Updated science-wide author databases of standardized citation indicators”, Elsevier Data Repository, V8, doi: 10.17632/btchxktzyw.8 September 25, 2025 0 Congratulations to Drs. Dr. Sanjeeb Sahoo & Amaresh Panda for being featured in the world’s top 2%",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11941,7 +11743,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -11967,7 +11769,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -11992,7 +11794,7 @@
    "details": "A- A A+ Name of Vacancy Category Last Date Document Detailed notification for recruitment of Assistant, Upper Division Clerk and Lower Division Clerk at ICMR-NIE - English Version Permanent Post 2025-08-14 LDC_UDC_Assistant_English_Version.pdf Detailed notification for recruitment of Assistant, Upper Division Clerk and Lower Division Clerk at ICMR-NIE - Hindi Version Permanent Post 2025-08-14 LDC_UDC_Assistant_Hindi_Version.pdf Addendum to the ad",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12015,7 +11817,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12024,7 +11826,7 @@
    "id": "d0cb19ace98f",
    "title": "Advertisement & Application Form (English) ( 1.68 MB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792669555_advertisementforadgaondeputationbasis.pdf",
-   "context": "Serial Number: 5 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
+   "context": "Serial Number: 8 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -12038,7 +11840,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -12049,7 +11851,7 @@
    "id": "7fa47b3db7ae",
    "title": "Advertisement & Application Form (Hindi) ( 819.24 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1792755237_recruitmentofassistantdirectorgeneraladmin-hindipdf.pdf",
-   "context": "Serial Number: 5 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
+   "context": "Serial Number: 8 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -12063,7 +11865,7 @@
    "check_advt": true,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -12090,7 +11892,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … They shall undertake to actively \nparticipate in the meetings of the Board and Committees on which they serve.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12115,7 +11917,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … Attend meetings as Legal Member in various Committees of BIRAC. … They shall undertake to actively \nparticipate in the meetings of the Board and Committees on which they serve.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12140,7 +11942,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … They shall undertake to actively \nparticipate in the meetings of the Board and Committees on which they serve.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12165,7 +11967,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … Coordinating with Mission Director and the PMU - BIRAC team for organizing meetings (national and international) seminars, outreach activities and communicating strategy. … They shall undertake to actively \nparticipate in the meetings of the Board and Committees on which they serve.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12190,7 +11992,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … Coordinating with Mission Director and the PMU - BIRAC team for organizing meetings (national and international) seminars, outreach activities and communicating strategy. … They shall undertake to actively \nparticipate in the meetings of the Board and Committees on which they serve.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12215,7 +12017,7 @@
    "details": "BIRAC-New Toggle navigation About About Us Message from Managing Director Our Board Code of Conduct Publications BIRAC Departments Programmes Incubation BioNEST Ideation to Early Stage BIG SITARE E-YUVA Ideation to Late Stage BIPP SBIRI Translation Research PACE Social Innovation SPARSH Equity Funding SEED Fund LEAP Fund BioAngels Program Fund of Funds - AcE Thematic Support Quest for Assistive Technologies SoCH जनCARE Banana Fortification Produc … Responsible for organizing all Meetings, Interaction and Advisory Group Discussion including international conferences and workshops. … Desirable Experience in Project management, monitoring and evaluation, including development of conceptual frameworks, management of monitoring systems, implementation and - supervision of evaluations and reporting of evaluation findings. … Synthesize and document results from grants and contracts including preparing briefings and portfolio reviews to leadership; … Experience in project monitoring and evaluation, including development of conceptual frameworks, management of monitoring systems, implementati",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12494,7 +12296,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -12521,7 +12323,7 @@
    "check_advt": false,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -12549,7 +12351,7 @@
    "check_advt": false,
    "score": 40,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false,
@@ -12629,7 +12431,7 @@
    "details": "chevron_left Übersicht Postdoctoral Researcher – Metabolism of the Neuroblastoma Tumor Microenvironment 100%, Zurich, fixed-term print Drucken This joint postdoctoral position is part of the recently awarded NCCR Children and Cancer . It bridges the Laboratory of Exercise and Health , headed by Prof. Dr. Katrien De Bock (Department of Health Sciences and Technology, ETH Zurich), an expert in vascular metabolism with the laboratory of Dr. Raphael  … The work is carried out in close collaboration with the wider NCCR consortium, combining human patient samples, genetic mouse models, single-cell and spatial transcriptomics, and functional vascular/metabolic assays. … Establish and characterize novel genetic and/or orthotopic mouse models of neuroblastoma Investigate how neuroblastoma rewires the metabolic tumor microenvironment, with emphasis on vascular and immune-metabolic crosstalk Characterize tumor vascular diversity, organization and metabolic gradients, and their relationship to hypoxia and nutrient/oxygen delivery Profile the immune TME and its interaction with the tumor vasculat",
    "details_checked": true,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12892,7 +12694,7 @@
    "check_advt": false,
    "score": 40,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12942,7 +12744,7 @@
    "details": "neeri-scientist-selected-for-indias-46th-antarctic-mission \n \n\n\n \n",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12967,7 +12769,7 @@
    "details": "Dr. Debishree Khan, Scientist-D at CSIR–National Environmental Engineering Research Institute (CSIR-\nNEERI), Nagpur, was nominated by the Ministry of Environment, Forest and Climate Change (MoEFCC), \nGovernment of India, to represent India at the SACEP Regional Workshop on \"Accelerating Waste \nMethane Mitigation in South Asia for Climate, Health and Development Co-benefits\" held in Colombo, Sri \nLanka. \nShe presented India's waste sector GHG inve",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -12992,7 +12794,7 @@
    "details": "Dr A Ramesh Kumar, Scientist-F, CSIR-NEERI participated in the “India-Norway Dialogue on \nWaste-to-Resource Solutions in the Cement and Construction Sectors” jointly organised by CSIR \nand the Research Council of Norway on 10 November 2026 in Delhi. \n \nDr Kumar made a presentation on “India’s National Implementation Plan and Legacy POPs \nInventory: An Update”. In his talk, Dr Kumar focused on the updated inventory of legacy POPs \nstockpiles viz. ",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13017,7 +12819,7 @@
    "details": "Er. Jowin Joseph, Scientist-E, CSIR-NEERI delivered a lecture on ‘Mission Zero Waste: \nAwareness on Solid Waste Management Rules, 2026’ at the National Institute of Technology \nTiruchirappalli (NIT Trichy) on 22 October 2026. \n \nThe lecture was organized by the Centre for Sustainability and the Department of Civil \nEngineering, NIT Trichy, with the objective of creating awareness about sustainable solid waste \nmanagement practices and the importa",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13042,7 +12844,7 @@
    "details": "Dr. Krishna Khairnar, Scientist & Head, EE&PM Division, CSIR-NEERI and Dr. Nidheesh P. V., \nScientist-F, CSIR-NEERI delivered scientific lectures on 24 September 2026 during the three-day \n‘Grant Writing and Research Methodology Workshop’ at Gajra Raja Medical College (GRMC), \nGwalior. \nDr. Khairnar delivered the inaugural scientific talk, “Scientific Grant Writing in the 21st Century: \nFunding Landscape, Emerging Opportunities and Essential Skil",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13067,7 +12869,7 @@
    "details": "Dr. Ritesh Vijay, Scientist F and Chair, Wastewater Management and Er. Abhishek Bisarya, Scientist D \nfrom CSIR-NEERI, were invited by Wainganga College of Engineering and Management (WCEM) for an \ninteraction on liquid waste management with the college officials on 27 August 2026. \n \nDuring the visit, the CSIR-NEERI team highlighted the importance of environmental sustainability and \ngreen campus practices for creating a cleaner, healthier and r",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13092,7 +12894,7 @@
    "details": "Dr. Padma S. Rao, Chief Scientist and Chair, EIAAP Division, CSIR-NEERI, was the Chief Guest \nat the 80th Independence Day Celebration held at NEERI Modern School, Nagpur, on 15 \nAugust 2026. In her address, she encouraged the students to develop a spirit of patriotism, \ndiscipline and responsibility, and inspired them to work hard, learn continuously and \ncontribute positively to the nation’s progress. She also encouraged the students to develop",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13117,7 +12919,7 @@
    "details": "Dr. B. Padma S. Rao, Scientist G and Chair, Environmental Impact Assessment, Audit & \nPlanning (EIAAP) Division, CSIR-NEERI, participated as a panelist at the BRICS Transport \nWorking Group Side Event organized by the Ministry of Road Transport and Highways \n(MoRTH) on 10 July 2026 in Nagpur. During the panel discussion on “Climate-Resilient \nInfrastructure,” she delivered a presentation on “Strengthening Environmental Impact \nAssessment through ",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13142,7 +12944,7 @@
    "details": "On the occasion of World Environment Day 2026, CSIR-NEERI released the book “Fungal Diversity \nin CSIR-NEERI Nagpur”, authored by Dr. Shalini Dhyani, Scientist E & Head, Centre for Ecological \nSystems & Resilience Design, with Ms. Saraniya Swaminathan as co-author. \nThe book showcases the rich fungal diversity documented on the CSIR-NEERI campus, with special \nemphasis on macrofungi. Featuring photographs and key identification characteristics, i",
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -13171,7 +12973,7 @@
    "check_advt": false,
    "score": 40,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
