@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T02:48+05:30",
+  "updated": "2026-12-22T15:04+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,15 +10,15 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 4978,
-   "open_matches": 465,
-   "urgent": 94,
-   "new_this_run": 2,
+   "total_indexed": 5005,
+   "open_matches": 473,
+   "urgent": 100,
+   "new_this_run": 7,
    "saved": 0,
    "permanent_india": 83,
-   "postdoc_india": 19,
-   "postdoc_abroad": 228,
-   "permanent_abroad": 57,
+   "postdoc_india": 20,
+   "postdoc_abroad": 233,
+   "permanent_abroad": 58,
    "sources_ok": 163,
    "sources_total": 209
   }
@@ -310,7 +310,7 @@
    "id": "415facf2dc58",
    "title": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain",
    "url": "https://www.nature.com/naturecareers/job/12866060/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/",
-   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 2 days left",
+   "context": "Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain 1 day left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -712,6 +712,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "4bf3c491493d",
+   "title": "Project Research Scientist-II (Non-Medical) in Radiogenomics and AI at IIT Hyderabad",
+   "url": "https://researchersjob.com/project-research-scientist-ii-iit-hyderabad/",
+   "context": "IIT Hyderabad Project Research Scientist-II (Non-Medical), ICMR radiogenomics, ₹67,000/month + 30% HRA, apply by 27 December 2026.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-22",
+   "deadline": "2026-12-27",
+   "details": "Summary IIT Hyderabad, Dept. of Biotechnology, invites Indian nationals for one Project Research Scientist-II (Non-Medical) in ICMR project “Center for Radiogenomics Research in Oncology for Theranostics Advancement”. Detail Information Designation Project Research Scientist-II (Non-Medical) Institute IIT Hyderabad Posts One Remuneration ₹67,000/month + 30% HRA Duration 11 months temporary Last Date 27 December 2026 Research Area AI/ML for multi- … of Biotechnology, invites Indian nationals for one Project Research Scientist-II (Non-Medical) in ICMR project “Center for Radiogenomics Research in Oncology for Theranostics Advancement”. … Detail Information Designation Project Research Scientist-II (Non-Medical) Institute IIT Hyderabad Posts One Remuneration ₹67,000/month + 30% HRA Duration 11 months temporary Last Date 27 December 2026 Research Area AI/ML for multi-omics cancer data, medical imaging (MRI/CT/PET-CT/mammograms), clinical/EHR data. … Eligibility PhD thesis submitted/awarded in Computational Biology, Computer Science, AI or related.",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 44,
+   "matched": [
+    "computational biology",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "4944130eb4b4",
@@ -1414,6 +1442,33 @@
    "new": false
   },
   {
+   "id": "bab5fc579e8f",
+   "title": "Research Associate-I in Bioinformatics and EV Therapeutics at BRIC-ILS Bhubaneswar",
+   "url": "https://researchersjob.com/research-associate-i-ils-bhubaneswar/",
+   "context": "BRIC-ILS RA-I Advt. 44/2026 Bioinformatics/database, ₹58,000/month + 20% HRA, apply by 31 December 2026.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-22",
+   "deadline": "2026-12-31",
+   "details": "Summary BRIC-ILS Bhubaneswar invites applications for one Research Associate-I (Advt. 44/2026), DBT circRNA/EV therapeutics project, under Dr. Mamoni Dash. Detail Information Designation Research Associate-I Institute BRIC-Institute of Life Sciences Remuneration ₹58,000/month + 20% HRA Last Date 31 December 2026 Research Area Bioinformatics and database development for circRNA peptide / cargo-engineered EV therapeutics. Eligibility PhD Science/En … Detail Information Designation Research Associate-I Institute BRIC-Institute of Life Sciences Remuneration ₹58,000/month + 20% HRA Last Date 31 December 2026 Research Area Bioinformatics and database development for circRNA peptide / cargo-engineered EV therapeutics. … Eligibility PhD Science/Engineering or MD/MS Life Sciences, Bioinformatics + database expertise.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 44,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 44,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "422856de7faa",
    "title": "NIBMG Kalyani Project Associate-I | Cancer Chromatin Biology, Life Science Graduates Apply",
    "url": "https://www.biotecnika.org/2026/12/nibmg-kalyani-project-associate-i-job-2026/",
@@ -1762,6 +1817,34 @@
    "new": false
   },
   {
+   "id": "fb04598e6df1",
+   "title": "Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil ·",
+   "url": "https://www.openpostdoc.org/position/6b4167ec-d38a-421c-b7ef-8485daaa6cdb",
+   "context": "Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil · closes 2027-01-03",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-03",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 69,
+   "matched": [
+    "bioinformatic",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 69,
+   "details": "← Positions Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil · 🌎 Latin America Computer Science Bioinformatics Biology Deadline 2027-01-03 · 12 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position The overall objective is to develop and  … ← Positions Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil · 🌎 Latin America Computer Science Bioinformatics Biology Deadline 2027-01-03 · 12 days left ↗ Aggregated listing Collected from the institution's own careers page. … View the original posting ↗ Share About this position The overall objective is to develop and internally validate machine learning algorithms for adverse outcomes in the Network's two largest cohorts, quantifying the added value of genomics beyond clinical and laboratory information.",
+   "details_checked": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "d9e2ce8cf1ab",
    "title": "'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position.",
    "url": "https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/",
@@ -2013,6 +2096,33 @@
    "new": false
   },
   {
+   "id": "a413418ebf38",
+   "title": "Postdoctoral Researcher in Population Genomics of Honeybee resistance to Varroa destructor",
+   "url": "https://euraxess.ec.europa.eu/jobs/489361",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 73,
+   "matched": [
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 73,
+   "details": "22 Dec 2026 Job Information Organisation/Company Institutionen för ekologi Research Field Biological sciences Researcher Profile Recognised Researcher (R2) Application Deadline 4 Jan 2027 - 12:00 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description D … 22 Dec 2026 Job Information Organisation/Company Institutionen för ekologi Research Field Biological sciences Researcher Profile Recognised Researcher (R2) Application Deadline 4 Jan 2027 - 12:00 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Department of Ecology We are looking for a highly motivated postdoctoral with a strong interest in evolutionary genomics and the genetic basis of disease resistance. … Within this project, the postd",
+   "details_checked": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "f93caaa9e4cc",
    "title": "Research Fellow in Computational Biology",
    "url": "https://www.jobs.ac.uk/job/DTP939/research-fellow-in-computational-biology",
@@ -2191,6 +2301,31 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "0e42eb6e9142",
+   "title": "Postdoctoral Researcher in Population Genomics of Honeybee resistance to Varroa destructor Swedish University of Agricultural Sciences (SLU) · Sweden ·",
+   "url": "https://www.openpostdoc.org/position/d422a480-963a-4142-9077-d0e5b67f656c",
+   "context": "Postdoctoral Researcher in Population Genomics of Honeybee resistance to Varroa destructor Swedish University of Agricultural Sciences (SLU) · Sweden · closes 2027-01-04",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 65,
+   "matched": [
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "1d2b43c62667",
@@ -2500,6 +2635,34 @@
    "details": "वेबसाइट हेतु \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद, नई Ǒदãलȣ \nसंÉया: आईसीएमआर/भतȸ/CHAMP/01/2026-आरपीसेल \nवै£ाǓनक पदɉ पर भतȸ हेतु सूचना \nआवेदन ĤाÜत करने कȧ अंǓतम तारȣख: 04.01.2027 (अपराéन 5:30 बजे तक) \n \nभारतीय आयुͪव[£ान अनुसंधान पǐरषद (आईसीएमआर), èवाèØय अनुसंधान ͪवभाग, èवाèØय एवं \nपǐरवार कãयाण मंğालय, भारत सरकार के अधीन एक èवायƣ संगठन है। पǐरषद अपने नई Ǒदãलȣ िèथत \nमुÉयालय और देश भर मɅ िèथत अपने 29 संèथानɉ/कɅ ġɉ तथा å यापक संÉया मɅ अपने फȧã ड èटेशनɉ के",
    "details_checked": true,
    "first_seen": "2026-12-07",
+   "last_seen": "2026-12-22",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "c70d4f8e4020",
+   "title": "Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco ·",
+   "url": "https://www.openpostdoc.org/position/787b6f9b-6f33-44db-b031-42f646cf2674",
+   "context": "Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco · closes 2027-01-05",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-05",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 69,
+   "matched": [
+    "bioinformatic",
+    "statistical genetics"
+   ],
+   "check_advt": false,
+   "score": 69,
+   "details": "← Positions Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Neuroscience Bioinformatics Deadline 2026-11-22 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position neurology / school of medicine. Position descri … ← Positions Professional Research Positions | Department of Neurology University of California, San Francisco · San Francisco · 🇺🇸 United States Medicine Neuroscience Bioinformatics Deadline 2026-11-22 · 19 days left ↗ Aggregated listing Collected from the institution's own careers page. … This role is expected to provide research expertise in neuroimaging, statistical genetics, data generation and analysis, bioinformatics, machine … Full description on the original posting ↗ Research topics Neuroscience Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-11-03",
    "last_seen": "2026-12-22",
    "status": "open",
    "match": true,
