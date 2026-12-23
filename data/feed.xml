@@ -2,7 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-23T09:07:12Z</updated>
+  <updated>2026-12-23T19:20:08Z</updated>
+  <entry>
+    <title>Freshers Molecular Biology Job at Thermo Fisher Scientific, Bangalore | Apply Online Here</title>
+    <link href="https://www.biotecnika.org/2026/12/thermo-fisher-molecular-biology-job-bangalore/"/>
+    <id>urn:jobwatch:534e636f299d</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2027-01-05 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Two Post-doctoral Research Associate Positions in (1) Molecular Bacterial Pathogenesis and (2) Bacterial Pathogen Genomics &amp; AMR</title>
+    <link href="https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr"/>
+    <id>urn:jobwatch:b4ef5571dfce</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Dr. Sergiusz Serwa group (Sonata Bis 10 - project) 12/2026</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489973"/>
+    <id>urn:jobwatch:29288696c74b</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Assistant / Associate Professor in Bioinformatics (x2 posts)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB656/assistant-associate-professor-in-bioinformatics-x2-posts"/>
+    <id>urn:jobwatch:63db3f3ee6ab</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[permanent] jobs.ac.uk (UK) · China · Deadline 2027-01-31 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Lead Bioinformatics &amp; Machine Learning Scientist (Epigenomics)</title>
+    <link href="https://job-boards.greenhouse.io/natera/jobs/6233380004"/>
+    <id>urn:jobwatch:699ccfb80924</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[permanent] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 100</summary>
+  </entry>
+  <entry>
+    <title>Computational Biologist</title>
+    <link href="https://job-boards.greenhouse.io/freenome/jobs/8658848002"/>
+    <id>urn:jobwatch:479796b3ca6e</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[other] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 68</summary>
+  </entry>
+  <entry>
+    <title>Senior Project Associate — paediatric rare genetic disorders</title>
+    <link href="https://www.ils.res.in/wp-content/uploads/2026/12/Advt-no-45-2026.pdf"/>
+    <id>urn:jobwatch:53f6ccc0f52c</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 63</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral position in de novo antibody and protein binder design (PA2026/3765)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:a3d8f0ca764c</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[postdoc] Lund University · Sweden · Deadline: see advert · score 59</summary>
+  </entry>
+  <entry>
+    <title>Research Scientist, Life Sciences (Computational)</title>
+    <link href="https://job-boards.greenhouse.io/anthropic/jobs/5357739008"/>
+    <id>urn:jobwatch:bc880b628364</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[permanent] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 50</summary>
+  </entry>
   <entry>
     <title>( 316.51 KB )</title>
     <link href="https://nabi.res.in/backend/web/img/jobs/jobs-770-Advertisement152026.pdf"/>
@@ -303,13 +366,6 @@
     <id>urn:jobwatch:1a2ccfb66d03</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 49</summary>
-  </entry>
-  <entry>
-    <title>IISER Bhopal Project Research Scientist-I Job | M.Sc Biochemistry/Biotechnology, miRNA Oral Cancer Biosensor ICMR Project Apply by 23 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/"/>
-    <id>urn:jobwatch:e8a69922a06c</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-23 · score 64</summary>
   </entry>
   <entry>
     <title>NIBMG Kalyani Hiring Project Research Scientist | Single-Cell Cancer &amp; Dengue Projects</title>
@@ -996,61 +1052,5 @@
     <id>urn:jobwatch:9ac5a59d4d4b</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 53</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Computational Biology – Choi Lab, UT Southwestern, USA</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-in-computational-biology-7/"/>
-    <id>urn:jobwatch:8c95941bf6f9</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · United States · Deadline: see advert · score 48</summary>
-  </entry>
-  <entry>
-    <title>ICGEB Recruitment 2026: 03 Research Associate (RA-I) Positions in Space Biotechnology, India</title>
-    <link href="https://researchersjob.com/03-research-associate-ra-i-positions/"/>
-    <id>urn:jobwatch:fef1875b2015</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-12-25 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Associate or Senior Editor, Nature Genetics</title>
-    <link href="https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:51309011b756</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>[other] Nature Careers · International · Deadline 2027-01-10 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Assistant researcher within Computational Biology with a focus on Precision Medicine (PA2026/3469)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:fb806191e63f</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 100</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral research fellow position in computational biology (PA2026/3404)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:992837/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:1339c9ae46ba</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>[postdoc] Lund University · Sweden · Deadline: see advert · score 59</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher: Large Scale Metagenomics and Phylogenomics at Wageningen University &amp; Research</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-large-scale-metagenomics/"/>
-    <id>urn:jobwatch:caa6bab19480</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Netherlands · Deadline 2027-01-04 · score 48</summary>
-  </entry>
-  <entry>
-    <title>PhD Scholarship in Computational Biology for Breast Cancer Research at University of Amsterdam, Nethaerlands</title>
-    <link href="https://researchersjob.com/phd-scholarship-in-computational-biology-6/"/>
-    <id>urn:jobwatch:9fbbdc84e4dc</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[phd] Researchersjob.com · Netherlands · Deadline 2027-01-05 · score 57</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in Functional Cancer Genomics – University of Helsinki, Finland</title>
-    <link href="https://researchersjob.com/postdoctoral-researcher-in-functional-cancer-genomics/"/>
-    <id>urn:jobwatch:435e5d09800f</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Finland · Deadline 2027-01-15 · score 52</summary>
   </entry>
 </feed>
