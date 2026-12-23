@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T01:10+05:30",
+  "updated": "2026-12-23T14:37+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5038,
-   "open_matches": 466,
-   "urgent": 93,
-   "new_this_run": 3,
+   "total_indexed": 5138,
+   "open_matches": 483,
+   "urgent": 94,
+   "new_this_run": 14,
    "saved": 0,
-   "permanent_india": 83,
-   "postdoc_india": 21,
-   "postdoc_abroad": 228,
-   "permanent_abroad": 57,
-   "sources_ok": 152,
+   "permanent_india": 85,
+   "postdoc_india": 22,
+   "postdoc_abroad": 236,
+   "permanent_abroad": 59,
+   "sources_ok": 165,
    "sources_total": 209
   }
  },
@@ -218,7 +218,7 @@
    "check_advt": false,
    "score": 74,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -249,7 +249,7 @@
    "check_advt": false,
    "score": 69,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -308,7 +308,7 @@
    "check_advt": false,
    "score": 63,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -336,7 +336,7 @@
    "check_advt": false,
    "score": 59,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -454,7 +454,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1085,7 +1085,7 @@
    "id": "92a8c8a23a65",
    "title": "Advertisement (English) ( 526.44 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1154,7 +1154,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1181,7 +1181,7 @@
    "check_advt": false,
    "score": 44,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1243,7 +1243,7 @@
    "id": "3980b3c47ab4",
    "title": "Advertisement (Hindi) ( 378.68 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795607733_advertisementrpcellscientist-dnon-medical-hindi.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1585,7 +1585,7 @@
    "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) 'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position. Deadline 3 Jan ’27 Published today Vacancy ID 5873 Apply now 30 days remaining Save Research fields Biological sciences; Computer science Job types Postdoc; Marketing and communications; Resear … Degree or equivalent experience in data management, data engineering, bioinformatics, research software development or a related field. … Clinical Sciences At the Department of Clinical Sciences , you will work alongside approximately 150 veterinarians and a similar number of support staff.",
    "details_checked": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1890,7 +1890,7 @@
    "check_advt": false,
    "score": 67,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -1965,7 +1965,7 @@
    "check_advt": false,
    "score": 65,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2121,7 +2121,7 @@
    "check_advt": false,
    "score": 48,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2130,7 +2130,7 @@
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
-   "context": "Serial Number: 6 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2198,7 +2198,7 @@
    "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future! Deadline 4 Jan ’27 Published today Vacancy ID 4235 Apply now 31 days rem … For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future! Deadline 4 Jan ’27 Published today Vacancy ID 4235 Apply now 31 days remaining Save Research fields Biological sciences Job types Research, development, innovation Education level Doctorate Weekly hours 32—36 hours per week Salary indication €4220—€6471 per month Locat",
    "details_checked": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2337,7 +2337,7 @@
    "id": "a2764d3547e7",
    "title": "Advertisement (Hindi) ( 940.01 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
-   "context": "Serial Number: 6 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2415,6 +2415,37 @@
    "new": false
   },
   {
+   "id": "ec1ad68554dc",
+   "title": "( 316.51 KB )",
+   "url": "https://nabi.res.in/backend/web/img/jobs/jobs-770-Advertisement152026.pdf",
+   "context": "S.No: 1 | Details: Walk-in Online Interview for the temporary Position Junior Research Fellow (01) Project Associate-1 (01) | Last Date for Application Submission: 05 Jan 2027 09:00 AM | Download: ( 316.51 KB ) ( 136.06 KB ) ( 145.18 KB )",
+   "source_id": "nabi",
+   "source_name": "BRIC-NABI Mohali",
+   "published": null,
+   "deadline": "2027-01-05",
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 59,
+   "matched": [
+    "bioinformatic",
+    "genomic",
+    "sequencing data",
+    "transcriptomic",
+    "whole-genome sequencing"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "details": "ब्रिक-राष्ट्रीय कृ ब्रि-खाद्य एवं जैवब्रवब्रिर्ााण संस्थाि \n(भूतपूवा राष्ट्रीय कृ ब्रि-खाद्य जैवप्रौद्योब्रिकी संस्थाि तथा िवोन्र्ेिी एवं अऩुप्रयुक्त जैव-प्रसंस्करण कें द्र) \n(जैव प्रौद्योब्रिकी ब्रवभाि, ब्रवज्ञाि एवं प्रौद्योब्रिकी र्ंत्रालय, भारत सरकार) \nिॉलेज ब्रसटी, सेक्टर-81, र्ोहाली, पंजाब(भारत)-140306  \n ब्रवज्ञापि संख्या िाबी/प्रशासि/5(09)/2026-27/शैक्षब्रणक-15                                                                    \nAdvt. No:  … “Designing and characterization of novel genome editing components by \nexploration of bioinformatics and molecular biology tools” (NABI-Core) \nPrinciple Investigator: … Knowledge and experience in bioinformatics analysis of various data and ability to explore whole-\ngenome sequencing databases for exploring novel sequences related to genome editing tools. … Understanding and experience in analysis of bioinformatics data related to whole-genome sequencing, \ntranscriptomics, and metabolomics data. … “Enhanced drought and heat stress resilience in direct-seeded rice through root \nand stomatal trait-based genomic approaches” (GAP-104) \nPrincip",
+   "details_checked": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "9fbbdc84e4dc",
    "title": "PhD Scholarship in Computational Biology for Breast Cancer Research at University of Amsterdam, Nethaerlands",
    "url": "https://researchersjob.com/phd-scholarship-in-computational-biology-6/",
@@ -2438,7 +2469,7 @@
    "check_advt": false,
    "score": 57,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false
@@ -2495,7 +2526,7 @@
    "check_advt": false,
    "score": 40,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "status": "open",
    "match": true,
    "new": false

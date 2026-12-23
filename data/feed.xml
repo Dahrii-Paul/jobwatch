@@ -2,13 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-22T19:40:12Z</updated>
+  <updated>2026-12-23T09:07:12Z</updated>
+  <entry>
+    <title>( 316.51 KB )</title>
+    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-770-Advertisement152026.pdf"/>
+    <id>urn:jobwatch:ec1ad68554dc</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] BRIC-NABI Mohali · India · Deadline 2027-01-05 · score 59</summary>
+  </entry>
+  <entry>
+    <title>Non-invasive RNA profiling for embryo assessment</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/313553/postdoctoral-research-fellow-in-non-invasive-rna-profiling-for-human-embryo-assessment"/>
+    <id>urn:jobwatch:01dd7b9500ad</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] Biochondrion Opportunity Explorer · Norway · Deadline 2027-01-07 · score 40</summary>
+  </entry>
+  <entry>
+    <title>Project Associate II • RNA splicing and cellular trafficking</title>
+    <link href="https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/application-for-the-position-of-project-associate-ii-in-a-research-project-funded-by-indo-french-cefipra-government-of-india"/>
+    <id>urn:jobwatch:1ae96843b6c5</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline 2027-01-10 · score 52</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow in Human Genetics &amp; Data Science University College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/c4f6cdf8-590f-40c3-ab53-f851205c4219"/>
+    <id>urn:jobwatch:1d2d5cc23adf</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-11 · score 85</summary>
+  </entry>
   <entry>
     <title>Research Fellow (Infection Biology)</title>
     <link href="https://www.jobs.ac.uk/job/DUB216/research-fellow-infection-biology"/>
     <id>urn:jobwatch:f4c9e29ca744</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-11 · score 62</summary>
+  </entry>
+  <entry>
+    <title>Project Associate I • Mitochondrial RNA regulation</title>
+    <link href="https://www.du.ac.in/uploads/new-web/18122026_Genetics_advertisement.pdf"/>
+    <id>urn:jobwatch:e3415fa63858</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline 2027-01-11 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Post-doctoral Research Fellow - AR3379 University of St Andrews · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/0b3b5db7-5338-4266-bf47-30547df88dea"/>
+    <id>urn:jobwatch:641743a9b536</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-15 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Computational Senior Research Fellow Queen Mary University of London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/a621e31c-b93b-4836-94a3-748e32528b30"/>
+    <id>urn:jobwatch:af0efd81f580</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[junior] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-17 · score 59</summary>
+  </entry>
+  <entry>
+    <title>Research Associate King's College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/cdc319ad-bb08-4ecd-b54a-f2fe1d4e1b39"/>
+    <id>urn:jobwatch:ccbb583266fe</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-18 · score 69</summary>
   </entry>
   <entry>
     <title>Research Associate - Bornelöv Group (Fixed Term)</title>
@@ -18,11 +74,53 @@
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-20 · score 92</summary>
   </entry>
   <entry>
+    <title>Postdoctoral Research Fellow in Cancer Genomics University of Reading · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/d91488d1-24d9-42d5-9815-833ab4074f31"/>
+    <id>urn:jobwatch:3eb7d4a0ed5e</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-28 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Research Assistant / Research Associate (Fixed Term) University of Cambridge · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/29bccbf8-d50e-40dc-9a5a-38f141f20401"/>
+    <id>urn:jobwatch:9d42ef9597b7</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-29 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Fellow - O’Garra Lab The Francis Crick Institute · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/45bf3711-dad8-41f0-b8d2-3d771a86ed9e"/>
+    <id>urn:jobwatch:d6a9b6f323ff</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-31 · score 54</summary>
+  </entry>
+  <entry>
+    <title>Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist Neurobiology and Brain</title>
+    <link href="https://www.nature.com/naturecareers/job/12868066/senior-bioinformatics-research-scientist-bioinformatics-research-scientist-neurobiology-and-brain/"/>
+    <id>urn:jobwatch:ca0b43b06c94</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · International · Deadline 2027-02-21 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Cancer bioinformatician in translational lung cancer proteomics research</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:1000838/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:8ab10daee6be</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 60</summary>
+  </entry>
+  <entry>
     <title>BRIC-NIPGR New Delhi Research Associate Walk-In | PhD Life Sciences, Rice Genomics Projects on 18 Jan</title>
     <link href="https://www.biotecnika.org/2026/12/nipgr-research-associate-jobs-walk-in-2027/"/>
     <id>urn:jobwatch:fd37ad7b042a</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline: see advert · score 50</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Human Genetics of Liver and Cardiometabolic Diseases</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:998355/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:f0920ef4c0e1</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 50</summary>
   </entry>
   <entry>
     <title>Project Research Scientist-II (Non-Medical) in Radiogenomics and AI at IIT Hyderabad</title>
@@ -954,103 +1052,5 @@
     <id>urn:jobwatch:435e5d09800f</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · Finland · Deadline 2027-01-15 · score 52</summary>
-  </entry>
-  <entry>
-    <title>Full Professorship (W3) of Bioinformatics (Chair)</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418519/full-professorship-w3-of-bioinformatics-chair-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:99e7082ebe48</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[other] Times Higher Education Jobs · Germany · Deadline 2027-01-24 · score 74</summary>
-  </entry>
-  <entry>
-    <title>Post-doctoral Fellow in the Division of Haematology, Medical Oncology</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418541/post-doctoral-fellow-in-the-division-of-haematology-medical-oncology/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:715de7efafbf</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Hong Kong · Deadline 2027-01-31 · score 92</summary>
-  </entry>
-  <entry>
-    <title>ADAPTMIF Doctoral Fellow (iDTC-MIF26-3-07)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/486627"/>
-    <id>urn:jobwatch:2ca5dfb0cf7e</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · United Kingdom · Deadline 2027-02-18 · score 54</summary>
-  </entry>
-  <entry>
-    <title>University Assistant Post Doc - RNA Bioinformatics</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418534/university-assistant-post-doc-rna-bioinformatics/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:03f535050be9</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · International · Deadline 2030-12-31 · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate University of Natural Resources and Life Sciences, Vienna (BOKU) · Austria · rolling</title>
-    <link href="https://www.openpostdoc.org/position/28a2ad68-8870-4155-beef-7d256624ca4a"/>
-    <id>urn:jobwatch:372bbd56a792</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Austria · Deadline: see advert · score 79</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher in Computational Biology</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:993987/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:a5b4ddc0c4ee</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 70</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Associate Duke University, NSOE-ENS &amp; ECS · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/2ff724ef-a6ee-453f-a8d3-30c0032e530e"/>
-    <id>urn:jobwatch:f5d389131a2c</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate Cornell University, Division of Nutritional Sciences · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/313bcb90-b6f7-481d-96c1-21d6ea86a490"/>
-    <id>urn:jobwatch:37a4866c02cd</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 54</summary>
-  </entry>
-  <entry>
-    <title>Assistant Professor in Dementia Epidemiology and Data Science</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:982713/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:7765e5e54db4</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[permanent] Karolinska Institutet · Sweden · Deadline: see advert · score 45</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in mechano-immunology</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:991125/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:56f0ba7527fa</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 43</summary>
-  </entry>
-  <entry>
-    <title>CALL FOR APPLICATIONS FOR THE RECRUITMENT OF AN ASSOCIATE RESEARCHER AT THE FUNDACIÓN DE INVESTIGACIÓN BIOMÉDICA DEL HOSPITAL UNIVERSITARIO DE LA PRINCESA</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/486228"/>
-    <id>urn:jobwatch:74be37cfc07f</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[other] EURAXESS (EU-wide) · Spain · Deadline 2026-12-23 · score 44</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow - Cancer and Genomics</title>
-    <link href="https://www.jobs.ac.uk/job/DTX452/research-fellow-cancer-and-genomics"/>
-    <id>urn:jobwatch:6c83c699ba04</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-04 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral researcher large scale metagenomics and phylogenomics Are you just as excited as we are about the fascinating world of microorganisms? As a postdoctoral researcher in large scale metagenomics and phylogenomics at Wageningen University &amp; Research, </title>
-    <link href="https://www.academictransfer.com/en/jobs/366257/postdoctoral-researcher-large-scale-metagenomics-and-phylogenomics/"/>
-    <id>urn:jobwatch:f9a5bbad3031</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-04 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher, Data-driven Protein Design and Analysis</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418501/postdoctoral-researcher-data-driven-protein-design-and-analysis/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:e179b917bd98</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · Finland · Deadline 2027-01-10 · score 77</summary>
   </entry>
 </feed>

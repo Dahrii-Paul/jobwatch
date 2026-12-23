@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T01:10+05:30",
+  "updated": "2026-12-23T14:37+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5038,
-   "open_matches": 466,
-   "urgent": 93,
-   "new_this_run": 3,
+   "total_indexed": 5138,
+   "open_matches": 483,
+   "urgent": 94,
+   "new_this_run": 14,
    "saved": 0,
-   "permanent_india": 83,
-   "postdoc_india": 21,
-   "postdoc_abroad": 228,
-   "permanent_abroad": 57,
-   "sources_ok": 152,
+   "permanent_india": 85,
+   "postdoc_india": 22,
+   "postdoc_abroad": 236,
+   "permanent_abroad": 59,
+   "sources_ok": 165,
    "sources_total": 209
   }
  },
@@ -44,7 +44,7 @@
    "count": 0,
    "url": "https://dbtindia.gov.in/whats-new/vacancies",
    "error": "https://dbtindia.gov.in/whats-new/vacancies: ConnectionError; https://dbtindia.gov.in/: ConnectionError",
-   "seconds": 6.1
+   "seconds": 6.2
   },
   {
    "id": "dst",
@@ -56,9 +56,9 @@
    "url": "https://www.dst.gov.in/",
    "error": "https://dst.gov.in/whatsnew/recruitment: 0 job-like links; https://dst.gov.in/: 0 job-like links",
    "seen_links": [
-    "[page size 8264 chars]"
+    "[page size 8258 chars]"
    ],
-   "seconds": 3.4
+   "seconds": 4.7
   },
   {
    "id": "bric",
@@ -70,7 +70,7 @@
    "url": "https://www.bric.nic.in/ibric-advertisements/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 10.0
+   "seconds": 12.5
   },
   {
    "id": "asrb",
@@ -81,7 +81,7 @@
    "count": 0,
    "url": "https://www.asrb.org.in/",
    "error": "https://www.asrb.org.in/: ConnectTimeout",
-   "seconds": 78.6
+   "seconds": 80.9
   },
   {
    "id": "upsc",
@@ -92,7 +92,7 @@
    "count": 0,
    "url": "https://upsc.gov.in/recruitment/recruitment-advertisement",
    "error": "https://upsc.gov.in/recruitment/recruitment-advertisement: HTTP 403",
-   "seconds": 1.4
+   "seconds": 1.6
   },
   {
    "id": "csir",
@@ -103,7 +103,7 @@
    "count": 2,
    "url": "https://www.csir.res.in/en/notification",
    "error": "",
-   "seconds": 1.9
+   "seconds": 2.4
   },
   {
    "id": "ncbs",
@@ -119,9 +119,9 @@
     "Anubis -> https://github.com/TecharoHQ/anubis",
     "Techaro -> https://techaro.lol",
     "CELPHASE -> https://bsky.app/profile/celphase.bsky.social",
-    "[page size 7160 chars]"
+    "[page size 7162 chars]"
    ],
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "id": "ccmb",
@@ -132,7 +132,7 @@
    "count": 4,
    "url": "https://www.ccmb.res.in/",
    "error": "",
-   "seconds": 20.4
+   "seconds": 117.3
   },
   {
    "id": "igib",
@@ -144,7 +144,7 @@
    "url": "https://www.igib.in/projects_positions",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 7.2
+   "seconds": 13.3
   },
   {
    "id": "nibmg",
@@ -155,7 +155,7 @@
    "count": 87,
    "url": "https://www.nibmg.ac.in/p/career",
    "error": "",
-   "seconds": 6.8
+   "seconds": 6.9
   },
   {
    "id": "rgcb",
@@ -167,7 +167,7 @@
    "url": "https://www.rgcb.res.in/jobs.php",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 9.2
+   "seconds": 10.3
   },
   {
    "id": "cdfd",
@@ -178,7 +178,7 @@
    "count": 5,
    "url": "https://www.cdfd.org.in/careers",
    "error": "",
-   "seconds": 1.0
+   "seconds": 1.2
   },
   {
    "id": "thsti",
@@ -189,7 +189,7 @@
    "count": 17,
    "url": "https://thsti.res.in/",
    "error": "",
-   "seconds": 15.9
+   "seconds": 31.3
   },
   {
    "id": "nii",
@@ -200,7 +200,7 @@
    "count": 4,
    "url": "https://www.nii.res.in/",
    "error": "",
-   "seconds": 5.3
+   "seconds": 2.1
   },
   {
    "id": "instem",
@@ -211,7 +211,7 @@
    "count": 2,
    "url": "https://instem.res.in/opportunities",
    "error": "",
-   "seconds": 1.7
+   "seconds": 1.8
   },
   {
    "id": "icgeb",
@@ -220,23 +220,20 @@
    "verified": false,
    "ok": false,
    "count": 0,
-   "url": "https://www.icgeb.org/",
-   "error": "https://www.icgeb.org/careers/: 0 job-like links; https://www.icgeb.org/: 0 job-like links",
-   "seen_links": [
-    "[page size 167 chars]"
-   ],
-   "seconds": 1.6
+   "url": "https://www.icgeb.org/careers/",
+   "error": "https://www.icgeb.org/careers/: HTTP 520; https://www.icgeb.org/: HTTP 520",
+   "seconds": 1.1
   },
   {
    "id": "researchersjob",
    "name": "Researchersjob.com",
    "region": "mixed",
    "verified": true,
-   "ok": false,
-   "count": 0,
-   "url": "https://researchersjob.com",
-   "error": "RuntimeError: wp-json: HTTPSConnectionPool(host='researchersjob.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=bioinformatics&per_page=40&_fields=link,title,date,excerpt,content (Caused by NewConnectionError(\"HTTPSConnection(host='researchersjob.com', port=443): Failed t",
-   "seconds": 796.5
+   "ok": true,
+   "count": 280,
+   "url": "https://researchersjob.com/wp-json",
+   "error": "",
+   "seconds": 43.2
   },
   {
    "id": "biotecnika",
@@ -247,7 +244,7 @@
    "count": 212,
    "url": "https://www.biotecnika.org/wp-json",
    "error": "",
-   "seconds": 35.9
+   "seconds": 42.4
   },
   {
    "id": "scilifelab",
@@ -255,10 +252,10 @@
    "region": "abroad",
    "verified": true,
    "ok": true,
-   "count": 14,
+   "count": 17,
    "url": "https://www.scilifelab.se/careers/?filter=researchers-research-engineers-and-postdocs",
    "error": "",
-   "seconds": 5.1
+   "seconds": 4.2
   },
   {
    "id": "euraxess",
@@ -266,10 +263,10 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 6,
+   "count": 4,
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=bioinformatics",
    "error": "",
-   "seconds": 4.7
+   "seconds": 0.6
   },
   {
    "id": "jobsacuk",
@@ -277,10 +274,10 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 14,
+   "count": 13,
    "url": "https://www.jobs.ac.uk/search/?keywords=bioinformatics",
    "error": "",
-   "seconds": 10.4
+   "seconds": 13.1
   },
   {
    "id": "naturecareers",
@@ -291,7 +288,7 @@
    "count": 18,
    "url": "https://www.nature.com/naturecareers/jobs/?keywords=bioinformatics",
    "error": "",
-   "seconds": 7.1
+   "seconds": 10.2
   },
   {
    "id": "ki",
@@ -302,7 +299,7 @@
    "count": 29,
    "url": "https://ki.se/en/vacancies",
    "error": "",
-   "seconds": 3.5
+   "seconds": 3.0
   },
   {
    "id": "uu",
@@ -313,7 +310,7 @@
    "count": 4,
    "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies",
    "error": "",
-   "seconds": 4.4
+   "seconds": 4.8
   },
   {
    "id": "kth",
@@ -324,7 +321,7 @@
    "count": 2,
    "url": "https://www.kth.se/en",
    "error": "",
-   "seconds": 5.0
+   "seconds": 5.4
   },
   {
    "id": "chalmers",
@@ -335,7 +332,7 @@
    "count": 2,
    "url": "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/",
    "error": "",
-   "seconds": 3.2
+   "seconds": 2.2
   },
   {
    "id": "lund",
@@ -343,10 +340,10 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 84,
+   "count": 83,
    "url": "https://www.lunduniversity.lu.se/vacancies",
    "error": "",
-   "seconds": 8.4
+   "seconds": 10.9
   },
   {
    "id": "liu",
@@ -400,7 +397,7 @@
     "Campus Development -> https://liu.se/en/about-liu/campus-development",
     "[page size 43044 chars]"
    ],
-   "seconds": 9.2
+   "seconds": 12.2
   },
   {
    "id": "unibas",
@@ -411,18 +408,62 @@
    "count": 1,
    "url": "https://www.unibas.ch/de/Jobs-und-Karriere/Offene-Stellen.html",
    "error": "",
-   "seconds": 9.4
+   "seconds": 25.9
   },
   {
    "id": "uzh",
    "name": "University of Zurich",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
-   "url": "https://www.uzh.ch/en/jobs.html",
-   "error": "https://www.uzh.ch/en/jobs.html: ConnectTimeout; https://www.jobs.uzh.ch/: ConnectTimeout; https://www.uzh.ch/en.html: ConnectTimeout",
-   "seconds": 234.7
+   "ok": true,
+   "count": 5,
+   "url": "https://www.uzh.ch/en.html",
+   "error": "",
+   "seen_links": [
+    "Logo der Universität Zürich, zur Startseite -> https://www.uzh.ch",
+    "Suche -> https://www.uzh.ch/de/search.html",
+    "Für Studierende -> https://www.students.uzh.ch",
+    "Für Mitarbeitende -> https://uzh.sharepoint.com/sites/uzhub",
+    "Home -> https://www.uzh.ch/de.html",
+    "Kontakt -> https://www.uzh.ch/de/contact.html",
+    "English -> https://www.uzh.ch/en/explore/work/jobs.html",
+    "Suche -> https://www.uzh.ch/de/search.html",
+    "Studieren Studieren -> https://www.uzh.ch/de/studies.html",
+    "Lehren Lehren -> https://www.uzh.ch/de/teachingandeducation.html",
+    "Forschen Forschen -> https://www.uzh.ch/de/researchinnovation.html",
+    "Entdecken Entdecken -> https://www.uzh.ch/de/explore.html",
+    "Events Events -> https://www.uzh.ch/de/events.html",
+    "News -> https://www.uzh.ch/de/news.html",
+    "News News -> https://www.uzh.ch/de/news.html",
+    "Home -> https://www.uzh.ch/de.html",
+    "Entdecken -> https://www.uzh.ch/de/explore.html",
+    "Arbeiten an der UZH -> https://www.uzh.ch/de/explore/work.html",
+    "Datenschutzerklärung -> https://www.uzh.ch/de/explore/work/jobs/privacy.html",
+    "Datenschutzerklärung UZH-Stellenportal -> https://www.uzh.ch/de/explore/work/jobs/privacy.html",
+    "Datenschutzerklärung -> https://www.uzh.ch/de/explore/work/jobs/privacy.html",
+    "Studienangebot -> https://www.uzh.ch/de/studies/programs.html",
+    "Bewerbung und Zulassung -> https://www.uzh.ch/de/studies/application.html",
+    "Semesterdaten -> https://www.uzh.ch/de/studies/dates/dates.html",
+    "Vorlesungsverzeichnis -> https://www.uzh.ch/de/studies/programs/vvz.html",
+    "Studierendenportal -> https://studentservices.uzh.ch/",
+    "Universitätsbibliotheken -> https://www.uzh.ch/de/explore/library.html",
+    "Weiterbildung -> https://www.uzh.ch/de/studies/programs/continuingeducation.html",
+    "Fakultäten und Institute -> https://www.uzh.ch/de/explore/faculties.html",
+    "Museen und Sammlungen -> https://www.uzh.ch/de/explore/museums.html",
+    "Spitäler und Kliniken -> https://www.uzh.ch/de/explore/hospitals.html",
+    "Mensen und Cafeterias -> https://www.mensa.uzh.ch/de.html",
+    "UZH Merchandise -> https://shop.uzh.ch/de/",
+    "Newsletter -> https://www.news.uzh.ch/de/subscribe.html",
+    "Jobs -> https://www.uzh.ch/de/explore/work/jobs.html",
+    "Telefonbuch -> https://www.phonebook.uzh.ch/",
+    "Standorte und Pläne -> https://www.uzh.ch/de/explore/info/sites.html",
+    "Öffnungszeiten -> https://www.uzh.ch/de/explore/info/hours.html",
+    "Für Medien -> https://www.news.uzh.ch/de/media.html",
+    "For Internationals -> http://www.internationals.uzh.ch/en.html",
+    "[frame] https://ohws.prospective.ch/public/v2/careercenter/1002007/?lang=de",
+    "[page size 206435 chars]"
+   ],
+   "seconds": 24.8
   },
   {
    "id": "mpg",
@@ -433,7 +474,7 @@
    "count": 5,
    "url": "https://www.mpg.de/jobboard",
    "error": "",
-   "seconds": 3.9
+   "seconds": 6.0
   },
   {
    "id": "leibniz",
@@ -444,7 +485,7 @@
    "count": 3,
    "url": "https://www.leibniz-gemeinschaft.de/en",
    "error": "",
-   "seconds": 2.4
+   "seconds": 2.5
   },
   {
    "id": "dkfz",
@@ -455,7 +496,7 @@
    "count": 6,
    "url": "https://www.dkfz.de/en/career",
    "error": "",
-   "seconds": 6.2
+   "seconds": 7.5
   },
   {
    "id": "dtu",
@@ -466,7 +507,7 @@
    "count": 4,
    "url": "https://www.dtu.dk/english/about/job-and-career/vacant-positions",
    "error": "",
-   "seconds": 3.0
+   "seconds": 5.3
   },
   {
    "id": "aau",
@@ -477,7 +518,7 @@
    "count": 4,
    "url": "https://www.vacancies.aau.dk/",
    "error": "",
-   "seconds": 1.7
+   "seconds": 1.5
   },
   {
    "id": "sdu",
@@ -513,7 +554,7 @@
     "DigitalExam Login to DigitalExam -> https://digitaleksamen.sdu.dk/",
     "Find person Search for contact information on employees -> https://www.sdu.dk/en/service/findperson",
     "Directory Finding your way at the University of Southern Den -> https://www.sdu.dk/en/service/vejviser",
-    "Login -> https://www.sdu.dk/identity/login/website/SitecoreIdentityServer/IdS4-AzureAd-Frontend?returnUrl=https://www.sdu.dk/en?p",
+    "Login -> https://www.sdu.dk/identity/login/website/SitecoreIdentityServer/IdS4-AzureAd-Frontend?returnUrl=https://www.sdu.dk/?pos",
     "DA -> https://www.sdu.dk/en?sc_lang=da",
     "University of Southern Denmark, SDU -> https://www.sdu.dk/en/",
     "University of Southern Denmark, SDU -> https://www.sdu.dk/en/?r=n",
@@ -530,9 +571,9 @@
     "Student housing -> https://www.sdu.dk/en/uddannelse/studenthousing",
     "Fees and Funding -> https://www.sdu.dk/en/uddannelse/fees_and_funding",
     "[frame] https://www.googletagmanager.com/ns.html?id=GTM-NCMMM8",
-    "[page size 199193 chars]"
+    "[page size 199032 chars]"
    ],
-   "seconds": 6.9
+   "seconds": 22.4
   },
   {
    "id": "univie",
@@ -543,7 +584,7 @@
    "count": 2,
    "url": "https://jobs.univie.ac.at/",
    "error": "",
-   "seconds": 3.9
+   "seconds": 4.1
   },
   {
    "id": "ista",
@@ -554,7 +595,7 @@
    "count": 1,
    "url": "https://ist.ac.at/en/jobs/",
    "error": "",
-   "seconds": 3.1
+   "seconds": 4.0
   },
   {
    "id": "uq",
@@ -565,7 +606,7 @@
    "count": 4,
    "url": "https://about.uq.edu.au/careers",
    "error": "",
-   "seconds": 3.3
+   "seconds": 8.8
   },
   {
    "id": "sanger",
@@ -576,7 +617,7 @@
    "count": 20,
    "url": "https://www.sanger.ac.uk/about/careers/",
    "error": "",
-   "seconds": 3.1
+   "seconds": 4.1
   },
   {
    "id": "icmr-emp",
@@ -584,10 +625,10 @@
    "region": "india",
    "verified": false,
    "ok": true,
-   "count": 12,
+   "count": 13,
    "url": "https://www.icmr.gov.in/employment-opportunities",
    "error": "",
-   "seconds": 2.9
+   "seconds": 4.1
   },
   {
    "id": "bric-work",
@@ -599,7 +640,7 @@
    "url": "https://www.bric.nic.in/work-with-us/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 6.7
+   "seconds": 12.2
   },
   {
    "id": "ugc",
@@ -610,7 +651,7 @@
    "count": 7,
    "url": "https://www.ugc.gov.in/",
    "error": "",
-   "seconds": 2.4
+   "seconds": 11.5
   },
   {
    "id": "anrf",
@@ -621,7 +662,7 @@
    "count": 4,
    "url": "https://anrf.gov.in/",
    "error": "",
-   "seconds": 1.1
+   "seconds": 2.8
   },
   {
    "id": "birac",
@@ -633,7 +674,7 @@
    "url": "https://birac.nic.in/misc.php?type=v",
    "error": "",
    "note": "found via careers link",
-   "seconds": 3.6
+   "seconds": 15.8
   },
   {
    "id": "iit-madras",
@@ -644,7 +685,7 @@
    "count": 2,
    "url": "https://www.iitm.ac.in/",
    "error": "",
-   "seconds": 2.2
+   "seconds": 10.5
   },
   {
    "id": "iit-delhi",
@@ -655,7 +696,7 @@
    "count": 17,
    "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
    "error": "",
-   "seconds": 2.6
+   "seconds": 11.1
   },
   {
    "id": "iit-bombay",
@@ -666,7 +707,7 @@
    "count": 1,
    "url": "https://www.iitb.ac.in/career",
    "error": "",
-   "seconds": 2.2
+   "seconds": 7.1
   },
   {
    "id": "iit-hyderabad",
@@ -674,10 +715,10 @@
    "region": "india",
    "verified": false,
    "ok": true,
-   "count": 113,
+   "count": 112,
    "url": "https://iith.ac.in/careers/",
    "error": "",
-   "seconds": 2.6
+   "seconds": 9.5
   },
   {
    "id": "iit-kanpur",
@@ -688,7 +729,7 @@
    "count": 2,
    "url": "https://www.iitk.ac.in/recruitment",
    "error": "",
-   "seconds": 4.8
+   "seconds": 87.9
   },
   {
    "id": "iit-kgp",
@@ -700,7 +741,7 @@
    "url": "https://www.iitkgp.ac.in/navpage/jobs",
    "error": "",
    "note": "found via careers link",
-   "seconds": 3.9
+   "seconds": 5.3
   },
   {
    "id": "iit-guwahati",
@@ -708,10 +749,10 @@
    "region": "india",
    "verified": false,
    "ok": true,
-   "count": 17,
+   "count": 18,
    "url": "https://www.iitg.ac.in/",
    "error": "",
-   "seconds": 2.2
+   "seconds": 3.9
   },
   {
    "id": "iit-roorkee",
@@ -722,7 +763,7 @@
    "count": 36,
    "url": "https://www.iitr.ac.in/",
    "error": "",
-   "seconds": 1.8
+   "seconds": 3.2
   },
   {
    "id": "iit-indore",
@@ -733,7 +774,7 @@
    "count": 1,
    "url": "https://www.iiti.ac.in/",
    "error": "",
-   "seconds": 1.4
+   "seconds": 3.8
   },
   {
    "id": "iit-jodhpur",
@@ -744,8 +785,7 @@
    "count": 5,
    "url": "https://www.iitj.ac.in/",
    "error": "",
-   "note": "site has a broken TLS certificate",
-   "seconds": 7.5
+   "seconds": 2.7
   },
   {
    "id": "iit-ropar",
@@ -759,7 +799,7 @@
    "seen_links": [
     "[page size 933 chars]"
    ],
-   "seconds": 1.0
+   "seconds": 1.3
   },
   {
    "id": "iit-mandi",
@@ -813,7 +853,7 @@
     "Indian Knowledge System and Mental Health Applications Centr -> https://iksmha.iitmandi.ac.in/",
     "[page size 98425 chars]"
    ],
-   "seconds": 80.8
+   "seconds": 80.4
   },
   {
    "id": "iit-bbs",
@@ -824,7 +864,7 @@
    "count": 3,
    "url": "https://www.iitbbs.ac.in/",
    "error": "",
-   "seconds": 2.6
+   "seconds": 4.1
   },
   {
    "id": "iit-gn",
@@ -847,7 +887,7 @@
    "url": "https://www.iitp.ac.in/notices",
    "error": "",
    "note": "found via careers link",
-   "seconds": 3.1
+   "seconds": 3.8
   },
   {
    "id": "iit-bhu",
@@ -858,7 +898,7 @@
    "count": 7,
    "url": "https://www.iitbhu.ac.in/",
    "error": "",
-   "seconds": 1.6
+   "seconds": 2.1
   },
   {
    "id": "iit-palakkad",
@@ -911,9 +951,9 @@
     "Archives -> https://iitpkd.ac.in/archives",
     "LMS | Moodle -> https://lms.iitpkd.ac.in",
     "[frame] https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.052565408499!2d76.72327250857225!3d10.807286089298902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba86eb5b2e20413%3A0x6ac0bc1d9e6a7141!2sIIT%20Palakkad!5e0!3m2!1sen!2sin!4v1687273934671!5m2!1sen!2sin",
-    "[page size 106204 chars]"
+    "[page size 105350 chars]"
    ],
-   "seconds": 7.1
+   "seconds": 6.2
   },
   {
    "id": "iit-tirupati",
@@ -927,7 +967,7 @@
    "seen_links": [
     "[page size 1831 chars]"
    ],
-   "seconds": 0.9
+   "seconds": 1.1
   },
   {
    "id": "iit-dharwad",
@@ -938,7 +978,7 @@
    "count": 10,
    "url": "https://www.iitdh.ac.in/",
    "error": "",
-   "seconds": 2.0
+   "seconds": 2.4
   },
   {
    "id": "iit-jammu",
@@ -952,7 +992,7 @@
    "seen_links": [
     "[page size 8333 chars]"
    ],
-   "seconds": 1.2
+   "seconds": 2.7
   },
   {
    "id": "iit-bhilai",
@@ -964,7 +1004,7 @@
    "url": "https://www.iitbhilai.ac.in/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 7.1
+   "seconds": 9.2
   },
   {
    "id": "iit-goa",
@@ -975,7 +1015,7 @@
    "count": 8,
    "url": "https://iitgoa.ac.in/",
    "error": "",
-   "seconds": 3.1
+   "seconds": 39.5
   },
   {
    "id": "iit-ism",
@@ -986,7 +1026,7 @@
    "count": 9,
    "url": "https://www.iitism.ac.in/",
    "error": "",
-   "seconds": 2.3
+   "seconds": 2.0
   },
   {
    "id": "iisc",
@@ -1008,7 +1048,7 @@
    "count": 3,
    "url": "https://www.iiserpune.ac.in/",
    "error": "",
-   "seconds": 2.0
+   "seconds": 1.8
   },
   {
    "id": "iiser-kol",
@@ -1019,7 +1059,7 @@
    "count": 4,
    "url": "https://apply.iiserkol.ac.in/career.html",
    "error": "",
-   "seconds": 13.3
+   "seconds": 2.2
   },
   {
    "id": "iiser-mohali",
@@ -1030,7 +1070,7 @@
    "count": 11,
    "url": "https://www.iisermohali.ac.in/",
    "error": "",
-   "seconds": 22.2
+   "seconds": 23.7
   },
   {
    "id": "iiser-bhopal",
@@ -1041,7 +1081,7 @@
    "count": 12,
    "url": "https://www.iiserb.ac.in/",
    "error": "",
-   "seconds": 1.9
+   "seconds": 1.5
   },
   {
    "id": "iiser-tvm",
@@ -1107,7 +1147,7 @@
     "[frame] https://www.googletagmanager.com/ns.html?id=GTM-TRSSSCM",
     "[page size 323018 chars]"
    ],
-   "seconds": 10.8
+   "seconds": 16.0
   },
   {
    "id": "niser",
@@ -1118,7 +1158,7 @@
    "count": 10,
    "url": "https://www.niser.ac.in/",
    "error": "",
-   "seconds": 2.7
+   "seconds": 3.0
   },
   {
    "id": "nccs",
@@ -1129,7 +1169,7 @@
    "count": 3,
    "url": "https://www.nccs.res.in/",
    "error": "",
-   "seconds": 2.1
+   "seconds": 1.7
   },
   {
    "id": "nipgr",
@@ -1144,7 +1184,7 @@
    "seen_links": [
     "[page size 56 chars]"
    ],
-   "seconds": 6.8
+   "seconds": 12.6
   },
   {
    "id": "nbrc",
@@ -1155,7 +1195,7 @@
    "count": 1,
    "url": "https://nbrc.ac.in/",
    "error": "",
-   "seconds": 1.8
+   "seconds": 1.2
   },
   {
    "id": "ils",
@@ -1166,7 +1206,7 @@
    "count": 3,
    "url": "https://www.ils.res.in/",
    "error": "",
-   "seconds": 2.8
+   "seconds": 5.3
   },
   {
    "id": "niab",
@@ -1193,18 +1233,18 @@
    "url": "https://nabi.res.in/site/career",
    "error": "",
    "note": "found via careers link",
-   "seconds": 3.2
+   "seconds": 3.0
   },
   {
    "id": "ibsd",
    "name": "BRIC-IBSD Imphal",
    "region": "india",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 6,
    "url": "https://ibsd.gov.in/",
-   "error": "https://ibsd.gov.in/: ConnectTimeout",
-   "seconds": 78.4
+   "error": "",
+   "seconds": 1.0
   },
   {
    "id": "rcb",
@@ -1215,7 +1255,7 @@
    "count": 10,
    "url": "https://rcb.res.in/",
    "error": "",
-   "seconds": 3.3
+   "seconds": 4.1
   },
   {
    "id": "imtech",
@@ -1269,7 +1309,7 @@
     "हस्तान्तारित-प्रौद्योगिकियॉं -> https://www.imtech.res.in/achievements/technologies-transferred",
     "[page size 138057 chars]"
    ],
-   "seconds": 1.9
+   "seconds": 4.3
   },
   {
    "id": "cdri",
@@ -1323,7 +1363,7 @@
     "Biological screening -> https://cdri.res.in/biological-screening.aspx",
     "[page size 194072 chars]"
    ],
-   "seconds": 1.9
+   "seconds": 2.4
   },
   {
    "id": "iicb",
@@ -1337,7 +1377,7 @@
    "seen_links": [
     "[page size 6361 chars]"
    ],
-   "seconds": 1.6
+   "seconds": 1.7
   },
   {
    "id": "cftri",
@@ -1348,7 +1388,7 @@
    "count": 3,
    "url": "https://cftri.res.in/",
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.7
   },
   {
    "id": "neeri",
@@ -1360,7 +1400,7 @@
    "url": "https://neeri.res.in",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 7.8
+   "seconds": 9.3
   },
   {
    "id": "clri",
@@ -1416,7 +1456,7 @@
     "[frame] https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1943.7088380823948!2d80.2440469!3d13.009052950000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267976f80a8fd%3A0x2a683d2afe3c7c5a!2sCentral+Leather+Research+Institute!5e0!3m2!1sen!2sin!4v1437727330756\"",
     "[page size 665732 chars]"
    ],
-   "seconds": 5.0
+   "seconds": 4.9
   },
   {
    "id": "aiims-delhi",
@@ -1428,7 +1468,7 @@
    "url": "https://www.aiims.edu/index.php/en/notices/notices",
    "error": "",
    "note": "found via careers link",
-   "seconds": 4.0
+   "seconds": 4.5
   },
   {
    "id": "aiims-jodhpur",
@@ -1439,7 +1479,7 @@
    "count": 0,
    "url": "https://www.aiimsjodhpur.edu.in/",
    "error": "https://www.aiimsjodhpur.edu.in/: ConnectionError",
-   "seconds": 4.1
+   "seconds": 6.9
   },
   {
    "id": "aiims-rishikesh",
@@ -1450,7 +1490,7 @@
    "count": 6,
    "url": "https://aiimsrishikesh.edu.in/a1_1/",
    "error": "",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "id": "aiims-bhopal",
@@ -1461,7 +1501,7 @@
    "count": 0,
    "url": "https://aiimsbhopal.edu.in/",
    "error": "https://aiimsbhopal.edu.in/: ConnectTimeout",
-   "seconds": 79.1
+   "seconds": 81.7
   },
   {
    "id": "aiims-bbs",
@@ -1472,7 +1512,7 @@
    "count": 0,
    "url": "https://aiimsbhubaneswar.nic.in/",
    "error": "https://aiimsbhubaneswar.nic.in/: ConnectionError",
-   "seconds": 4.2
+   "seconds": 4.5
   },
   {
    "id": "aiims-patna",
@@ -1484,9 +1524,9 @@
    "url": "https://aiimspatna.edu.in/",
    "error": "https://aiimspatna.edu.in/: 0 job-like links",
    "seen_links": [
-    "[page size 1275 chars]"
+    "[page size 1331 chars]"
    ],
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "id": "aiims-raipur",
@@ -1494,10 +1534,10 @@
    "region": "india",
    "verified": false,
    "ok": true,
-   "count": 7,
+   "count": 8,
    "url": "https://www.aiimsraipur.edu.in/",
    "error": "",
-   "seconds": 1.6
+   "seconds": 1.5
   },
   {
    "id": "jipmer",
@@ -1509,7 +1549,7 @@
    "url": "https://jipmer.edu.in/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 17.5
+   "seconds": 21.2
   },
   {
    "id": "pgimer",
@@ -1524,7 +1564,7 @@
    "seen_links": [
     "[page size 446 chars]"
    ],
-   "seconds": 5.5
+   "seconds": 5.3
   },
   {
    "id": "nimhans",
@@ -1535,7 +1575,7 @@
    "count": 1,
    "url": "https://www.nimhans.ac.in/",
    "error": "",
-   "seconds": 3.1
+   "seconds": 4.0
   },
   {
    "id": "sctimst",
@@ -1546,7 +1586,7 @@
    "count": 1,
    "url": "https://www.sctimst.ac.in/",
    "error": "",
-   "seconds": 27.9
+   "seconds": 28.5
   },
   {
    "id": "niper",
@@ -1558,7 +1598,7 @@
    "url": "https://www.niper.gov.in/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 8.8
+   "seconds": 9.4
   },
   {
    "id": "actrec",
@@ -1569,7 +1609,7 @@
    "count": 13,
    "url": "https://actrec.gov.in/",
    "error": "",
-   "seconds": 2.3
+   "seconds": 2.6
   },
   {
    "id": "tmc",
@@ -1579,8 +1619,51 @@
    "ok": false,
    "count": 0,
    "url": "https://tmc.gov.in/",
-   "error": "https://tmc.gov.in/: ConnectionError",
-   "seconds": 17.6
+   "error": "https://tmc.gov.in/: 0 job-like links",
+   "seen_links": [
+    "Tata Memorial Center -> https://tmc.gov.in/Home",
+    "Home -> https://tmc.gov.in/Home",
+    "About US -> https://tmc.gov.in/MissionVision",
+    "TMH, Mumbai -> https://tmc.gov.in/TMH",
+    "ACTREC, Navi Mumbai -> https://actrec.gov.in/",
+    "CCE, Navi Mumbai -> https://tmcepi.gov.in/",
+    "BBCI, Guwahati -> http://www.bbcionline.org/",
+    "HBCH&RC, Vizag -> https://hbchrcv.tmc.gov.in/",
+    "HBCH&RC, Sangrur / HBCHRC, New Chandigarh -> https://hbchs.tmc.gov.in/",
+    "HBCH / MPMMCC, Varanasi -> https://mpmmcc.tmc.gov.in/",
+    "HBCH&RC, Muzaffarpur -> https://hbchrcmzp.tmc.gov.in/",
+    "NCG, India -> https://www.ncgindia.org/",
+    "Upcoming Projects -> https://tmc.gov.in/upcomingProjects",
+    "HBCH&RC Odisha -> https://tmc.gov.in/HBCHRC_Odisha",
+    "Education, Publication & Research -> https://tmc.gov.in/Projects",
+    "Academics -> https://tmc.gov.in/Academics",
+    "Digital Library -> https://tmc.gov.in/DigitalLibrary",
+    "Patient Navigation Program - KEVAT -> https://tmc.gov.in/Kevat",
+    "Annual Report -> https://tmc.gov.in/tmc-annual-report",
+    "Quarterly Digest -> https://tmc.gov.in/TMCQuarterlyDigest",
+    "Clinical Research Secretariat (CRS) -> https://tmc.gov.in/crs_web/",
+    "Institutional Ethics Committees -> https://tmc.gov.in/IEC",
+    "RRC -> https://tmc.gov.in/RRC",
+    "TRAC -> https://tmc.gov.in/TRAC",
+    "Hospital Statastic -> https://tmc.gov.in/Service_directory/hotsat",
+    "International Patients -> https://tmc.gov.in/IPA",
+    "Online Registration -> https://tmc.gov.in/abha",
+    "Patient Information Booklet -> https://tmc.gov.in/patientbooklet",
+    "Schedule of Charges -> https://tmc.gov.in/schedule-of-charges",
+    "Service Directory -> https://tmc.gov.in/Service_directory",
+    "TMH, Mumbai -> https://tmc.gov.in/m_webemr2/",
+    "HBCH/HBCHRC, Sangrur/New Chandigarh, Punjab -> https://hbchs.tmc.gov.in/WEBEMR",
+    "MPMMCC, Varanasi -> https://online.mpmmcc.tmc.gov.in/EMR",
+    "HBCHRC, Vizag -> https://hbchrcv.tmc.gov.in/webemr_vizag",
+    "conferences -> https://tmc.gov.in/m_events/Events/conference",
+    "Careers -> https://tmc.gov.in/postmaster/Careers",
+    "Tenders -> https://tmc.gov.in/m_events/Events/Tenders",
+    "Donate -> https://tmc.gov.in/m_donation",
+    "Contact Us -> https://tmc.gov.in/contactus",
+    "Search -> https://tmc.gov.in/Search",
+    "[page size 33649 chars]"
+   ],
+   "seconds": 6.4
   },
   {
    "id": "tifr",
@@ -1634,7 +1717,7 @@
     "Policy -> https://www.tifr.res.in/sitemap.html",
     "[page size 18120665 chars]"
    ],
-   "seconds": 6.9
+   "seconds": 6.6
   },
   {
    "id": "nirt",
@@ -1645,7 +1728,7 @@
    "count": 4,
    "url": "https://nirt.res.in/",
    "error": "",
-   "seconds": 3.2
+   "seconds": 6.0
   },
   {
    "id": "nie",
@@ -1656,7 +1739,7 @@
    "count": 3,
    "url": "https://nie.gov.in/",
    "error": "",
-   "seconds": 2.2
+   "seconds": 1.9
   },
   {
    "id": "niv",
@@ -1666,19 +1749,63 @@
    "ok": false,
    "count": 0,
    "url": "https://niv.co.in/",
-   "error": "https://niv.co.in/: ConnectionError",
-   "seconds": 153.3
+   "error": "https://niv.co.in/: 0 job-like links",
+   "seen_links": [
+    "Class 10 Biology -> https://niv.co.in/category/class-10-biology/",
+    "Class 12 Biology -> https://niv.co.in/category/class-12-biology/",
+    "Microbiology -> https://niv.co.in/category/microbiology/",
+    "Diagrams -> https://niv.co.in/category/diagrams/",
+    "Difference Between -> https://niv.co.in/category/difference-between/",
+    "Class 10 Biology Chapter notes, key terms and important ques -> https://niv.co.in/category/class-10-biology/",
+    "Class 12 Biology Genetics, reproduction, biotechnology and m -> https://niv.co.in/category/class-12-biology/",
+    "Microbiology Lab tests, stains and culture media, with princ -> https://niv.co.in/category/microbiology/",
+    "Diagrams Labelled diagrams with every part explained, ready  -> https://niv.co.in/category/diagrams/",
+    "Difference Between Side-by-side comparison tables for quick  -> https://niv.co.in/category/difference-between/",
+    "Microbiology -> https://niv.co.in/category/microbiology/",
+    "Widal Test: Principle, Procedure, Normal Range and Report Re -> https://niv.co.in/widal-test/",
+    "Class 10 Biology -> https://niv.co.in/category/class-10-biology/",
+    "Photosynthesis: Equation, Diagram, Light and Dark Reactions -> https://niv.co.in/photosynthesis/",
+    "Diagrams -> https://niv.co.in/category/diagrams/",
+    "Plant Cell Diagram: Labelled Parts, Structure and Functions -> https://niv.co.in/plant-cell-diagram/",
+    "Difference Between -> https://niv.co.in/category/difference-between/",
+    "Difference Between Prokaryotic and Eukaryotic Cells -> https://niv.co.in/difference-between-prokaryotic-and-eukaryotic-cells/",
+    "Class 12 Biology -> https://niv.co.in/category/class-12-biology/",
+    "DNA Replication: Steps, Enzymes, Diagram and Semiconservativ -> https://niv.co.in/dna-replication/",
+    "Microbiology -> https://niv.co.in/category/microbiology/",
+    "Parts of a Microscope: Labelled Diagram and Functions -> https://niv.co.in/parts-of-a-microscope/",
+    "View all -> https://niv.co.in/category/class-10-biology/",
+    "Photosynthesis: Equation, Diagram, Light and Dark Reactions  -> https://niv.co.in/photosynthesis/",
+    "View all -> https://niv.co.in/category/class-12-biology/",
+    "DNA Replication: Steps, Enzymes, Diagram and Semiconservativ -> https://niv.co.in/dna-replication/",
+    "View all -> https://niv.co.in/category/microbiology/",
+    "Widal Test: Principle, Procedure, Normal Range and Report Re -> https://niv.co.in/widal-test/",
+    "Parts of a Microscope: Labelled Diagram and Functions Labell -> https://niv.co.in/parts-of-a-microscope/",
+    "View all -> https://niv.co.in/category/diagrams/",
+    "Plant Cell Diagram: Labelled Parts, Structure and Functions  -> https://niv.co.in/plant-cell-diagram/",
+    "View all -> https://niv.co.in/category/difference-between/",
+    "Difference Between Prokaryotic and Eukaryotic Cells 15 clear -> https://niv.co.in/difference-between-prokaryotic-and-eukaryotic-cells/",
+    "Class 10 Biology -> https://niv.co.in/category/class-10-biology/",
+    "Class 12 Biology -> https://niv.co.in/category/class-12-biology/",
+    "Microbiology -> https://niv.co.in/category/microbiology/",
+    "Diagrams -> https://niv.co.in/category/diagrams/",
+    "Difference Between -> https://niv.co.in/category/difference-between/",
+    "About -> https://niv.co.in/about/",
+    "Contact -> https://niv.co.in/contact/",
+    "[page size 22514 chars]"
+   ],
+   "seconds": 0.4
   },
   {
    "id": "nirrch",
    "name": "ICMR-NIRRCH Mumbai",
    "region": "india",
    "verified": false,
-   "ok": false,
-   "count": 0,
-   "url": "https://nirrch.res.in/",
-   "error": "https://nirrch.res.in/: HTTP 403",
-   "seconds": 5.8
+   "ok": true,
+   "count": 176,
+   "url": "https://nirwoh.icmr.gov.in/",
+   "error": "",
+   "note": "site has a broken TLS certificate",
+   "seconds": 12.4
   },
   {
    "id": "ncdir",
@@ -1694,7 +1821,7 @@
     "Click here to proceed to ICMR-NINE Website -> https://icmrnine.org",
     "[page size 4483 chars]"
    ],
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "id": "nib",
@@ -1749,7 +1876,7 @@
     "[frame] https://nib.gov.in/whatsnewhindi.aspx",
     "[page size 123120 chars]"
    ],
-   "seconds": 2.3
+   "seconds": 3.2
   },
   {
    "id": "ncdc",
@@ -1767,14 +1894,11 @@
    "name": "INSA",
    "region": "india",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 7,
    "url": "https://insaindia.res.in/",
-   "error": "https://insaindia.res.in/: 0 job-like links",
-   "seen_links": [
-    "[page size 7205 chars]"
-   ],
-   "seconds": 0.6
+   "error": "",
+   "seconds": 0.1
   },
   {
    "id": "uohyd",
@@ -1785,7 +1909,7 @@
    "count": 2,
    "url": "https://uohyd.ac.in/",
    "error": "",
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "id": "jnu",
@@ -1837,9 +1961,9 @@
     "Honorary Degrees -> https://www.jnu.ac.in/Academics/HonoraryDegreesToDignitaries.pdf",
     "Academic Calendar -> https://www.jnu.ac.in/content/academic-calendar",
     "Programme List -> https://www.jnu.ac.in/sites/default/files/AcademicProgrammes2025-26.pdf",
-    "[page size 132842 chars]"
+    "[page size 132062 chars]"
    ],
-   "seconds": 5.9
+   "seconds": 6.8
   },
   {
    "id": "pondiuni",
@@ -1850,7 +1974,7 @@
    "count": 5,
    "url": "https://www.pondiuni.edu.in/",
    "error": "",
-   "seconds": 5.1
+   "seconds": 6.3
   },
   {
    "id": "bhu",
@@ -1904,7 +2028,7 @@
     "[frame] https://www.bhu.ac.in/Site/Home/1_2_7047_Main-Site",
     "[page size 48022 chars]"
    ],
-   "seconds": 2.3
+   "seconds": 2.1
   },
   {
    "id": "du",
@@ -1915,7 +2039,7 @@
    "count": 50,
    "url": "https://www.du.ac.in/",
    "error": "",
-   "seconds": 4.2
+   "seconds": 4.3
   },
   {
    "id": "amu",
@@ -1927,7 +2051,7 @@
    "url": "https://www.amu.ac.in/",
    "error": "",
    "note": "site has a broken TLS certificate",
-   "seconds": 8.1
+   "seconds": 8.4
   },
   {
    "id": "tezu",
@@ -1938,7 +2062,7 @@
    "count": 7,
    "url": "https://www.tezu.ernet.in/",
    "error": "",
-   "seconds": 3.0
+   "seconds": 4.4
   },
   {
    "id": "curaj",
@@ -1949,7 +2073,7 @@
    "count": 4,
    "url": "https://curaj.ac.in/",
    "error": "",
-   "seconds": 2.8
+   "seconds": 3.3
   },
   {
    "id": "cup",
@@ -1960,21 +2084,18 @@
    "count": 7,
    "url": "https://www.cup.edu.in/",
    "error": "",
-   "seconds": 2.0
+   "seconds": 2.5
   },
   {
    "id": "cutn",
    "name": "Central University of Tamil Nadu",
    "region": "india",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 1,
    "url": "https://cutn.ac.in/",
-   "error": "https://cutn.ac.in/: 0 job-like links",
-   "seen_links": [
-    "[page size 11937 chars]"
-   ],
-   "seconds": 0.8
+   "error": "",
+   "seconds": 4.0
   },
   {
    "id": "nehu",
@@ -1985,7 +2106,7 @@
    "count": 4,
    "url": "https://nehu.ac.in/",
    "error": "",
-   "seconds": 2.2
+   "seconds": 3.0
   },
   {
    "id": "aus",
@@ -1996,7 +2117,7 @@
    "count": 1,
    "url": "https://www.aus.ac.in/",
    "error": "",
-   "seconds": 6.2
+   "seconds": 5.1
   },
   {
    "id": "cuk",
@@ -2054,7 +2175,7 @@
     "[frame] https://www.youtube.com/embed/hPK24t-YPjw?si=DquT8MpDd3ChZCZR",
     "[page size 159504 chars]"
    ],
-   "seconds": 2.5
+   "seconds": 4.8
   },
   {
    "id": "zoombio",
@@ -2065,7 +2186,7 @@
    "count": 20,
    "url": "https://zoombio.org/jobs/bioinformatics/india",
    "error": "",
-   "seconds": 0.5
+   "seconds": 1.6
   },
   {
    "id": "iist",
@@ -2076,7 +2197,7 @@
    "count": 1,
    "url": "https://www.iist.ac.in/",
    "error": "",
-   "seconds": 0.4
+   "seconds": 2.5
   },
   {
    "id": "prl",
@@ -2087,7 +2208,7 @@
    "count": 1,
    "url": "https://www.prl.res.in/prl-eng/",
    "error": "",
-   "seconds": 1.6
+   "seconds": 1.3
   },
   {
    "id": "openpostdoc",
@@ -2095,10 +2216,10 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 52,
+   "count": 54,
    "url": "https://www.openpostdoc.org/postdoc/bioinformatics",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "thejobs",
@@ -2123,7 +2244,7 @@
    "count": 5,
    "url": "https://www.crick.ac.uk/careers-and-study",
    "error": "",
-   "seconds": 2.2
+   "seconds": 0.7
   },
   {
    "id": "cambridge",
@@ -2134,7 +2255,7 @@
    "count": 4,
    "url": "https://www.cam.ac.uk/jobs",
    "error": "",
-   "seconds": 2.0
+   "seconds": 1.1
   },
   {
    "id": "imperial",
@@ -2156,7 +2277,7 @@
    "count": 2,
    "url": "https://hr.nih.gov/careers",
    "error": "",
-   "seconds": 0.9
+   "seconds": 0.6
   },
   {
    "id": "nih-oite",
@@ -2167,7 +2288,7 @@
    "count": 4,
    "url": "https://www.training.nih.gov/",
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.6
   },
   {
    "id": "harvard",
@@ -2178,7 +2299,7 @@
    "count": 4,
    "url": "https://academicpositions.harvard.edu/",
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.5
   },
   {
    "id": "uc",
@@ -2186,11 +2307,11 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 4,
+   "count": 2,
    "url": "https://jobs.universityofcalifornia.edu/",
    "error": "",
    "note": "found via careers link",
-   "seconds": 0.5
+   "seconds": 1.7
   },
   {
    "id": "ntu",
@@ -2202,7 +2323,7 @@
    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
    "error": "",
    "note": "found via careers link",
-   "seconds": 2.2
+   "seconds": 4.6
   },
   {
    "id": "riken",
@@ -2213,21 +2334,18 @@
    "count": 2,
    "url": "https://www.riken.jp/en/careers/",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "id": "oist",
    "name": "OIST",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 9,
    "url": "https://www.oist.jp/careers",
-   "error": "https://www.oist.jp/careers: 0 job-like links",
-   "seen_links": [
-    "[page size 3036 chars]"
-   ],
-   "seconds": 0.2
+   "error": "",
+   "seconds": 0.6
   },
   {
    "id": "utokyo",
@@ -2238,7 +2356,7 @@
    "count": 3,
    "url": "https://www.u-tokyo.ac.jp/en/",
    "error": "",
-   "seconds": 0.4
+   "seconds": 1.1
   },
   {
    "id": "kyoto",
@@ -2249,7 +2367,7 @@
    "count": 2,
    "url": "https://www.kyoto-u.ac.jp/en",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "id": "fmi",
@@ -2260,7 +2378,7 @@
    "count": 1,
    "url": "https://www.fmi.ch/careers/",
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.6
   },
   {
    "id": "ku",
@@ -2271,7 +2389,7 @@
    "count": 1,
    "url": "https://employment.ku.dk/",
    "error": "",
-   "seconds": 1.7
+   "seconds": 1.1
   },
   {
    "id": "wehi",
@@ -2282,7 +2400,7 @@
    "count": 5,
    "url": "https://www.wehi.edu.au/careers/",
    "error": "",
-   "seconds": 1.1
+   "seconds": 1.4
   },
   {
    "id": "garvan",
@@ -2293,7 +2411,7 @@
    "count": 8,
    "url": "https://www.garvan.org.au/",
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "id": "unimelb",
@@ -2304,7 +2422,7 @@
    "count": 0,
    "url": "https://jobs.unimelb.edu.au/",
    "error": "https://jobs.unimelb.edu.au/: ConnectionError",
-   "seconds": 3.2
+   "seconds": 3.9
   },
   {
    "id": "utoronto",
@@ -2315,18 +2433,18 @@
    "count": 2,
    "url": "https://jobs.utoronto.ca/",
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.4
   },
   {
    "id": "ubc",
    "name": "University of British Columbia",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 10,
    "url": "https://hr.ubc.ca/careers",
-   "error": "https://hr.ubc.ca/careers: ConnectionError",
-   "seconds": 18.4
+   "error": "",
+   "seconds": 0.2
   },
   {
    "id": "mcgill",
@@ -2349,18 +2467,53 @@
    "url": "https://www.kaust.edu.sa/en/about/faculty-positions",
    "error": "",
    "note": "found via careers link",
-   "seconds": 1.8
+   "seconds": 1.4
   },
   {
    "id": "kaust-sfb",
    "name": "KAUST Structural & Functional Bioinformatics",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
-   "url": "https://sfb.kaust.edu.sa/join-us",
-   "error": "https://sfb.kaust.edu.sa/join-us: ConnectionError; https://sfb.kaust.edu.sa/: ConnectionError",
-   "seconds": 156.6
+   "ok": true,
+   "count": 1,
+   "url": "https://sfb.kaust.edu.sa/",
+   "error": "",
+   "seen_links": [
+    "King Abdullah University of Science and Technology -> https://www.kaust.edu.sa",
+    "Structural and Functional Bioinformatics -> https://sfb.kaust.edu.sa/",
+    "Home -> https://sfb.kaust.edu.sa/",
+    "People -> https://sfb.kaust.edu.sa/profiles/table",
+    "All Profiles -> https://sfb.kaust.edu.sa/profiles",
+    "Research Scientists -> https://sfb.kaust.edu.sa/profiles/by-profile-group/research-scientists",
+    "Postdoctoral Fellows -> https://sfb.kaust.edu.sa/profiles/by-profile-group/postdoctoral-fellows",
+    "Students -> https://sfb.kaust.edu.sa/profiles/by-profile-group/students",
+    "Alumni -> https://sfb.kaust.edu.sa/profiles/by-profile-group/alumni",
+    "Former Members -> https://sfb.kaust.edu.sa/profiles/by-profile-group/former-members",
+    "Events -> https://sfb.kaust.edu.sa/events/table",
+    "All Events -> https://sfb.kaust.edu.sa/events",
+    "Events Calendar -> https://sfb.kaust.edu.sa/events/calendar",
+    "News -> https://sfb.kaust.edu.sa/articles",
+    "Collaborators -> https://sfb.kaust.edu.sa/collaborators",
+    "Current Research -> https://sfb.kaust.edu.sa/current-research",
+    "Teaching -> https://sfb.kaust.edu.sa/teaching",
+    "Publications -> https://sfb.kaust.edu.sa/publications",
+    "Research Grants -> https://sfb.kaust.edu.sa/research-grants",
+    "Join Us -> https://sfb.kaust.edu.sa/join-us",
+    "Contact Us -> https://sfb.kaust.edu.sa/contact-us",
+    "Home -> https://sfb.kaust.edu.sa/",
+    "Info -> https://sfb.kaust.edu.sa/pages/by-type/info",
+    "http://www.kaust.edu.sa/employment/employment.html -> http://www.kaust.edu.sa/employment/employment.html",
+    "http://www.kaust.edu.sa/student_services/student_services.ht -> http://www.kaust.edu.sa/student_services/student_services.html",
+    "A-Z Directory -> https://sfb.kaust.edu.sa/join-us",
+    "All Content -> https://sfb.kaust.edu.sa/by-type",
+    "Browse Related Sites -> https://sfb.kaust.edu.sa/sites/by-type",
+    "Site Management -> https://sfb.kaust.edu.sa/join-us",
+    "Log in -> https://sfb.kaust.edu.sa/user/login?destination=/join-us",
+    "Privacy Notice -> https://www.kaust.edu.sa/en/privacy-notice",
+    "[frame] https://www.googletagmanager.com/ns.html?id=GTM-PFSKTRQW",
+    "[page size 32256 chars]"
+   ],
+   "seconds": 1.5
   },
   {
    "id": "qu",
@@ -2412,20 +2565,20 @@
     "كلية الإدارة والاقتصاد -> https://www.qu.edu.qa/ar/Colleges/business",
     "كلية الآداب والعلوم -> https://www.qu.edu.qa/ar/Colleges/ArtsSciences",
     "كلية القانون -> https://www.qu.edu.qa/ar/Colleges/law",
-    "[page size 200423 chars]"
+    "[page size 200424 chars]"
    ],
-   "seconds": 2.5
+   "seconds": 2.1
   },
   {
    "id": "academictransfer",
    "name": "AcademicTransfer (Netherlands)",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 6,
    "url": "https://www.academictransfer.com/en/jobs/?q=bioinformatics",
-   "error": "https://www.academictransfer.com/en/jobs/?q=bioinformatics: ConnectionError",
-   "seconds": 103.7
+   "error": "",
+   "seconds": 5.7
   },
   {
    "id": "ethz",
@@ -2433,10 +2586,10 @@
    "region": "abroad",
    "verified": false,
    "ok": true,
-   "count": 103,
+   "count": 98,
    "url": "https://jobs.ethz.ch/",
    "error": "",
-   "seconds": 5.1
+   "seconds": 3.4
   },
   {
    "id": "epfl",
@@ -2447,7 +2600,7 @@
    "count": 1,
    "url": "https://www.epfl.ch/about/working/",
    "error": "",
-   "seconds": 6.3
+   "seconds": 6.5
   },
   {
    "id": "embl",
@@ -2469,7 +2622,7 @@
    "count": 3,
    "url": "https://careers.nus.edu.sg/NUS/",
    "error": "",
-   "seconds": 21.7
+   "seconds": 4.7
   },
   {
    "id": "usyd",
@@ -2480,21 +2633,21 @@
    "count": 0,
    "url": "https://usyd.wd3.myworkdayjobs.com/USYD_EXTERNAL_CAREER_SITE",
    "error": "https://usyd.wd3.myworkdayjobs.com/USYD_EXTERNAL_CAREER_SITE: RetryError",
-   "seconds": 29.7
+   "seconds": 29.0
   },
   {
    "id": "employmentnews",
    "name": "Employment News (Govt of India)",
    "region": "india",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 7,
    "url": "https://employmentnews.gov.in/",
-   "error": "https://employmentnews.gov.in/NewEmp/Home.aspx: 0 job-like links; https://employmentnews.gov.in/: 0 job-like links",
+   "error": "",
    "seen_links": [
-    "[page size 752 chars]"
+    "[page size 31790 chars]"
    ],
-   "seconds": 30.8
+   "seconds": 12.0
   },
   {
    "id": "icmr-portal",
@@ -2505,7 +2658,7 @@
    "count": 8,
    "url": "https://recruitment.icmr.org.in/",
    "error": "",
-   "seconds": 4.3
+   "seconds": 4.0
   },
   {
    "id": "ncs",
@@ -2516,7 +2669,7 @@
    "count": 16,
    "url": "https://ncs.gov.in/",
    "error": "",
-   "seconds": 12.4
+   "seconds": 12.0
   },
   {
    "id": "icts",
@@ -2527,7 +2680,7 @@
    "count": 5,
    "url": "https://www.icts.res.in/opportunities",
    "error": "",
-   "seconds": 8.0
+   "seconds": 7.1
   },
   {
    "id": "dae",
@@ -2539,18 +2692,18 @@
    "url": "https://dae.gov.in/vacancy/",
    "error": "",
    "note": "found via careers link",
-   "seconds": 17.1
+   "seconds": 17.6
   },
   {
    "id": "biochondrion",
    "name": "Biochondrion Opportunity Explorer",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 20,
    "url": "https://biochondrion.com/opportunity-explorer/",
-   "error": "https://biochondrion.com/opportunity-explorer/: ConnectionError",
-   "seconds": 103.1
+   "error": "",
+   "seconds": 5.0
   },
   {
    "id": "stanford",
@@ -2571,11 +2724,11 @@
    "name": "MIT Careers",
    "region": "abroad",
    "verified": false,
-   "ok": false,
-   "count": 0,
-   "url": "https://careers.mit.edu/",
-   "error": "https://careers.mit.edu/: ConnectTimeout",
-   "seconds": 103.1
+   "ok": true,
+   "count": 3,
+   "url": "https://hr.mit.edu/jobs",
+   "error": "",
+   "seconds": 4.5
   },
   {
    "id": "ucsf",
@@ -2615,9 +2768,9 @@
     "Opens in a new tab. -> https://x.com/astarsg",
     "Opens in a new tab. -> https://www.youtube.com/channel/UCcyl37Tw2p4eGnvpuPRFbzQ",
     "Opens in a new tab. -> https://www.instagram.com/astarsg/",
-    "[page size 66698 chars]"
+    "[page size 66697 chars]"
    ],
-   "seconds": 4.8
+   "seconds": 5.0
   },
   {
    "id": "gis",
@@ -2628,7 +2781,7 @@
    "count": 1,
    "url": "https://www.a-star.edu.sg/gis",
    "error": "",
-   "seconds": 6.7
+   "seconds": 7.3
   },
   {
    "id": "bii",
@@ -2639,7 +2792,7 @@
    "count": 1,
    "url": "https://www.a-star.edu.sg/bii",
    "error": "",
-   "seconds": 7.1
+   "seconds": 5.8
   },
   {
    "id": "duke-nus",
@@ -2694,9 +2847,9 @@
     "[frame] https://www.youtube.com/embed/Cs8ibqm6AXE?autoplay=1&disablekb=1&loop=1&playlist=Cs8ibqm6AXE&version=3&vq=hd1080p&mute=1&enablejsapi=1&origin=https%3A%2F%2Fwww.duke-nus.edu.sg",
     "[frame] https://www.youtube.com/embed/Cs8ibqm6AXE?autoplay=1&disablekb=1&loop=1&playlist=Cs8ibqm6AXE&version=3&vq=hd1080p&mute=1&enablejsapi=1&origin=https%3A%2F%2Fwww.duke-nus.edu.sg",
     "[frame] about:blank",
-    "[page size 152642 chars]"
+    "[page size 151328 chars]"
    ],
-   "seconds": 39.6
+   "seconds": 29.8
   },
   {
    "id": "helsinki",
@@ -2707,7 +2860,7 @@
    "count": 6,
    "url": "https://www.helsinki.fi/en/about-us/careers",
    "error": "",
-   "seconds": 6.1
+   "seconds": 4.8
   },
   {
    "id": "prog:fellowships-portal",
@@ -2958,7 +3111,7 @@
    "ok": false,
    "count": 0,
    "url": "https://www.daad.de/en/",
-   "error": "ConnectTimeout",
+   "error": "HTTP 403",
    "verified": false,
    "seconds": 0
   },

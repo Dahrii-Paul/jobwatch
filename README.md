@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-23 01:10
+## Live stats · updated 2026-12-23 14:37
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **466** |
-| 🏛️ Permanent posts — India | **83** |
-| 🔬 Postdocs / fellowships — India | **21** |
-| ✈️ Postdocs / fellowships — abroad | **228** |
-| 🌍 Permanent / faculty — abroad | **57** |
-| ⏰ Closing within 14 days | **93** |
-| 🆕 New this run | **3** |
-| 📡 Sources working | **152 / 209** |
+| 🎯 Open matches | **483** |
+| 🏛️ Permanent posts — India | **85** |
+| 🔬 Postdocs / fellowships — India | **22** |
+| ✈️ Postdocs / fellowships — abroad | **236** |
+| 🌍 Permanent / faculty — abroad | **59** |
+| ⏰ Closing within 14 days | **94** |
+| 🆕 New this run | **14** |
+| 📡 Sources working | **165 / 209** |
 
 ### ⏳ Closing within 30 days
 
