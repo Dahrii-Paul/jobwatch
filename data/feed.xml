@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-24T09:23:13Z</updated>
+  <updated>2026-12-24T19:16:25Z</updated>
+  <entry>
+    <title>Postdoctoral Scientist — Machine Learning (MI/26/55)</title>
+    <link href="https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/"/>
+    <id>urn:jobwatch:a2fe00a17b5a</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[postdoc] Biochondrion Opportunity Explorer · United Kingdom · Deadline 2027-01-04 · score 69</summary>
+  </entry>
+  <entry>
+    <title>Chercheur-e post-doctorant-e Hématopoïèse clonale et vascularite</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490434"/>
+    <id>urn:jobwatch:825705b36139</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 54</summary>
+  </entry>
   <entry>
     <title>IISER Thiruvananthapuram Postdoc &amp; JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec</title>
     <link href="https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/"/>
@@ -324,13 +338,6 @@
     <id>urn:jobwatch:ac17209abf99</id>
     <updated>2026-12-20T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Part-time Research Associate — Research Institute for Future Food, Hong Kong The Hong Kong Polytechnic University · Hong Kong ·</title>
-    <link href="https://www.openpostdoc.org/position/12bdc40a-799c-421b-baba-f203f47039be"/>
-    <id>urn:jobwatch:736e7f4bdff2</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Hong Kong · Deadline 2026-12-24 · score 65</summary>
   </entry>
   <entry>
     <title>Assistant Researcher in Neurodegenerative Disease</title>
@@ -1045,12 +1052,5 @@
     <id>urn:jobwatch:55f739389523</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · Germany · Deadline: see advert · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Scholar — Max Diehn (Stanford Cancer Center) Stanford University · Stanford, CA · rolling</title>
-    <link href="https://www.openpostdoc.org/position/526b4bab-b4c9-49f1-a527-7394d29a4100"/>
-    <id>urn:jobwatch:f82944497c2b</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 80</summary>
   </entry>
 </feed>
