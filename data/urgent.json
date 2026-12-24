@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T00:50+05:30",
+  "updated": "2026-12-24T14:53+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5162,
-   "open_matches": 486,
-   "urgent": 103,
-   "new_this_run": 9,
+   "total_indexed": 5203,
+   "open_matches": 491,
+   "urgent": 104,
+   "new_this_run": 4,
    "saved": 0,
    "permanent_india": 86,
-   "postdoc_india": 22,
-   "postdoc_abroad": 236,
+   "postdoc_india": 23,
+   "postdoc_abroad": 237,
    "permanent_abroad": 61,
-   "sources_ok": 161,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -574,6 +574,34 @@
    "new": false
   },
   {
+   "id": "7dc079461858",
+   "title": "IISER Thiruvananthapuram Postdoc & JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/",
+   "context": "IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing IISER Thiruvananthapuram Jobs are open for Postdoctoral Fellow and Junior Research Fellow positions in plant genome editing, funded by the Gates Foundation. Candidates with PhD in relevant biochemistry/biology streams and postgraduate degrees in biology/chemistry are eligible. Deadline: 30 December 2026. Job Details Organization: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-24",
+   "deadline": "2026-12-30",
+   "details": "Table of Contents Toggle IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing Job Details IISER TVM Recruitment: Eligibility Criteria Salary How to Apply Important Information IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing IISER Thiruvananthapuram Jobs are open for Postdoctoral Fellow and Junior Research Fellow positions in plant genome editing, funded by the  … PhD in Biochemistry , Biophysics, Molecular Biology or Structural Biology Candidates who have submitted the thesis may apply At least one first-author paper in a peer-reviewed international journal is essential Preference for structural biology, phylogenetics, comparative genomics or computational protein design Junior Research Fellow:",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 43,
+   "matched": [
+    "biochemistry",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 43,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "ed4bc803b026",
    "title": "Research Fellow (CBDS/SXY) National University of Singapore · Singapore ·",
    "url": "https://www.openpostdoc.org/position/f6255658-0049-453c-b735-624e72b0b89b",
@@ -973,7 +1001,7 @@
    "id": "92a8c8a23a65",
    "title": "Advertisement (English) ( 526.44 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
-   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 9 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1131,7 +1159,7 @@
    "id": "3980b3c47ab4",
    "title": "Advertisement (Hindi) ( 378.68 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795607733_advertisementrpcellscientist-dnon-medical-hindi.pdf",
-   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 9 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2018,7 +2046,7 @@
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2225,7 +2253,7 @@
    "id": "a2764d3547e7",
    "title": "Advertisement (Hindi) ( 940.01 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2302,7 +2330,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "469aca208ce0",

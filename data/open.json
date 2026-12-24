@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T00:50+05:30",
+  "updated": "2026-12-24T14:53+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5162,
-   "open_matches": 486,
-   "urgent": 103,
-   "new_this_run": 9,
+   "total_indexed": 5203,
+   "open_matches": 491,
+   "urgent": 104,
+   "new_this_run": 4,
    "saved": 0,
    "permanent_india": 86,
-   "postdoc_india": 22,
-   "postdoc_abroad": 236,
+   "postdoc_india": 23,
+   "postdoc_abroad": 237,
    "permanent_abroad": 61,
-   "sources_ok": 161,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -574,6 +574,34 @@
    "new": false
   },
   {
+   "id": "7dc079461858",
+   "title": "IISER Thiruvananthapuram Postdoc & JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec",
+   "url": "https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/",
+   "context": "IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing IISER Thiruvananthapuram Jobs are open for Postdoctoral Fellow and Junior Research Fellow positions in plant genome editing, funded by the Gates Foundation. Candidates with PhD in relevant biochemistry/biology streams and postgraduate degrees in biology/chemistry are eligible. Deadline: 30 December 2026. Job Details Organization: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-24",
+   "deadline": "2026-12-30",
+   "details": "Table of Contents Toggle IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing Job Details IISER TVM Recruitment: Eligibility Criteria Salary How to Apply Important Information IISER Thiruvananthapuram Postdoctoral Fellow & Junior Research Fellow in Plant Genome Editing IISER Thiruvananthapuram Jobs are open for Postdoctoral Fellow and Junior Research Fellow positions in plant genome editing, funded by the  … PhD in Biochemistry , Biophysics, Molecular Biology or Structural Biology Candidates who have submitted the thesis may apply At least one first-author paper in a peer-reviewed international journal is essential Preference for structural biology, phylogenetics, comparative genomics or computational protein design Junior Research Fellow:",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 43,
+   "matched": [
+    "biochemistry",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 43,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "ed4bc803b026",
    "title": "Research Fellow (CBDS/SXY) National University of Singapore · Singapore ·",
    "url": "https://www.openpostdoc.org/position/f6255658-0049-453c-b735-624e72b0b89b",
@@ -973,7 +1001,7 @@
    "id": "92a8c8a23a65",
    "title": "Advertisement (English) ( 526.44 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
-   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 9 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1131,7 +1159,7 @@
    "id": "3980b3c47ab4",
    "title": "Advertisement (Hindi) ( 378.68 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795607733_advertisementrpcellscientist-dnon-medical-hindi.pdf",
-   "context": "Serial Number: 8 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
+   "context": "Serial Number: 9 | Title: Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts | Last/Interview Date: Dec. 31, 2026 | Document: Advertisement (English) ( 526.44 KB) View Download Advertisement (Hindi) ( 378.68 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2018,7 +2046,7 @@
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2225,7 +2253,7 @@
    "id": "a2764d3547e7",
    "title": "Advertisement (Hindi) ( 940.01 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
-   "context": "Serial Number: 7 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 8 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -2302,7 +2330,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "469aca208ce0",
@@ -3059,7 +3087,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 44 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 45 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3200,7 +3228,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 12 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 13 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3281,6 +3309,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "04248599e647",
+   "title": "BRIC-NBRC Manesar Project Research Scientist-II | PhD Biotechnology & Life Sciences, Brain Tumour Project, Apply by 10 Jan",
+   "url": "https://www.biotecnika.org/2026/12/bric-nbrc-recruitment-research-scientist-ii-manesar-2027/",
+   "context": "Research Scientist-II (Non-Medical) at BRIC-NBRC Manesar | PhD Biotechnology & Life Sciences, Brain Tumour Project The BRIC NBRC recruitment invites applications for one Project Research Scientist-II (Non-Medical) at BRIC-National Brain Research Centre (NBRC), Manesar, under an ICMR Centre for Advanced Research project. PhD in Science with research interests in Biotechnology and Life Sciences required. Apply […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-24",
+   "deadline": "2027-01-10",
+   "details": "Table of Contents Toggle Research Scientist-II (Non-Medical) at BRIC-NBRC Manesar | PhD Biotechnology & Life Sciences, Brain Tumour Project BRIC NBRC Recruitment: Job Details Eligibility Criteria Salary How to Apply Research Scientist-II (Non-Medical) at BRIC-NBRC Manesar | PhD Biotechnology & Life Sciences, Brain Tumour Project The BRIC NBRC recruitment invites applications for one Project Research Scientist-II (Non-Medical) at BRIC-National Bra … Harnessing histopathological data, multiomics and artificial intelligence for precision diagnosis and effective management Project Lead:",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 49,
+   "matched": [
+    "biotechnology",
+    "life sciences",
+    "multiomics"
+   ],
+   "check_advt": false,
+   "score": 49,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "49711639c129",
@@ -3760,7 +3817,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "2c1844d30937",
@@ -4242,6 +4299,37 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "24b913a65590",
+   "title": "PhD in novel prokaryotic immune system Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisc",
+   "url": "https://www.academictransfer.com/en/jobs/366809/phd-in-novel-prokaryotic-immune-system/",
+   "context": "PhD in novel prokaryotic immune system Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisciplinary 4-year PhD position? Deadline 18 Jan ’27 Published today Wageningen Wageningen University & Research",
+   "source_id": "academictransfer",
+   "source_name": "AcademicTransfer (Netherlands)",
+   "published": null,
+   "deadline": "2027-01-18",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 73,
+   "matched": [
+    "bioinformatic",
+    "evolution",
+    "genomics",
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 73,
+   "details": "For candidates For employers For members AcademicTransfer en PhD in novel prokaryotic immune system Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisciplinary 4-year PhD position? Deadline 18 Jan ’27 Published today Vacancy ID 4319 Apply now 25 days remaining Save Research field … In our research, we employ multidisciplinary research techniques ranging from bioinformatics, to bacterial genetics and subsequent in vivo characterization (including bacteriophage experiments, microscopy, genomics, transcriptomics, and proteomics) to chart biological functions, to in vitro protein biochemistry (including structural biology) to unravel underlying molecular mechanisms. … In vivo characterization of proteins of interest, including bacteriophage work, microscopy, transcriptomics, genomics, and proteomics. … The group is embedded in the Laboratory of Biochemistry , an international, multidisciplinary, and vibrant research grou",
+   "details_checked": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "ccbb583266fe",
@@ -4773,7 +4861,7 @@
    "id": "57f9000f09e3",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/?LinkSource=PremiumListing",
-   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 27 days ago",
+   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 28 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -4827,7 +4915,7 @@
    "id": "da59781faa9f",
    "title": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS",
    "url": "https://www.nature.com/naturecareers/job/12866156/department-of-molecular-and-human-genetics-tenured-and-tenure-track-research-faculty-positions/?LinkSource=PremiumListing",
-   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 56 days ago",
+   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 57 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5078,6 +5166,35 @@
    "new": false
   },
   {
+   "id": "db849834882b",
+   "title": "Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver ·",
+   "url": "https://www.openpostdoc.org/position/5bf7be51-828c-48ed-a84b-e2d2b37b51c1",
+   "context": "Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver · closes 2027-01-31",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-31",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Canada",
+   "kw_score": 84,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "proteomics"
+   ],
+   "check_advt": false,
+   "score": 84,
+   "details": "← Positions Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver · 🇨🇦 Canada Biology Medicine Bioinformatics Deadline 2026-12-15 · 35 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position Job Title Postdoctoral Research Fellow Job Category Faculty Non Bargaining Job Family G … ← Positions Postdoctoral Research Fellow (JR26559) The University of British Columbia · Vancouver · 🇨🇦 Canada Biology Medicine Bioinformatics Deadline 2026-12-15 · 35 days left ↗ Aggregated listing Collected from the institution's own careers page. … Starting salary will be commensurate with experi … Full description on the original posting ↗ Research topics Genomics Proteomics Bioinformatics Microbiology Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
    "id": "2cd8d620ca34",
    "title": "Postdoctoral Fellow in Computational Oncology and Multi-Omics Research",
    "url": "https://www.timeshighereducation.com/unijobs/listing/417794/postdoctoral-fellow-in-computational-oncology-and-multi-omics-research/?LinkSource=PremiumListing",
@@ -5246,7 +5363,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "63db3f3ee6ab",
@@ -5271,7 +5388,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "3c0f3cb330a9",
@@ -5573,7 +5690,7 @@
    "id": "55d285b1086f",
    "title": "Senior Bioinformatics Research Scientist",
    "url": "https://www.nature.com/naturecareers/job/12867509/senior-bioinformatics-research-scientist/",
-   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 17 days ago",
+   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 18 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5684,7 +5801,7 @@
    "id": "b7077d700592",
    "title": "Faculty positions in International Center for Aging and Cancer",
    "url": "https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/?LinkSource=PremiumListing",
-   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 16 days ago",
+   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 17 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5937,7 +6054,7 @@
    "id": "903aca38bea2",
    "title": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1",
    "url": "https://www.nature.com/naturecareers/job/12866917/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/",
-   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 35 days ago",
+   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 36 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6272,7 +6389,7 @@
    "id": "18a84d720397",
    "title": "Postdoctoral Research Position in Computational Biology",
    "url": "https://www.nature.com/naturecareers/job/12867660/postdoctoral-research-position-in-computational-biology-/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 13 days ago",
+   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 14 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6326,7 +6443,7 @@
    "id": "a599d5d87f05",
    "title": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix)",
    "url": "https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/?LinkSource=PremiumListing",
-   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 6 days ago",
+   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 7 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6355,7 +6472,7 @@
    "id": "6a55cee374d6",
    "title": "Postdoc Research Associate",
    "url": "https://www.nature.com/naturecareers/job/12867891/postdoc-research-associate-/?LinkSource=PremiumListing",
-   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 6 days ago",
+   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 7 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6544,7 +6661,7 @@
    "id": "1c76637fc9d9",
    "title": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University",
    "url": "https://www.nature.com/naturecareers/job/12856823/faculty-positions-in-center-of-bioelectronic-medicine-school-of-life-sciences-westlake-university/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 27 days ago",
+   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 28 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6573,7 +6690,7 @@
    "id": "4b70b5548d34",
    "title": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine",
    "url": "https://www.nature.com/naturecareers/job/12856821/faculty-positions-aging-and-neurodegeneration-westlake-laboratory-of-life-sciences-and-biomedicine/?LinkSource=PremiumListing",
-   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 27 days ago",
+   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 28 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6660,7 +6777,7 @@
    "id": "1b2bb4c3003f",
    "title": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents",
    "url": "https://www.nature.com/naturecareers/job/12860964/china-national-center-for-bioinformation-announces-global-recruitment-for-high-level-talents/?LinkSource=PremiumListing",
-   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents",
+   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents 1 day ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6953,7 +7070,7 @@
    "id": "e6546611639d",
    "title": "Faculty Positions (Life Science and Technology)",
    "url": "https://www.nature.com/naturecareers/job/12864473/faculty-positions-life-science-and-technology-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 6 days ago",
+   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 7 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6983,7 +7100,7 @@
    "id": "695c593f9ee3",
    "title": "Multiple Positions Open in the Stomatology Hospital, ZJUSS",
    "url": "https://www.nature.com/naturecareers/job/12865129/multiple-positions-open-in-the-stomatology-hospital-zjuss/?LinkSource=PremiumListing",
-   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 24 days ago",
+   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 25 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -7840,7 +7957,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "cba8d2a4ef33",
@@ -8431,14 +8548,14 @@
   },
   {
    "id": "0cc6709ca9c4",
-   "title": "🎯 Match Fellowships by Qualification Enter your degree (B.Sc / M.Sc / PhD / Postdoc) & exam to find eligible fellowships MATCHER",
+   "title": "Global Fellowship Matcher (170+) Enter degree, PhD date & nationality to match EMBO, MSCA, HFSP, ANRF, CSIR, DBT & Wellcome",
    "url": "https://zoombio.org/fellowship-matcher",
    "context": "",
    "source_id": "zoombio",
    "source_name": "Zoombio — bioinformatics jobs India",
    "published": null,
    "deadline": null,
-   "category": "postdoc",
+   "category": "fellowship",
    "contract": false,
    "region": "india",
    "country": "India",
@@ -9071,7 +9188,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "488362a1329b",
@@ -9648,7 +9765,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "8ab10daee6be",
@@ -10063,7 +10180,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "af2987d57b9f",
@@ -11090,7 +11207,7 @@
    "last_seen": "2026-12-24",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "1a2ccfb66d03",
@@ -11934,6 +12051,34 @@
    "new": false
   },
   {
+   "id": "2a5225e2f13d",
+   "title": "Fresher Genome Analyst Job at Neuberg diagnostics | Apply Today",
+   "url": "https://www.biotecnika.org/2026/12/neuberg-genome-analyst-job-ahmedabad/",
+   "context": "Genome Analyst – Solid Oncology in Ahmedabad, Gujarat Neuberg Diagnostics is hiring Genome Analysts in the Solid Oncology domain. This Genome Analyst Job is open to candidates with a Master’s degree in Genetics, Human Genetics, Molecular Biology, Biotechnology, Biochemistry, or a related life science discipline. Freshers and candidates with 1–2 years’ experience may apply. Location: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-24",
+   "deadline": null,
+   "details": "Table of Contents Toggle Genome Analyst – Solid Oncology in Ahmedabad, Gujarat Job Details Key Responsibilities Genome Analyst Job Skills Eligibility Criteria How to Apply Genome Analyst – Solid Oncology in Ahmedabad, Gujarat Neuberg Diagnostics is hiring Genome Analysts in the Solid Oncology domain. This Genome Analyst Job is open to candidates with a Master’s degree in Genetics, Human Genetics, Molecular Biology, Biotechnology, Biochemistry, or … Table of Contents Toggle Genome Analyst – Solid Oncology in Ahmedabad, Gujarat Job Details Key Responsibilities Genome Analyst Job Skills Eligibility Criteria How to Apply Genome Analyst – Solid Oncology in Ahmedabad, Gujarat Neuberg Diagnostics is hiring Genome Analysts in the Solid Oncology domain. … This Genome Analyst Job is open to candidates with a Master’s degree in Genetics, Human Genetics, Molecular Biology, Biotechnology, Biochemistry, or a related life science discipline. … Genome Analyst – Solid Oncology Experience: … Master’s degree in Genetics, Human Genetics, Molecular Biology, Biotechnology, Biochemistry, or a related life ",
+   "details_checked": true,
+   "category": "other",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 42,
+   "matched": [
+    "genome analyst",
+    "human genetics"
+   ],
+   "check_advt": false,
+   "score": 42,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "6427c4397f58",
    "title": "Our Scientists Our scientists work in biology across scales – from the atomic structural details of biomolecules to their functions to how living cells, organisms and populations operate to how ecosystems thrive.",
    "url": "https://www.ccmb.res.in/categories/?lan-code-id=1",
@@ -12333,7 +12478,7 @@
    "id": "d0cb19ace98f",
    "title": "Advertisement & Application Form (English) ( 1.68 MB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792669555_advertisementforadgaondeputationbasis.pdf",
-   "context": "Serial Number: 9 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
+   "context": "Serial Number: 10 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -12358,7 +12503,7 @@
    "id": "7fa47b3db7ae",
    "title": "Advertisement & Application Form (Hindi) ( 819.24 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1792755237_recruitmentofassistantdirectorgeneraladmin-hindipdf.pdf",
-   "context": "Serial Number: 9 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
+   "context": "Serial Number: 10 | Title: Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters | Institute Name: ICMR-Hqrs New Delhi | Status: Open | Category: Permanent Posts (on deputation basis) | Document: Advertisement & Application Form (English) ( 1.68 MB) View Download Advertisement & Application Form (Hindi) ( 819.24 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,

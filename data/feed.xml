@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-23T19:20:08Z</updated>
+  <updated>2026-12-24T09:23:13Z</updated>
+  <entry>
+    <title>IISER Thiruvananthapuram Postdoc &amp; JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/"/>
+    <id>urn:jobwatch:7dc079461858</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-30 · score 43</summary>
+  </entry>
   <entry>
     <title>Freshers Molecular Biology Job at Thermo Fisher Scientific, Bangalore | Apply Online Here</title>
     <link href="https://www.biotecnika.org/2026/12/thermo-fisher-molecular-biology-job-bangalore/"/>
@@ -11,11 +18,25 @@
     <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2027-01-05 · score 69</summary>
   </entry>
   <entry>
+    <title>BRIC-NBRC Manesar Project Research Scientist-II | PhD Biotechnology &amp; Life Sciences, Brain Tumour Project, Apply by 10 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/bric-nbrc-recruitment-research-scientist-ii-manesar-2027/"/>
+    <id>urn:jobwatch:04248599e647</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-10 · score 49</summary>
+  </entry>
+  <entry>
     <title>Two Post-doctoral Research Associate Positions in (1) Molecular Bacterial Pathogenesis and (2) Bacterial Pathogen Genomics &amp; AMR</title>
     <link href="https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr"/>
     <id>urn:jobwatch:b4ef5571dfce</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 65</summary>
+  </entry>
+  <entry>
+    <title>PhD in novel prokaryotic immune system Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisc</title>
+    <link href="https://www.academictransfer.com/en/jobs/366809/phd-in-novel-prokaryotic-immune-system/"/>
+    <id>urn:jobwatch:24b913a65590</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[other] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-18 · score 73</summary>
   </entry>
   <entry>
     <title>Postdoc in Dr. Sergiusz Serwa group (Sonata Bis 10 - project) 12/2026</title>
@@ -65,6 +86,13 @@
     <id>urn:jobwatch:bc880b628364</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>[permanent] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 50</summary>
+  </entry>
+  <entry>
+    <title>Fresher Genome Analyst Job at Neuberg diagnostics | Apply Today</title>
+    <link href="https://www.biotecnika.org/2026/12/neuberg-genome-analyst-job-ahmedabad/"/>
+    <id>urn:jobwatch:2a5225e2f13d</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[other] Biotecnika (life-science job news) · India · Deadline: see advert · score 42</summary>
   </entry>
   <entry>
     <title>( 316.51 KB )</title>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:f82944497c2b</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 80</summary>
-  </entry>
-  <entry>
-    <title>Senior Bioinformatics Research Scientist St Jude Children's Research Hospital · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/37ce4748-cf47-4c4e-8a05-36cb34d71dad"/>
-    <id>urn:jobwatch:93df0917cfe3</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[permanent] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Scientist – Martens Lab Howard Hughes Medical Institute · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/5101162c-f570-4049-92c4-aeda9ca59db6"/>
-    <id>urn:jobwatch:737b371fe56a</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>AI in Biology: Claude and ChatGPT Are Making Scientists Rethink Protein Research</title>
-    <link href="https://www.biotecnika.org/2026/12/ai-in-biology-claude-chatgpt-protein-research/"/>
-    <id>urn:jobwatch:97fb57c1ae01</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 55</summary>
-  </entry>
-  <entry>
-    <title>1-2 Teaching assistants in psychiatric genomics</title>
-    <link href="https://ki.varbi.com/en/what:job/jobID:995275/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:9ac5a59d4d4b</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 53</summary>
   </entry>
 </feed>
