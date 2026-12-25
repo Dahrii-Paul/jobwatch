@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-24T19:16:25Z</updated>
+  <updated>2026-12-25T09:31:45Z</updated>
+  <entry>
+    <title>Institute of Advanced Virology Kerala Project Research Scientist-I | PhD Virology / Biotechnology / Microbiology, by 31 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/"/>
+    <id>urn:jobwatch:51e00dafac8a</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 68</summary>
+  </entry>
+  <entry>
+    <title>KGMU Lucknow Project Research Scientist-I | PG Biotechnology / Bioinformatics / Cancer Biology, Rs 67,200, Apply by 3 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/kgmu-project-research-scientist-job-2027/"/>
+    <id>urn:jobwatch:1aabdc9abdc9</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-03 · score 68</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Scientist — Machine Learning (MI/26/55)</title>
     <link href="https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/"/>
@@ -11,11 +25,53 @@
     <summary>[postdoc] Biochondrion Opportunity Explorer · United Kingdom · Deadline 2027-01-04 · score 69</summary>
   </entry>
   <entry>
+    <title>RCB Faridabad Research Associate-I Job | PhD Biotechnology / Life Sciences / Bioinformatics, Microalgae in Space Project, by 5 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/rcb-faridabad-research-associate-job-2027/"/>
+    <id>urn:jobwatch:3cb63cdfd2ce</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2027-01-05 · score 90</summary>
+  </entry>
+  <entry>
+    <title>Researcher in plant breeding, genomics and crop adaptation to northern environments Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
+    <link href="https://www.openpostdoc.org/position/3b358d92-7cb8-44f4-a54c-fb3152e7adf8"/>
+    <id>urn:jobwatch:ef5a72c27f23</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-05 · score 65</summary>
+  </entry>
+  <entry>
+    <title>ICGEB New Delhi Project Associate-II Recruitment | 2 Posts, Master’s in Life Sciences / Biotechnology, CRISPR Pigeonpea Project, Apply by 7 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/icgeb-new-delhi-project-associate-ii-recruitment-2027/"/>
+    <id>urn:jobwatch:95e4d3a9febb</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-07 · score 83</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Employee-Schreier Lab University of California, Davis · Davis ·</title>
+    <link href="https://www.openpostdoc.org/position/299013f3-268a-46be-937c-66972a97a37a"/>
+    <id>urn:jobwatch:58265b2285e3</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-07 · score 65</summary>
+  </entry>
+  <entry>
+    <title>BRIC-ILS Bhubaneswar Senior Project Associate | Life Sciences, Rare Genetic Disorders NGS Project, Rs 42,000, by 10 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/bric-ils-bhubaneswar-jobs-senior-project-associate-2027/"/>
+    <id>urn:jobwatch:02aa99612b41</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-10 · score 50</summary>
+  </entry>
+  <entry>
     <title>Chercheur-e post-doctorant-e Hématopoïèse clonale et vascularite</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490434"/>
     <id>urn:jobwatch:825705b36139</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 54</summary>
+  </entry>
+  <entry>
+    <title>Thermo Fisher Scientific Scientist II Protein Biology Job, Bengaluru | Masters / PhD in Molecular Biology &amp; Biotechnology</title>
+    <link href="https://www.biotecnika.org/2026/12/thermo-fisher-scientist-ii-protein-biology-job-bengaluru/"/>
+    <id>urn:jobwatch:7c1c31baf28c</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 57</summary>
   </entry>
   <entry>
     <title>IISER Thiruvananthapuram Postdoc &amp; JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec</title>
@@ -996,61 +1052,5 @@
     <id>urn:jobwatch:49711639c129</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[permanent] Researchersjob.com · India · Deadline 2027-01-10 · score 48</summary>
-  </entry>
-  <entry>
-    <title>IMPRS PhD Program 2027: ‘From Molecules to Organisms’ in Tübingen, Germany</title>
-    <link href="https://researchersjob.com/imprs-phd-program-2027/"/>
-    <id>urn:jobwatch:9c7013a4e57d</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[phd] Researchersjob.com · Germany · Deadline 2027-01-18 · score 42</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow (CBDS/OJ) National University of Singapore · Singapore ·</title>
-    <link href="https://www.openpostdoc.org/position/ac1840e3-63e5-41f3-9b88-9a0a5e22f306"/>
-    <id>urn:jobwatch:6071affaf79d</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Singapore · Deadline 2027-06-11 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Position: Machine Learning for Spatial Transcriptomics and Virtual Tissue Modelling, France</title>
-    <link href="https://researchersjob.com/postdoctoral-position-machine-learning/"/>
-    <id>urn:jobwatch:be864260d3f7</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · France · Deadline 2027-12-31 · score 65</summary>
-  </entry>
-  <entry>
-    <title>University Assistant Post Doc – RNA Bioinformatics at University of Vienna, Austria</title>
-    <link href="https://researchersjob.com/university-assistant-post-doc-rna-bioinformatics/"/>
-    <id>urn:jobwatch:db4cf1e25180</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow in Blood Cancer Genetics and Genomics Albert Einstein College of Medicine · United States · rolling</title>
-    <link href="https://www.openpostdoc.org/position/4fa28167-287a-4383-8d97-e536341631d5"/>
-    <id>urn:jobwatch:d831b6ab0131</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline: see advert · score 90</summary>
-  </entry>
-  <entry>
-    <title>Postdoc | Neurobiology | Molecular Biology | Epigenomics</title>
-    <link href="https://www.mpg.de/job-51fffff4cef6ac3ea8f9e300aa79b5c8"/>
-    <id>urn:jobwatch:9ebad6769086</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Max Planck Society job board · Poland · Deadline: see advert · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoc | Neurobiology | Molecular Biology | Epigenomics</title>
-    <link href="https://www.mpg.de/job-8c0a5c3f4ad49adba0ce19c776911cf2"/>
-    <id>urn:jobwatch:45e186f4d395</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Max Planck Society job board · Poland · Deadline: see advert · score 80</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in High-Throughput Functional Cancer Genomics (m/f/d) University Hospital Freiburg · Germany · rolling</title>
-    <link href="https://www.openpostdoc.org/position/39d314f7-a644-4677-be08-2a8c2184ba04"/>
-    <id>urn:jobwatch:55f739389523</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Germany · Deadline: see advert · score 80</summary>
   </entry>
 </feed>
