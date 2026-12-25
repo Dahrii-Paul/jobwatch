@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-25T09:31:45Z</updated>
+  <updated>2026-12-25T19:03:16Z</updated>
+  <entry>
+    <title>Postdoctoral Research Scientist in Nutritional Quality and Gut Microbiome at Quadram Institute, UK</title>
+    <link href="https://researchersjob.com/postdoctoral-scientist-gut-microbiome-quadram-institute/"/>
+    <id>urn:jobwatch:e13ff283420e</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-15 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Principal Computational Biologist</title>
+    <link href="https://job-boards.greenhouse.io/freenome/jobs/8972952002"/>
+    <id>urn:jobwatch:257b8783d155</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[other] Biochondrion Opportunity Explorer · United States · Deadline: see advert · score 53</summary>
+  </entry>
   <entry>
     <title>Institute of Advanced Virology Kerala Project Research Scientist-I | PhD Virology / Biotechnology / Microbiology, by 31 Dec</title>
     <link href="https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/"/>
@@ -50,7 +64,7 @@
     <link href="https://www.openpostdoc.org/position/299013f3-268a-46be-937c-66972a97a37a"/>
     <id>urn:jobwatch:58265b2285e3</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-07 · score 65</summary>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United States · Deadline 2027-01-07 · score 65</summary>
   </entry>
   <entry>
     <title>BRIC-ILS Bhubaneswar Senior Project Associate | Life Sciences, Rare Genetic Disorders NGS Project, Rs 42,000, by 10 Jan</title>
@@ -585,13 +599,6 @@
     <summary>[junior] Biotecnika (life-science job news) · India · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>JRF Life Sciences Job at IISER Thiruvananthapuram | DBT Project Heart Disease Genomics | Rs 37,000 + HRA | Apply by 25 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jrf-job-2026/"/>
-    <id>urn:jobwatch:d4a6ac8dd8aa</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[junior] Biotecnika (life-science job news) · India · Deadline 2026-12-25 · score 55</summary>
-  </entry>
-  <entry>
     <title>Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·</title>
     <link href="https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74"/>
     <id>urn:jobwatch:822533f3996d</id>
@@ -795,13 +802,6 @@
     <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
-    <title>Research Associate (RA-I) at ICGEB New Delhi | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/12/icgeb-research-associate-ra-i-jobs-2026/"/>
-    <id>urn:jobwatch:ae224c36c0e8</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-25 · score 67</summary>
-  </entry>
-  <entry>
     <title>Junior Research Fellow/Project Associate</title>
     <link href="https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua"/>
     <id>urn:jobwatch:6cf25b470025</id>
@@ -891,13 +891,6 @@
     <id>urn:jobwatch:73d2fe313e33</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[project] Lund University · Sweden · Deadline: see advert · score 55</summary>
-  </entry>
-  <entry>
-    <title>Project Research Scientist &amp; Technical Support Vacancies at JNU, New Delhi, India</title>
-    <link href="https://researchersjob.com/project-research-scientist-technical-support/"/>
-    <id>urn:jobwatch:c7890c185e67</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>[project] Researchersjob.com · India · Deadline 2026-12-25 · score 63</summary>
   </entry>
   <entry>
     <title>Research Fellow - Cancer and Genomics University of Birmingham · United Kingdom ·</title>
@@ -991,13 +984,6 @@
     <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 63</summary>
   </entry>
   <entry>
-    <title>Postdoctoral or PhD Position in Computational Genomics – RWTH Aachen University, Germany</title>
-    <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics-2/"/>
-    <id>urn:jobwatch:7d71634bc488</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2026-12-25 · score 74</summary>
-  </entry>
-  <entry>
     <title>Postdoctoral position: study of a membrane transceptor (M/F)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/487210"/>
     <id>urn:jobwatch:ad5d7272c71c</id>
@@ -1026,13 +1012,6 @@
     <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 40</summary>
   </entry>
   <entry>
-    <title>Postdoctoral or PhD Position in Computational Genomics at RWTH Aachen University, Germany</title>
-    <link href="https://researchersjob.com/postdoctoral-or-phd-position-in-computational-genomics/"/>
-    <id>urn:jobwatch:359aea9e0012</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2026-12-25 · score 59</summary>
-  </entry>
-  <entry>
     <title>Research Fellow in Computational Biology</title>
     <link href="https://www.timeshighereducation.com/unijobs/listing/418565/research-fellow-in-computational-biology/?LinkSource=PremiumListing"/>
     <id>urn:jobwatch:d544f009986b</id>
@@ -1052,5 +1031,26 @@
     <id>urn:jobwatch:49711639c129</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[permanent] Researchersjob.com · India · Deadline 2027-01-10 · score 48</summary>
+  </entry>
+  <entry>
+    <title>IMPRS PhD Program 2027: ‘From Molecules to Organisms’ in Tübingen, Germany</title>
+    <link href="https://researchersjob.com/imprs-phd-program-2027/"/>
+    <id>urn:jobwatch:9c7013a4e57d</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[phd] Researchersjob.com · Germany · Deadline 2027-01-18 · score 42</summary>
+  </entry>
+  <entry>
+    <title>Research Fellow (CBDS/OJ) National University of Singapore · Singapore ·</title>
+    <link href="https://www.openpostdoc.org/position/ac1840e3-63e5-41f3-9b88-9a0a5e22f306"/>
+    <id>urn:jobwatch:6071affaf79d</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · Singapore · Deadline 2027-06-11 · score 84</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Position: Machine Learning for Spatial Transcriptomics and Virtual Tissue Modelling, France</title>
+    <link href="https://researchersjob.com/postdoctoral-position-machine-learning/"/>
+    <id>urn:jobwatch:be864260d3f7</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · France · Deadline 2027-12-31 · score 65</summary>
   </entry>
 </feed>
