@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T14:35+05:30",
+  "updated": "2026-12-26T23:21+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,14 +10,14 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5268,
-   "open_matches": 494,
+   "total_indexed": 5286,
+   "open_matches": 495,
    "urgent": 115,
-   "new_this_run": 4,
+   "new_this_run": 1,
    "saved": 0,
    "permanent_india": 86,
    "postdoc_india": 22,
-   "postdoc_abroad": 240,
+   "postdoc_abroad": 241,
    "permanent_abroad": 61,
    "sources_ok": 161,
    "sources_total": 209
@@ -4161,6 +4161,31 @@
    "new": false
   },
   {
+   "id": "855b33635990",
+   "title": "View source ↗",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+   "context": "Internship Deadline: 2027-01-03 AI Research Scientist Intern — summer 2027 Biohub New York or Redwood City, United States · AI models and research tools for biology 2027-01-03 23:59 PST; review/interviews December–January Eligibility highlights: Current PhD student in AI/ML, computational biology or related quantitative field with research accomplishments. Hybrid: at least 60% onsite; at least 12 weeks. Application asks about US authorization and sponsorship; offer not stated. Discipline: AI & Life Sciences · Hybrid · Computational biology & AI Funding: paid internship Sponsorship: unknown Sou",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": "2027-01-03",
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 4,
+   "matched": [
+    "computational biology"
+   ],
+   "check_advt": false,
+   "score": 4,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "555a38fd8ab1",
    "title": "Postdoc in Ultrafast Laser for Infrared Nanospectroscopy at DTU Electro, Denmark",
    "url": "https://researchersjob.com/postdoc-in-ultrafast-laser-for-infrared-nanospectroscopy/",
@@ -4974,6 +4999,36 @@
    "new": false
   },
   {
+   "id": "4c2a10756eb6",
+   "title": "View source ↗",
+   "url": "https://www.wur.nl/en/vacancy/researcher-microbiome-bioinformatician",
+   "context": "Researcher Deadline: 2027-01-04 Researcher — Microbiome Bioinformatician (4235) Wageningen University & Research Wageningen, Netherlands · Human gut microbiome, nutrition and multi-omics 2027-01-04 inclusive; internal preference before 2026-12-02; cutoff hour not stated (time not stated) Eligibility highlights: PhD and demonstrated microbiology, bioinformatics or genomics expertise; several years of project management. Food & Health group; contact Mark Bouwens. Remote not stated. Discipline: AI & Life Sciences · Computational biology & AI · Microbiology Funding: employment Sponsorship: unknown",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 38,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "genomics",
+    "multi-omics"
+   ],
+   "check_advt": false,
+   "score": 38,
+   "details": "Researcher Microbiome Bioinformatician Career at WUR About us Plenty of variety and challenges Pleasant working atmosphere Time for personal development Proper work-life balance Internationally leading Apply now Your job Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for  … Researcher Microbiome Bioinformatician Career at WUR About us Plenty of variety and challenges Pleasant working atmosphere Time for personal development Proper work-life balance Internationally leading Apply now Your job Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future! We are looking for an experienced, motivated, and committed researcher with a clear background in human gut microbiome research. … As researcher, you will focus on analyzing mul",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "ccdd22b5ef27",
    "title": "ESEP| One Adjunct Professor | Nursing| Subarea: Family Health Nursing| Notice 1460/2026 - DOCPUB-ESEP-26-5",
    "url": "https://euraxess.ec.europa.eu/jobs/480981",
@@ -5211,7 +5266,7 @@
    "id": "6919052d8cca",
    "title": "Project Associate-I (011226A)",
    "url": "https://recruitment.ccmb.res.in/project_pos/public/apply.php?post_id=18",
-   "context": "Project Associate-I Deadline: 2027-01-04 Project Associate-I (011226A) CSIR–Centre for Cellular and Molecular Biology Hyderabad, India · Project theme not stated in accessible notice 2027-01-04 23:59:59 (portal listing; time zone not labeled) Eligibility highlights: Application asks for Indian citizenship status; role-specific requirements and PI not stated in accessible notice. See notification 1226/A. Discipline: Interdisciplinary life science Funding: employment Sponsorship: unknown Source checked 2026-12-24 Compensation Not stated Save View source ↗",
+   "context": "Project Associate-I Deadline: 2027-01-04 Project Associate-I (011226A) CSIR–Centre for Cellular and Molecular Biology Hyderabad, India · Muscle cell biology and mRNA localization 2027-01-04 23:59:59 (portal listing; time zone not labeled) Eligibility highlights: Indian nationals, age ≤35 (relaxations apply); biological-sciences master’s or engineering, technology or medicine bachelor’s/equivalent. PI: Dr. Dhananjay Chaturvedi. Discipline: Interdisciplinary life science Funding: paid project position Sponsorship: unknown Source checked 2026-12-26 Compensation ₹25,000 or ₹31,000/month + 30% HRA,",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -5258,6 +5313,60 @@
    "new": false,
    "details": "BRIC-RGCB PhD Admissions 2027 Planning to pursue a PhD in Biotechnology or Life Sciences? BRIC-RGCB PhD Admissions for January 2027 are now open to eligible Indian students with a valid government-funded Junior Research Fellowship (JRF). The PhD programme at the Rajiv Gandhi Centre for Biotechnology (BRIC-RGCB), Thiruvananthapuram, Kerala, offers an opportunity to pursue research in disease biology and related areas. If you are looking for Biotec … Candidates with a postgraduate degree with a minimum of 60% marks or a four-year Bachelor’s degree with a minimum of 75% marks in Life Sciences , Agricultural Sciences, Environmental Sciences, Veterinary Sciences, Pharmaceutical Sciences, Medical Sciences, or allied subjects such as Biochemistry, Biotechnology, Bioinformatics, Biophysics, Chemistry, and Microbiology are eligible to apply.",
    "details_checked": true
+  },
+  {
+   "id": "dff6e97ccd21",
+   "title": "Project Assistant (031226A)",
+   "url": "https://recruitment.ccmb.res.in/project_pos/public/apply.php?post_id=20",
+   "context": "Project Assistant Deadline: 2027-01-04 Project Assistant (031226A) CSIR–Centre for Cellular and Molecular Biology Hyderabad, India · Clinical immunology biomarker pilot 2027-01-04 23:59:59 (portal listing; time zone not labeled) Eligibility highlights: Indian nationals, age ≤35 (relaxations apply); MSc Life Sciences plus 1 year’s experience. PI: Dr. Vinay Kumar Nandicoori. Discipline: Interdisciplinary life science Funding: paid project position Sponsorship: unknown Source checked 2026-12-26 Compensation ₹28,000/month Save View source ↗",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 12,
+   "matched": [
+    "biomarker"
+   ],
+   "check_advt": false,
+   "score": 12,
+   "details": "Advertisement: Notification No. : 1226/A | Post: 031226A Project Assistant Application window: 24 Dec 2026, 02:00 PM to 04 Jan 2027, 11:59 PM Fields marked * are mandatory. Complete all sections before submitting.",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "3d5e040daa2a",
+   "title": "Research Assistant (021226A)",
+   "url": "https://recruitment.ccmb.res.in/project_pos/public/apply.php?post_id=19",
+   "context": "Research assistant Deadline: 2027-01-04 Research Assistant (021226A) CSIR–Centre for Cellular and Molecular Biology Hyderabad, India · Clinical immunology biomarker pilot 2027-01-04 23:59:59 (portal listing; time zone not labeled) Eligibility highlights: Indian nationals, age ≤35 (relaxations apply); MSc Life Sciences plus 2 years’ experience. PI: Dr. Vinay Kumar Nandicoori. Discipline: Interdisciplinary life science Funding: paid project position Sponsorship: unknown Source checked 2026-12-26 Compensation ₹38,000/month Save View source ↗",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": "2027-01-04",
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 12,
+   "matched": [
+    "biomarker"
+   ],
+   "check_advt": false,
+   "score": 12,
+   "details": "Advertisement: Notification No. : 1226/A | Post: 021226A Research Assistant Application window: 24 Dec 2026, 02:00 PM to 04 Jan 2027, 11:59 PM Fields marked * are mandatory. Complete all sections before submitting.",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "beface1afccb",
@@ -6259,7 +6368,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Sweden",
    "kw_score": 88,
    "matched": [
     "bioinformatic",
@@ -6276,7 +6385,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ac3fd13fd497",
@@ -6379,7 +6488,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "e87e78505765",
@@ -6587,7 +6696,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "047c0c0da6f4",
@@ -7461,6 +7570,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "d3b929a48bf2",
+   "title": "Faculty Positions at IISER Berhampur – Assistant Professor, Associate Professor and Professor in Sciences, Mathematics and Computer Science, Apply by 7 January 2027",
+   "url": "https://researchersjob.com/iiser-berhampur-faculty-positions-2027/",
+   "context": "IISER Berhampur invites applications for Assistant Professor, Associate Professor and Professor positions across sciences, mathematics and computer science. PhD candidates can apply online by 7 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-07",
+   "details": "The Indian Institute of Science Education and Research Berhampur (IISER Berhampur), Odisha, has invited applications for faculty positions at the levels of Assistant Professor, Associate Professor and Professor . The current rolling advertisement, Advt. No. IISERBPR/2026-27/01, is open to outstanding Indian and Overseas Citizens of India (OCI) candidates with an excellent academic and research record. Applications for this cycle must be submitted … A strong application normally makes three things easy for reviewers to see:",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "db2374fb47cf",
@@ -10222,6 +10356,31 @@
    "new": false
   },
   {
+   "id": "45ae3af0f689",
+   "title": "PhD Studentships in Plant BioDesign Engineering Biology at University of Cambridge, UK",
+   "url": "https://researchersjob.com/phd-plant-biodesign-cambridge/",
+   "context": "Five Plant BioDesign PhD studentships at University of Cambridge with £30,000 annual stipend. Apply by 12 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-12",
+   "details": "Summary The Department of Plant Sciences at the University of Cambridge invites applications for five Plant BioDesign Cambridge PhD studentship opportunities for October 2027 entry. The projects form part of the Plant BioDesign Engineering Biology Doctoral Programme and are based in Cambridge, United Kingdom. With a stipend of £30,000 per year advertised for the programme, these studentships offer exceptional training at the interface of plant sc",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "92fbb522f9f8",
    "title": "Post-doctoral Fellow in the School of Biomedical Sciences",
    "url": "https://www.timeshighereducation.com/unijobs/listing/416605/post-doctoral-fellow-in-the-school-of-biomedical-sciences/?LinkSource=PremiumListing",
@@ -10356,7 +10515,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ffd503157ec2",
@@ -10370,7 +10529,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 50,
    "matched": [
     "biomarker"
@@ -10383,7 +10542,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d3ad57c45df1",
@@ -10397,7 +10556,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 49,
    "matched": [
     "biophysics"
@@ -10410,7 +10569,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ff310043df31",
@@ -10474,7 +10633,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "France",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -10485,7 +10644,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "188eee21d7ea",
@@ -11629,6 +11788,33 @@
    "new": false
   },
   {
+   "id": "3b2e7a99af4d",
+   "title": "PhD Scholarship in Joint Modelling of Longitudinal Outcomes and Multistate Survival Processes at University of Manchester, UK",
+   "url": "https://researchersjob.com/phd-joint-modelling-disease-progression-manchester/",
+   "context": "PhD scholarship in joint modelling for dynamic prediction of disease progression at University of Manchester. Apply by 15 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-15",
+   "details": "Summary The University of Manchester invites applications for a PhD scholarship in the School of Natural Sciences on Joint Modelling of Longitudinal Outcomes and Multistate Survival Processes for Dynamic Prediction of Disease Progression. Based in Manchester, United Kingdom, the project is associated with Dr Olatunji Johnson, Lecturer in Statistics, and Professor Georgios Karagiannis. It is an excellent opportunity for a quantitative researcher i … It is an excellent opportunity for a quantitative researcher interested in biostatistics, statistical modelling, health data and personalised prediction. … Joint modelling brings these data types together, allowing researchers to estimate disease trajectories and transition risks simultaneously. … Eligibility Applicants should hold, or expect to obtain, a strong degree in statistics, mathematics, data science, biostatistics or a closely related quantitative discipline.",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 8,
+   "matched": [
+    "biostatistic"
+   ],
+   "check_advt": false,
+   "score": 8,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "a49fe3d8f1a4",
    "title": "Fully Funded Doctoral Position: Small Molecules against Intracellular Protein Interactions at ETH Zurich",
    "url": "https://researchersjob.com/doctoral-position-small-molecules-against-intracellular-protein/",
@@ -12114,7 +12300,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "a3f790ea49ec",
@@ -13506,6 +13692,31 @@
    "new": false
   },
   {
+   "id": "c4160de12019",
+   "title": "Postdoctoral Research Associate in Ocean Model Emulation at University of Tasmania, Australia",
+   "url": "https://researchersjob.com/postdoc-ocean-model-emulation-tasmania/",
+   "context": "Postdoctoral Research Associate in ocean model emulation at University of Tasmania, Australia. Apply by 24 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-24",
+   "details": "Summary The University of Tasmania invites applications for a Research Associate in Ocean Model Emulation at the Institute for Marine and Antarctic Studies (IMAS) in Hobart, Australia. This full-time, fixed-term position for three years is part of the ARC Centre of Excellence for Our Future Oceans. It offers an outstanding postdoctoral opportunity to develop artificial intelligence and machine learning approaches that improve ocean and climate pr … The researcher will publish findings, collaborate with Centre partners and help supervise research students.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Australia",
+   "kw_score": 18,
+   "matched": [],
+   "check_advt": false,
+   "score": 18,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "370ec1d89d7c",
    "title": "Postdoctoral Researcher in Bio-Based Materials for Sustainable Crop Protection at University of Twente, Netherlands",
    "url": "https://researchersjob.com/postdoctoral-researcher-in-bio-based-materials-for-sustainable-crop-protection-at-university-of-twente-netherlands/",
@@ -13553,7 +13764,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "57f9000f09e3",
@@ -13682,7 +13893,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "da59781faa9f",
@@ -13998,6 +14209,33 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "020b80b255c6",
+   "title": "Postdoctoral Research and Innovation Associate in Tuberculosis and Antimicrobial Resistance at Birkbeck, University of London, UK",
+   "url": "https://researchersjob.com/postdoc-tuberculosis-antimicrobial-resistance-birkbeck/",
+   "context": "Postdoctoral Research and Innovation Associate in tuberculosis and antimicrobial resistance at Birkbeck, University of London. Apply by 29 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-29",
+   "details": "Summary Birkbeck, University of London invites applications for a Postdoctoral Research and Innovation Associate in the School of Natural Sciences, based in London, United Kingdom. The interdisciplinary project focuses on tuberculosis and antimicrobial resistance and is associated with Professor Sanjib Bhakta. This full-time, fixed-term position for six months offers an opportunity to contribute to research supporting the World Health Organizatio … The successful candidate will work collaboratively across disciplines, maintain rigorous experimental records and communicate findings to academic and project partners.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 20,
+   "matched": [
+    "tuberculosis"
+   ],
+   "check_advt": false,
+   "score": 20,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "6b1030cf0553",
@@ -15330,6 +15568,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "029146fa8306",
+   "title": "PhD Studentships in Clinical Trial Innovation and Methodology at University College London, UK",
+   "url": "https://researchersjob.com/phd-clinical-trial-innovation-ucl/",
+   "context": "Three fully funded PhD studentships in clinical trial innovation and methodology at UCL. Apply by 31 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-31",
+   "details": "Summary University College London invites applications for three fully funded PhD studentships in the MRC Centre of Research Excellence in Clinical Trial Innovation, in partnership with NIHR, for October 2027 entry. Based in London, United Kingdom, the programme is associated with Professor Oke Gerke and leading clinical trials methodology researchers. With an annual stipend of £21,805 advertised, it offers outstanding training for researchers wh … This Centre of Research Excellence brings together expertise in statistics, trial design, health research and implementation to develop methods that can transform future clinical research. … Students will learn to formulate methodological questions, use simulation and applied data, and communicate findings to trialists, clinicians and policymakers.",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "52c0a92527ec",
@@ -17118,7 +17381,7 @@
    "category": "postdoc",
    "contract": false,
    "region": "abroad",
-   "country": "Europe",
+   "country": "Germany",
    "kw_score": 35,
    "matched": [],
    "check_advt": false,
@@ -17129,7 +17392,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "03424f30ed5c",
@@ -22945,7 +23208,7 @@
    "id": "3b3bc0beb5b5",
    "title": "Bioinformatics Engineer — MRD assay infrastructure",
    "url": "https://careers.questdiagnostics.com/job/baltimore/bioinformatics-engineer-hybrid/38852/97789613264",
-   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-25 Compensation US$95,000–125,000/year Save View source ↗",
+   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-26 Compensation US$95,000–125,000/year Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -24583,6 +24846,35 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "8405645998e5",
+   "title": "Postdoctoral researcher on the role of the intestine in cardiometabolic disease",
+   "url": "https://ki.varbi.com/en/what:job/jobID:1001628/type:job/where:4/apply:1",
+   "context": "Position: Postdoctoral researcher on the role of the intestine in cardiometabolic disease | Organisation: Department of Laboratory Medicine | Last application date Sort descending: 2027-01-05",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 55,
+   "matched": [
+    "bioinformatic",
+    "proteomics",
+    "single cell"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "details": "Postdoctoral researcher on the role of the intestine in cardiometabolic disease Login and apply Do you want to contribute to top quality medical research? The Department of Laboratory Medicine consists of 7 divisions and is active in many areas of Laboratory Medicine. The department is one of the largest departments of education at Karolinska Institutet, and is involved in advanced basic scientific, clinical and epidemiological research. The Depa … Results from multiple layers of information derived from bulk RNA and single cell sequencing together with proteomics and metabolomics will be integrated to discover and map novel signaling pathways. … Ideally, prior knowledge in bioinformatics (working with large data sets as e.g. … Flemingsberg Choose to work at KI – Ten reasons why Application An employment application must contain the following documents in English or Swedish:",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "2962f9547a65",
@@ -26360,7 +26652,7 @@
    "score": 40,
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
    "new": false,
@@ -26386,7 +26678,7 @@
    "details": "RCB faculty regularly visit schools, colleges, and universities to deliver engaging popular science talks. For any queries regarding inviting our faculty to your school, college, or organisation, please write to registrar@rcb.res.in or write to individual faculty. \n\n\n",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
    "new": false
@@ -28720,7 +29012,7 @@
    "details": "Skip to main content People Faculty RCB Faculty Adjunct Faculty Staff Management Administration Academics Technical Young Researchers Project BBB ATPC IBDC HRD BSU Consultants Academics Consultants Technical Consultants Resource Corner eLibrary Annual reports Careers in Life Science Opportunities Work with Us News & Events RCB News Upcoming Events Research Highlights Past Events Awards & Honours Seminars Workshops Technologies@RCB Alumni Outreach … Beena Pillai National Institute of Biomedical genomics (NIBMG) Dr.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
    "new": false
@@ -29571,7 +29863,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "d041a03148ce",
@@ -31010,7 +31302,7 @@
    "id": "6b7d1c74da1d",
    "title": "Scientific Associate • Biology (REQ-10095089)",
    "url": "https://www.novartis.com/us-en/careers/career-search/job/details/req-10095089-scientific-associate-biology",
-   "context": "Industry Deadline not listed Scientific Associate • Biology (REQ-10095089) Novartis Cambridge, Massachusetts, USA · Cancer research and molecular biology Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor's or master's, 2–5 years' experience as described; onsite and no relocation offered. Discipline: Cancer biology · Genomics & transcriptomics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-25 Compensation US$66,800–124,000/year Save View source ↗",
+   "context": "Industry Deadline not listed Scientific Associate • Biology (REQ-10095089) Novartis Cambridge, Massachusetts, USA · Cancer research and molecular biology Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor's or master's, 2–5 years' experience as described; onsite and no relocation offered. Discipline: Cancer biology · Genomics & transcriptomics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-26 Compensation US$66,800–124,000/year Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -31976,6 +32268,32 @@
    "new": false
   },
   {
+   "id": "7b8963aa4f5b",
+   "title": "AMU Faculty Member Elected to Executive Council of Indian Society for Probability and Statistics",
+   "url": "https://www.amu.ac.in/news/2026/12/26/amu-faculty-member-elected-to-executive-council-of-indian-society-for-probability-and-statistics",
+   "context": "3 AMU Faculty Member Elected to Executive Council of Indian Society for Probability and Statistics Published on Dec 26, 2026",
+   "source_id": "amu",
+   "source_name": "Aligarh Muslim University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 20,
+   "matched": [
+    "statistics"
+   ],
+   "check_advt": false,
+   "score": 20,
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "2d4dd561dae6",
    "title": "Genomics Futures Series",
    "url": "https://www.sanger.ac.uk/innovation/sanger-genomics-futures-series/",
@@ -32791,7 +33109,7 @@
    "id": "177c232fd6f2",
    "title": "Senior Biostatistician",
    "url": "https://job-boards.greenhouse.io/freenome/jobs/8842728002",
-   "context": "Industry Deadline not listed Senior Biostatistician Freenome United States · Clinical study design, diagnostics and regulatory submissions Deadline not provided; check current vacancy Eligibility highlights: Relevant master’s or higher; 6+ years with MSc or 3+ years with PhD, or equivalent; R required, Python preferred. Employer labels role Remote; US work-authorization questions; no worldwide eligibility or sponsorship promise stated. Discipline: Remote · Clinical research · Regulatory & quality Funding: employment Sponsorship: unknown Source checked 2026-12-25 Compensation US$140,250–200,025",
+   "context": "Industry Deadline not listed Senior Biostatistician Freenome United States · Clinical study design, diagnostics and regulatory submissions Deadline not provided; check current vacancy Eligibility highlights: Relevant master’s or higher; 6+ years with MSc or 3+ years with PhD, or equivalent; R required, Python preferred. Employer labels role Remote; US work-authorization questions; no worldwide eligibility or sponsorship promise stated. Discipline: Remote · Clinical research · Regulatory & quality Funding: employment Sponsorship: unknown Source checked 2026-12-26 Compensation US$140,250–200,025",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -32813,6 +33131,34 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "4fd9cce572e0",
+   "title": "Junior Research Fellow — transcription factor–DNA interactions",
+   "url": "https://etdr.tezu.ernet.in/ProjectWalkin/20-618.pdf",
+   "context": "Junior Research Fellow Walk-in: 2027-01-13 Junior Research Fellow — transcription factor–DNA interactions Tezpur University Tezpur, Assam, India · Computational study of DNA flexibility and human transcription-factor binding Walk-in 2027-01-13 at 10:30 in Tezpur; no separate application cutoff stated Eligibility highlights: Relevant MSc or equivalent and eligible national examination; age ≤28 at interview, subject to relaxation. Computational biology, Linux, Python/R or genomics desirable. PI: Dr. Aditya Kumar. Bring Annexure I, CV and original/supporting documents. Discipline: AI & Life Scien",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": null,
+   "category": "junior",
+   "contract": false,
+   "region": "abroad",
+   "country": "International",
+   "kw_score": 15,
+   "matched": [
+    "computational biology",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 15,
+   "details": "तेजपुर विश्वविद्यालय / TEZPUR UNIVERSITY \n(संसद के  अधिनियम द्वारा स्थापित कें द्रीय विश्वविद्यालय) \n(A Central University established by an Act of Parliament) \nसंकायाध्यक्ष का कार्यालय, शोध व विकास  OFFICE OF THE DEAN, RESEARCH & DEVELOPMENT  \nतेजपुर-784028 :: असम / TEZPUR-784028 \n \nतात्कालिक साक्षात्कार / Walk-in-interview \n \nमुख्य अनुसंधानकर्ता डॉ. आदित्य कुमार, अणुजीव विज्ञान व जैव प्रौद्योगिकी विभाग, तेजपुर विश्वविद्यालय, नपाम, तेजपुर – 7840 … Prior experience/knowledge in computational biology, Linux, Python, R, and genomics.",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "d68616b5a6cb",
@@ -33034,7 +33380,7 @@
    "details": "Skip to main content People Faculty RCB Faculty Adjunct Faculty Staff Management Administration Academics Technical Young Researchers Project BBB ATPC IBDC HRD BSU Consultants Academics Consultants Technical Consultants Resource Corner eLibrary Annual reports Careers in Life Science Opportunities Work with Us News & Events RCB News Upcoming Events Research Highlights Past Events Awards & Honours Seminars Workshops Technologies@RCB Alumni Outreach",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
    "new": false
@@ -48904,9 +49250,9 @@
   },
   {
    "id": "e6dc9f4698cf",
-   "title": "/ Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 25 December 2026 Source times and",
+   "title": "/ Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 26 December 2026 Source times and",
    "url": "https://biochondrion.com/",
-   "context": "Home / Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 25 December 2026 Source times and deadline types",
+   "context": "Home / Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 26 December 2026 Source times and deadline types",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -49077,7 +49423,7 @@
    "id": "b814db3f365c",
    "title": "AMU Faculty Member Delivers Invited Lead Lecture on Nanoproteomics and Sustainable Agriculture at Delhi University",
    "url": "https://www.amu.ac.in/news/2026/12/24/amu-faculty-member-delivers-invited-lead-lecture-on-nanoproteomics-and-sustainable-agriculture-at-delhi-university",
-   "context": "3 AMU Faculty Member Delivers Invited Lead Lecture on Nanoproteomics and Sustainable Agriculture at Delhi University Published on Dec 24, 2026",
+   "context": "10 AMU Faculty Member Delivers Invited Lead Lecture on Nanoproteomics and Sustainable Agriculture at Delhi University Published on Dec 24, 2026",
    "source_id": "amu",
    "source_name": "Aligarh Muslim University",
    "published": null,
@@ -49147,6 +49493,78 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "08b8ec1d48bf",
+   "title": "AMU Faculty Member Delivers Lecture at NCISM Postgraduate Re-orientation Programme in Pune",
+   "url": "https://www.amu.ac.in/news/2026/12/26/amu-faculty-member-delivers-lecture-at-ncism-postgraduate-re-orientation-programme-in-pune",
+   "context": "4 AMU Faculty Member Delivers Lecture at NCISM Postgraduate Re-orientation Programme in Pune Published on Dec 26, 2026",
+   "source_id": "amu",
+   "source_name": "Aligarh Muslim University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "6607f4057481",
+   "title": "AMU Faculty Member Highlights Universal Relevance of Hazrat Ali’s Teachings at National Minorities Commission Event",
+   "url": "https://www.amu.ac.in/news/2026/12/26/amu-faculty-member-highlights-universal-relevance-of-hazrat-ali-s-teachings-at-national-minorities-commission-event",
+   "context": "5 AMU Faculty Member Highlights Universal Relevance of Hazrat Ali’s Teachings at National Minorities Commission Event Published on Dec 26, 2026",
+   "source_id": "amu",
+   "source_name": "Aligarh Muslim University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "e69f3a299b6f",
+   "title": "AMU Professor Invited as Mentor in FAIMER Regional Programme in Egypt",
+   "url": "https://www.amu.ac.in/news/2026/12/26/amu-professor-invited-as-mentor-in-faimer-regional-programme-in-egypt",
+   "context": "6 AMU Professor Invited as Mentor in FAIMER Regional Programme in Egypt Published on Dec 26, 2026",
+   "source_id": "amu",
+   "source_name": "Aligarh Muslim University",
+   "published": null,
+   "deadline": null,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "ecaf0c3589b4",
@@ -56086,7 +56504,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
    "new": false
@@ -56109,7 +56527,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
    "new": false
@@ -83017,7 +83435,7 @@
    "id": "4431ec593ec9",
    "title": "View source ↗",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
-   "context": "Research award Rolling · check source Career Development Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Mid-career researchers; eligible not-for-profit host in UK or specified countries in Africa, South Asia and South-East Asia. Full scheme rules apply. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-25 Compensation Research expenses and eligible salary support; see scheme Save Vie",
+   "context": "Research award Rolling · check source Career Development Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Mid-career researchers; eligible not-for-profit host in UK or specified countries in Africa, South Asia and South-East Asia. Full scheme rules apply. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-26 Compensation Research expenses and eligible salary support; see scheme Save Vie",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -83040,7 +83458,7 @@
    "id": "72142e7faacb",
    "title": "View source ↗",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
-   "context": "Research award Rolling · check source Discovery Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Established investigators or teams led by one; location and host rules apply. Check complete eligibility conditions. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-25 Compensation Research expenses and eligible salary support; see scheme Save View source ↗",
+   "context": "Research award Rolling · check source Discovery Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Established investigators or teams led by one; location and host rules apply. Check complete eligibility conditions. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-26 Compensation Research expenses and eligible salary support; see scheme Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -84139,7 +84557,7 @@
    "id": "f9a448dcf72e",
    "title": "Principal Medical Writer (R0000047834)",
    "url": "https://jobs.parexel.com/en/job/ontario/principal-medical-writer/877/103173085248",
-   "context": "Industry Deadline not listed Principal Medical Writer (R0000047834) Parexel Ontario, Canada · Clinical and regulatory writing for drug development Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor’s or equivalent; extensive clinical and regulatory documentation and project leadership experience. Fully remote, Canada-based. Discipline: Remote · Regulatory & quality · Clinical research Funding: employment Sponsorship: unknown Source checked 2026-12-25 Compensation Not stated Save View source ↗",
+   "context": "Industry Deadline not listed Principal Medical Writer (R0000047834) Parexel Ontario, Canada · Clinical and regulatory writing for drug development Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor’s or equivalent; extensive clinical and regulatory documentation and project leadership experience. Fully remote, Canada-based. Discipline: Remote · Regulatory & quality · Clinical research Funding: employment Sponsorship: unknown Source checked 2026-12-26 Compensation Not stated Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -84179,7 +84597,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "e07a43f823fe",
@@ -84202,7 +84620,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "911bb1070022",
@@ -84225,7 +84643,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "036b1a51712a",
@@ -84248,7 +84666,7 @@
    "last_seen": "2026-12-26",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "650ac9803631",
@@ -84263,6 +84681,54 @@
    "contract": false,
    "region": "india",
    "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "a45ae730b00c",
+   "title": "Doctoral (PhD) student position in human tissue immunology",
+   "url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+   "context": "Position: Doctoral (PhD) student position in human tissue immunology | Organisation: Department of Medicine, Huddinge | Last application date Sort descending: 2027-01-05",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [
+    "immunology"
+   ],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "d70f91d834d9",
+   "title": "View source ↗",
+   "url": "https://ats.intuitionlabs.ai/application?position=100",
+   "context": "Industry Deadline not listed AI Specialist — Regulatory and Medical Writing (100) IntuitionLabs Remote — Canada or United States preferred · AI workflows for regulatory and medical writing Deadline not provided; check current vacancy Eligibility highlights: 5–10 years of regulatory affairs/writing or medical writing in biotech, pharma or a CRO. Life-science PhD preferred; PharmD or MD considered. Some Eastern and Pacific time meetings. Reports to Head of Delivery; individual not named. Discipline: AI & Life Sciences · Remote · Regulatory & quality · Clinical research Funding: employment Sponso",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Canada",
    "kw_score": 0,
    "matched": [],
    "check_advt": false,

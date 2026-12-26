@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-26T09:05:17Z</updated>
+  <updated>2026-12-26T17:51:37Z</updated>
   <entry>
     <title>Postdoctoral position in de novo antibody and protein binder design</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490450"/>
     <id>urn:jobwatch:1905958e209e</id>
     <updated>2026-12-26T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-06 · score 88</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-06 · score 88</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Fellow in Endometriosis Research at University of Edinburgh, UK</title>
@@ -22,14 +22,14 @@
     <link href="https://euraxess.ec.europa.eu/jobs/490452"/>
     <id>urn:jobwatch:ffd503157ec2</id>
     <updated>2026-12-26T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-14 · score 50</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · France · Deadline 2027-01-14 · score 50</summary>
   </entry>
   <entry>
     <title>Postdoctoral Researcher (M/F) – Tissue biophysics and dynamic 3D imaging in tardigrades</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490453"/>
     <id>urn:jobwatch:d3ad57c45df1</id>
     <updated>2026-12-26T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-14 · score 49</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · France · Deadline 2027-01-14 · score 49</summary>
   </entry>
   <entry>
     <title>Postdoctoral Research Scientist in Nutritional Quality and Gut Microbiome at Quadram Institute, UK</title>
@@ -37,6 +37,13 @@
     <id>urn:jobwatch:e13ff283420e</id>
     <updated>2026-12-26T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-15 · score 48</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral researcher on the role of the intestine in cardiometabolic disease</title>
+    <link href="https://ki.varbi.com/en/what:job/jobID:1001628/type:job/where:4/apply:1"/>
+    <id>urn:jobwatch:8405645998e5</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 55</summary>
   </entry>
   <entry>
     <title>Principal Computational Biologist</title>
@@ -1045,12 +1052,5 @@
     <id>urn:jobwatch:d544f009986b</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-04 · score 88</summary>
-  </entry>
-  <entry>
-    <title>Post-Doctoral Research Associate at University of Western Australia</title>
-    <link href="https://researchersjob.com/post-doctoral-research-associate-at-university/"/>
-    <id>urn:jobwatch:a9d0d8a8582c</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Australia · Deadline 2027-01-04 · score 67</summary>
   </entry>
 </feed>
