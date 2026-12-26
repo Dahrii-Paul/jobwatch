@@ -2,7 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-25T19:03:16Z</updated>
+  <updated>2026-12-26T09:05:17Z</updated>
+  <entry>
+    <title>Postdoctoral position in de novo antibody and protein binder design</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490450"/>
+    <id>urn:jobwatch:1905958e209e</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-06 · score 88</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Research Fellow in Endometriosis Research at University of Edinburgh, UK</title>
+    <link href="https://researchersjob.com/postdoc-endometriosis-edinburgh/"/>
+    <id>urn:jobwatch:c3b3d97169d5</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-06 · score 40</summary>
+  </entry>
+  <entry>
+    <title>(M/F) Postdoctoral position in high-contrast imaging and exoplanet characterization</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490452"/>
+    <id>urn:jobwatch:ffd503157ec2</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-14 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher (M/F) – Tissue biophysics and dynamic 3D imaging in tardigrades</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490453"/>
+    <id>urn:jobwatch:d3ad57c45df1</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-14 · score 49</summary>
+  </entry>
   <entry>
     <title>Postdoctoral Research Scientist in Nutritional Quality and Gut Microbiome at Quadram Institute, UK</title>
     <link href="https://researchersjob.com/postdoctoral-scientist-gut-microbiome-quadram-institute/"/>
@@ -1024,33 +1052,5 @@
     <id>urn:jobwatch:a9d0d8a8582c</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · Australia · Deadline 2027-01-04 · score 67</summary>
-  </entry>
-  <entry>
-    <title>Regular Faculty Recruitment in NIT Andhra Pradesh, Tadepalligudem, India</title>
-    <link href="https://researchersjob.com/faculty-recruitment-in-nit-andhra/"/>
-    <id>urn:jobwatch:49711639c129</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[permanent] Researchersjob.com · India · Deadline 2027-01-10 · score 48</summary>
-  </entry>
-  <entry>
-    <title>IMPRS PhD Program 2027: ‘From Molecules to Organisms’ in Tübingen, Germany</title>
-    <link href="https://researchersjob.com/imprs-phd-program-2027/"/>
-    <id>urn:jobwatch:9c7013a4e57d</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[phd] Researchersjob.com · Germany · Deadline 2027-01-18 · score 42</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow (CBDS/OJ) National University of Singapore · Singapore ·</title>
-    <link href="https://www.openpostdoc.org/position/ac1840e3-63e5-41f3-9b88-9a0a5e22f306"/>
-    <id>urn:jobwatch:6071affaf79d</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Singapore · Deadline 2027-06-11 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Position: Machine Learning for Spatial Transcriptomics and Virtual Tissue Modelling, France</title>
-    <link href="https://researchersjob.com/postdoctoral-position-machine-learning/"/>
-    <id>urn:jobwatch:be864260d3f7</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · France · Deadline 2027-12-31 · score 65</summary>
   </entry>
 </feed>

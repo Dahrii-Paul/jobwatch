@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T00:33+05:30",
+  "updated": "2026-12-26T14:35+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5251,
-   "open_matches": 490,
-   "urgent": 113,
-   "new_this_run": 2,
+   "total_indexed": 5268,
+   "open_matches": 494,
+   "urgent": 115,
+   "new_this_run": 4,
    "saved": 0,
    "permanent_india": 86,
    "postdoc_india": 22,
-   "postdoc_abroad": 236,
+   "postdoc_abroad": 240,
    "permanent_abroad": 61,
-   "sources_ok": 153,
+   "sources_ok": 161,
    "sources_total": 209
   }
  },
@@ -1967,7 +1967,7 @@
    "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future! Deadline 4 Jan ’27 Published today Vacancy ID 4235 Apply now 31 days rem … For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) Researcher Microbiome Bioinformatician Are you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future! Deadline 4 Jan ’27 Published today Vacancy ID 4235 Apply now 31 days remaining Save Research fields Biological sciences Job types Research, development, innovation Education level Doctorate Weekly hours 32—36 hours per week Salary indication €4220—€6471 per month Locat",
    "details_checked": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "status": "open",
    "match": true,
    "new": false
@@ -2387,6 +2387,37 @@
    "new": false
   },
   {
+   "id": "1905958e209e",
+   "title": "Postdoctoral position in de novo antibody and protein binder design",
+   "url": "https://euraxess.ec.europa.eu/jobs/490450",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-06",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 88,
+   "matched": [
+    "bioinformatic",
+    "biomarker",
+    "genomics",
+    "proteomics",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 88,
+   "details": "25 Dec 2026 Job Information Organisation/Company Lunds universitet Department Lund University Research Field Technology » Biotechnology Researcher Profile Recognised Researcher (R2) Application Deadline 6 Jan 2027 - 22:59 (UTC) Country Sweden Type of Contract Temporary Job Status Full-time Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructu … The main research areas include sensitization, immuno-oncology, and biomarkers. … Advanced technologies include genomics and transcriptomics, antibody development based on phage display, mass spectrometry-based proteomics, and bioinformatics. … The facilities support research alongside private companies and healthcare actors. … The research is carried out in a multidisciplinary environment with researchers in immunotechnology, cancer biology, bioinformatics, and clinical research.",
+   "details_checked": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "ac3fd13fd497",
    "title": "Research Associate in Epigenomics Imperial College London · United Kingdom ·",
    "url": "https://www.openpostdoc.org/position/e8f47790-fd93-4dd5-9082-910bdb628ba0",
@@ -2460,6 +2491,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "c3b3d97169d5",
+   "title": "Postdoctoral Research Fellow in Endometriosis Research at University of Edinburgh, UK",
+   "url": "https://researchersjob.com/postdoc-endometriosis-edinburgh/",
+   "context": "Postdoctoral Research Fellow in endometriosis research at University of Edinburgh, UK. Apply by 6 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-26",
+   "deadline": "2027-01-06",
+   "details": "Summary The University of Edinburgh invites applications for a Postdoctoral Research Fellow in Endometriosis Research, based in Edinburgh, United Kingdom. The position is associated with Professor Andrew Horne, a leading researcher in gynaecology and reproductive health. This is an excellent opportunity for a postdoctoral scientist to contribute to research that improves understanding, diagnosis and treatment of endometriosis, a common and often  … Research at Edinburgh seeks to uncover disease mechanisms, identify biomarkers and develop better approaches to care. … Research Focus The postdoctoral researcher will design and conduct experiments, analyse data, interpret findings and contribute to publications and grant applications, in line with the official job description. … Depending on the project, work may involve molecular and cellular biology, tissue or clinical samples, omics approaches, imaging or translational research methods.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "United Kingdom",
+   "kw_score": 40,
+   "matched": [
+    "biomarker",
+    "omics"
+   ],
+   "check_advt": false,
+   "score": 40,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "778c9d6ace79",
@@ -3055,7 +3114,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 46 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 47 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
