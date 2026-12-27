@@ -2,7 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-26T17:51:37Z</updated>
+  <updated>2026-12-27T09:27:13Z</updated>
+  <entry>
+    <title>Faculty Position in Microbial Systems Bioinformatics</title>
+    <link href="https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/"/>
+    <id>urn:jobwatch:b15b5f5a7287</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>[permanent] Nature Careers · Canada · Deadline 2027-01-25 · score 77</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in Immunology at Osaka University IFReC, Japan – Apply by 31 January 2027</title>
+    <link href="https://researchersjob.com/postdoctoral-immunology-osaka-university-ifrec-japan/"/>
+    <id>urn:jobwatch:b4decedf297f</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Japan · Deadline 2027-01-31 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Research Associate-III in Computational Biology at NIPGR New Delhi, Walk-in 30 Dec 2026</title>
+    <link href="https://researchersjob.com/research-associate-iii-computational-biology-nipgr-delhi/"/>
+    <id>urn:jobwatch:52303ff28cd3</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · India · Deadline: see advert · score 93</summary>
+  </entry>
   <entry>
     <title>Postdoctoral position in de novo antibody and protein binder design</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490450"/>
@@ -1031,26 +1052,5 @@
     <id>urn:jobwatch:04857a7efa84</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-08 · score 77</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral studies in Bioinformatics focusing on RNA biology and metabolic disease (scholarship)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487204"/>
-    <id>urn:jobwatch:65d7a4779b63</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-04-30 · score 69</summary>
-  </entry>
-  <entry>
-    <title>University Assistant Post Doc – RNA bioinformatics at University of Vienna, Austria</title>
-    <link href="https://researchersjob.com/university-assistant-post-doc-rna-bioinformatics-2/"/>
-    <id>urn:jobwatch:4d681c120751</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · Austria · Deadline 2030-12-31 · score 40</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Computational Biology</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418565/research-fellow-in-computational-biology/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:d544f009986b</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-04 · score 88</summary>
   </entry>
 </feed>
