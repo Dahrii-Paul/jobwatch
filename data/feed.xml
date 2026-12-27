@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-27T09:27:13Z</updated>
+  <updated>2026-12-27T18:15:14Z</updated>
+  <entry>
+    <title>PhD in Prokaryotic Immunity at Wageningen University, Netherlands – Apply by 18 January 2027</title>
+    <link href="https://researchersjob.com/phd-prokaryotic-immunity-wageningen-university-netherlands/"/>
+    <id>urn:jobwatch:8f68915e69b3</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>[permanent] Researchersjob.com · Netherlands · Deadline 2027-01-18 · score 52</summary>
+  </entry>
   <entry>
     <title>Faculty Position in Microbial Systems Bioinformatics</title>
     <link href="https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/"/>
@@ -16,6 +23,13 @@
     <id>urn:jobwatch:b4decedf297f</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · Japan · Deadline 2027-01-31 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Postdoc (f/m/x) in Epigenetics</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490447"/>
+    <id>urn:jobwatch:ff4df8ee35e9</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-28 · score 65</summary>
   </entry>
   <entry>
     <title>Research Associate-III in Computational Biology at NIPGR New Delhi, Walk-in 30 Dec 2026</title>
@@ -1038,19 +1052,5 @@
     <id>urn:jobwatch:5e08c5926932</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 63</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position: study of a membrane transceptor (M/F)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487210"/>
-    <id>urn:jobwatch:ad5d7272c71c</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · France · Deadline 2027-01-02 · score 43</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Researcher in bacteriophage biology</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487203"/>
-    <id>urn:jobwatch:04857a7efa84</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-08 · score 77</summary>
   </entry>
 </feed>

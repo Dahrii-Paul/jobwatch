@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T14:57+05:30",
+  "updated": "2026-12-27T23:45+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5297,
-   "open_matches": 495,
+   "total_indexed": 5308,
+   "open_matches": 497,
    "urgent": 124,
-   "new_this_run": 3,
+   "new_this_run": 2,
    "saved": 0,
    "permanent_india": 85,
    "postdoc_india": 23,
-   "postdoc_abroad": 242,
-   "permanent_abroad": 62,
-   "sources_ok": 161,
+   "postdoc_abroad": 243,
+   "permanent_abroad": 63,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -4547,6 +4547,34 @@
    "new": false
   },
   {
+   "id": "8f68915e69b3",
+   "title": "PhD in Prokaryotic Immunity at Wageningen University, Netherlands – Apply by 18 January 2027",
+   "url": "https://researchersjob.com/phd-prokaryotic-immunity-wageningen-university-netherlands/",
+   "context": "PhD in prokaryotic immunity with Dr Daan Swarts at Wageningen University, Netherlands. Salaried position; apply by 18 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-18",
+   "details": "Wageningen University & Research in the Netherlands is recruiting a PhD candidate in prokaryotic immunity. The position was shared on LinkedIn by members of the research community, naming Dr Daan Swarts , Associate Professor, as the supervisor. The official vacancy describes a salaried doctoral position studying how bacteria and archaea defend themselves against viruses and other mobile genetic elements, with a salary scale of €3,204 to €4,051 gr … Wageningen University is internationally recognised for life-science research, with strong microbiology, biochemistry and bioinformatics communities on a compact campus. … Experience with molecular cloning, protein biochemistry, bacterial genetics or bioinformatics is advantageous. … Mention any experience with phage assays, plasmid interference, protein purification or genome analysis. … For a project in prokaryotic immunity, training may include advanced molecular techniques, bioinformatics for defence-system discovery, and collaboration with structural-biology or biochemistry groups.",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 52,
+   "matched": [
+    "bioinformatic",
+    "genome analysis"
+   ],
+   "check_advt": false,
+   "score": 52,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "e60c7d00e671",
    "title": "ADJUNCT in the group of research staff on a full-time basis in the Laboratory of Applied Biomedical Spectroscopy at the Faculty of Pharmacy of the Jagiellonian University Medical College",
    "url": "https://euraxess.ec.europa.eu/jobs/488152",
@@ -5015,7 +5043,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c0e3a9d07006",
@@ -5708,7 +5736,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c967b162d524",
@@ -6397,6 +6425,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "ff4df8ee35e9",
+   "title": "Postdoc (f/m/x) in Epigenetics",
+   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-28",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 65,
+   "matched": [
+    "multi-omics",
+    "single cell"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "25 Dec 2026 Job Information Organisation/Company Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt Research Field Medical sciences Researcher Profile Recognised Researcher (R2) Established Researcher (R3) Application Deadline 28 Feb 2027 - 16:14 (UTC) Country Germany Type of Contract To be defined Job Status Other Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job … 25 Dec 2026 Job Information Organisation/Company Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt Research Field Medical sciences Researcher Profile Recognised Researcher (R2) Established Researcher (R3) Application Deadline 28 Feb 2027 - 16:14 (UTC) Country Germany Type of Contract To be defined Job Status Other Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Area of research: … We use cutting-edge methods (multi-omics, single cell, live cell imaging, modelling, biochemist",
+   "details_checked": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "962c9d6d1618",
@@ -8176,7 +8232,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "df13b423acfe",
@@ -9112,7 +9168,7 @@
    "id": "3b3bc0beb5b5",
    "title": "Bioinformatics Engineer — MRD assay infrastructure",
    "url": "https://careers.questdiagnostics.com/job/baltimore/bioinformatics-engineer-hybrid/38852/97789613264",
-   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-26 Compensation US$95,000–125,000/year Save View source ↗",
+   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-27 Compensation US$95,000–125,000/year Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -10775,7 +10831,7 @@
    "details": "Postdoctoral researcher on the role of the intestine in cardiometabolic disease Login and apply Do you want to contribute to top quality medical research? The Department of Laboratory Medicine consists of 7 divisions and is active in many areas of Laboratory Medicine. The department is one of the largest departments of education at Karolinska Institutet, and is involved in advanced basic scientific, clinical and epidemiological research. The Depa … Results from multiple layers of information derived from bulk RNA and single cell sequencing together with proteomics and metabolomics will be integrated to discover and map novel signaling pathways. … Ideally, prior knowledge in bioinformatics (working with large data sets as e.g. … Flemingsberg Choose to work at KI – Ten reasons why Application An employment application must contain the following documents in English or Swedish:",
    "details_checked": true,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
    "new": false

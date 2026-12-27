@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T14:57+05:30",
+  "updated": "2026-12-27T23:45+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5297,
-   "open_matches": 495,
+   "total_indexed": 5308,
+   "open_matches": 497,
    "urgent": 124,
-   "new_this_run": 3,
+   "new_this_run": 2,
    "saved": 0,
    "permanent_india": 85,
    "postdoc_india": 23,
-   "postdoc_abroad": 242,
-   "permanent_abroad": 62,
-   "sources_ok": 161,
+   "postdoc_abroad": 243,
+   "permanent_abroad": 63,
+   "sources_ok": 162,
    "sources_total": 209
   }
  },
@@ -2733,6 +2733,31 @@
    "new": false
   },
   {
+   "id": "16a651e07e90",
+   "title": "Zoological Survey of India Kolkata SRF & Project Scientist-I | Marine Biology / Zoology, Coral Reef Project, Apply by 31 Dec",
+   "url": "https://www.biotecnika.org/2026/12/zsi-kolkata-jobs-srf-project-scientist-2026/",
+   "context": "Zoological Survey of India Kolkata: SRF & Project Scientist-I (Marine Biology / Zoology, Coral Reef Project) ZSI Kolkata jobs are open for Senior Research Fellow and Project Scientist-I positions in a coral reef conservation and restoration project at Zoological Survey of India (ZSI), Kolkata. Deadline: 31 December 2026. ZSI Kolkata Jobs: Job Details Organization: Zoological […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-27",
+   "deadline": "2026-12-31",
+   "details": "Table of Contents Toggle Zoological Survey of India Kolkata: SRF & Project Scientist-I (Marine Biology / Zoology, Coral Reef Project) ZSI Kolkata Jobs: Job Details Eligibility Criteria Key Responsibilities Salary How to Apply Zoological Survey of India Kolkata: SRF & Project Scientist-I (Marine Biology / Zoology, Coral Reef Project) ZSI Kolkata jobs are open for Senior Research Fellow and Project Scientist-I positions in a coral reef conservation",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "136d18002132",
    "title": "Competition for the position of assistant professor (job offer no. 4010) (Ref. No. 4010)",
    "url": "https://euraxess.ec.europa.eu/jobs/483864",
@@ -3328,7 +3353,7 @@
    "id": "40fd28475741",
    "title": "Modelling cell–environment interactions and responsible AI",
    "url": "https://www.academictransfer.com/en/jobs/366062/postdoc-modelling-cell-environment-interactions-and-educating-responsible-ai-in-biotechnology/",
-   "context": "Postdoc Closes in 5 days Modelling cell–environment interactions and responsible AI TU Delft Netherlands · Postdoctoral research 2027-01-01 (time not stated) Discipline: Computational biology & AI · Biotechnology & drug development Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-23 Compensation See notice Save View source ↗",
+   "context": "Postdoc Closes in 5 days Modelling cell–environment interactions and responsible AI TU Delft Netherlands · Postdoctoral research 2027-01-01 (time not stated) Discipline: Computational biology & AI · Biotechnology & drug development Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-27 Compensation See notice Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -3479,6 +3504,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "45526c6b699c",
+   "title": "PhD in Quantum Photonics at Louisiana State University, USA – Apply by 1 January 2027",
+   "url": "https://researchersjob.com/phd-quantum-photonics-louisiana-state-university-usa/",
+   "context": "PhD in quantum photonics with Dr Mehmet Ali Buyukdag at Louisiana State University, USA. Apply by 1 January 2027 for Fall 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-01",
+   "details": "Louisiana State University (LSU) is recruiting PhD students in quantum photonics for Fall 2027. Dr Mehmet Ali Buyukdag , Assistant Professor of Physics and Astronomy, announced on LinkedIn that he is hiring PhD students to work on quantum photonics, integrated photonics and quantum sensing in his research group. LSU’s official Physics and Astronomy graduate pages confirm that the first round of Fall admission decisions is made for applications re",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "dea6d2a33427",
@@ -4110,7 +4160,7 @@
    "id": "7678fe360230",
    "title": "Junior Research Fellow — bovine endometritis",
    "url": "https://gbu.edu.in/wp-content/uploads/2026/12/GSBTM-advertisement-GAP-16122026.pdf",
-   "context": "Junior Research Fellow Closes in 7 days Junior Research Fellow — bovine endometritis Gujarat Biotechnology University Gandhinagar, India · Comparative evaluation of candidate probiotics for bovine reproductive health 2027-01-03 (date only; time not stated) Eligibility highlights: Relevant MSc/MTech with ≥55%; age ≤35. National exam qualification preferred. PI: Dr. Vishal Suthar. Discipline: Microbiology · Reproduction & development Funding: employment Sponsorship: unknown Source checked 2026-12-25 Compensation ₹23,213/month fixed without a national exam; ₹36,000/month including HRA with qualif",
+   "context": "Junior Research Fellow Closes in 7 days Junior Research Fellow — bovine endometritis Gujarat Biotechnology University Gandhinagar, India · Comparative evaluation of candidate probiotics for bovine reproductive health 2027-01-03 (date only; time not stated) Eligibility highlights: Relevant MSc/MTech with ≥55%; age ≤35. National exam qualification preferred. PI: Dr. Vishal Suthar. Discipline: Microbiology · Reproduction & development Funding: employment Sponsorship: unknown Source checked 2026-12-27 Compensation ₹23,213/month fixed without a national exam; ₹36,000/month including HRA with qualif",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -4873,6 +4923,34 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "4e1dd47a7e5d",
+   "title": "AIIMS Patna VRDL Jobs | PG in Microbiology, Biotechnology, Virology, Project Scientist-I & Research Assistant, Apply by 4 Jan",
+   "url": "https://www.biotecnika.org/2026/12/aiims-patna-vrdl-jobs-2027/",
+   "context": "AIIMS Patna VRDL Jobs | Project Scientist-I, Research Assistant & Technical Support Positions AIIMS Patna VRDL jobs are open in the Department of Microbiology for contractual staff at its Regional Virus Research & Diagnostic Laboratory (VRDL) and Infectious Disease Research & Diagnostic Laboratory (IRDL). Positions include Project Research Scientist-I, Research Assistant, and Project Technical Support-III […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-27",
+   "deadline": "2027-01-04",
+   "details": "Table of Contents Toggle AIIMS Patna VRDL Jobs | Project Scientist-I, Research Assistant & Technical Support Positions AIIMS Patna VRDL Recruitment Details Positions Available Eligibility Criteria Selection Process How to Apply Important Contact Information AIIMS Patna VRDL Jobs | Project Scientist-I, Research Assistant & Technical Support Positions AIIMS Patna VRDL jobs are open in the Department of Microbiology for contractual staff at its Regi",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 38,
+   "matched": [
+    "biotechnology",
+    "microbiology"
+   ],
+   "check_advt": false,
+   "score": 38,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "ccdd22b5ef27",
@@ -6125,7 +6203,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1f57a72f97ba",
@@ -7498,12 +7576,12 @@
    "id": "c8f6ddf6edb2",
    "title": "JOB HIGHLIGHTS",
    "url": "https://employmentnews.gov.in/backend/members",
-   "context": "JOB HIGHLIGHTS Last date: 27 Dec 2026 | Posts: 119 | General Duty PA | Indian Coast Guard (Ministry of Defence) Last date: 07 Jan 2027 | Posts: 28 | Junior Engineer (Civil & Mechanical) | Andaman Lakshadweep Harbour Works, Ministry of Ports, Shipping & Waterways Last date: 26 Dec 2026 | Posts: 291 | Trainee Engineer | NHPC Limited See More",
+   "context": "JOB HIGHLIGHTS Last date: 27 Dec 2026 | Posts: 119 | General Duty PA | Indian Coast Guard (Ministry of Defence) Last date: 07 Jan 2027 | Posts: 28 | Junior Engineer (Civil & Mechanical) | Andaman Lakshadweep Harbour Works, Ministry of Ports, Shipping & Waterways See More",
    "source_id": "employmentnews",
    "source_name": "Employment News (Govt of India)",
    "published": null,
    "deadline": "2027-01-07",
-   "category": "junior",
+   "category": "other",
    "contract": false,
    "region": "india",
    "country": "India",
@@ -7512,7 +7590,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -8349,7 +8427,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4662a06346f4",
@@ -8376,7 +8454,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "52dc4c7142b8",
@@ -9774,7 +9852,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "24e843e2cfad",
@@ -10441,6 +10519,31 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "b6ae4a32341e",
+   "title": "Postdoctoral Researcher in Cardiovascular Imaging at Linkoping University, Sweden – Apply by 13 January 2027",
+   "url": "https://researchersjob.com/postdoctoral-cardiovascular-imaging-linkoping-university-sweden/",
+   "context": "Postdoctoral researcher in cardiovascular imaging and haemodynamic modelling at Linkoping University, Sweden. Apply by 13 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-13",
+   "details": "Linköping University in Sweden is recruiting a Postdoctoral Researcher in cardiovascular image analysis and haemodynamic modelling. The position, in Prof. Tino Ebbers’s research environment at the Center for Medical Image Science and Visualization (CMIV) and funded through a Swedish Research Council project, was shared on LinkedIn and is advertised on the university’s official pages at liu.se, with applications closing on 13 January 2027. Positio … Research Environment and Training CMIV brings together researchers from Linköping University, Region Östergötland and industry partners, with shared imaging facilities and a strong tradition of translating methods into clinical tools.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "78c98449930a",
@@ -12039,7 +12142,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7a8208a15ab4",
@@ -12569,6 +12672,34 @@
    "new": false
   },
   {
+   "id": "8f68915e69b3",
+   "title": "PhD in Prokaryotic Immunity at Wageningen University, Netherlands – Apply by 18 January 2027",
+   "url": "https://researchersjob.com/phd-prokaryotic-immunity-wageningen-university-netherlands/",
+   "context": "PhD in prokaryotic immunity with Dr Daan Swarts at Wageningen University, Netherlands. Salaried position; apply by 18 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-18",
+   "details": "Wageningen University & Research in the Netherlands is recruiting a PhD candidate in prokaryotic immunity. The position was shared on LinkedIn by members of the research community, naming Dr Daan Swarts , Associate Professor, as the supervisor. The official vacancy describes a salaried doctoral position studying how bacteria and archaea defend themselves against viruses and other mobile genetic elements, with a salary scale of €3,204 to €4,051 gr … Wageningen University is internationally recognised for life-science research, with strong microbiology, biochemistry and bioinformatics communities on a compact campus. … Experience with molecular cloning, protein biochemistry, bacterial genetics or bioinformatics is advantageous. … Mention any experience with phage assays, plasmid interference, protein purification or genome analysis. … For a project in prokaryotic immunity, training may include advanced molecular techniques, bioinformatics for defence-system discovery, and collaboration with structural-biology or biochemistry groups.",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 52,
+   "matched": [
+    "bioinformatic",
+    "genome analysis"
+   ],
+   "check_advt": false,
+   "score": 52,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "e60c7d00e671",
    "title": "ADJUNCT in the group of research staff on a full-time basis in the Laboratory of Applied Biomedical Spectroscopy at the Faculty of Pharmacy of the Jagiellonian University Medical College",
    "url": "https://euraxess.ec.europa.eu/jobs/488152",
@@ -12822,6 +12953,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "929aae96641a",
+   "title": "Doctoral Researcher in Coral Paleoclimatology at University of Bremen, Germany – Apply by 18 January 2027 2027",
+   "url": "https://researchersjob.com/doctoral-researcher-coral-paleoclimatology-university-of-bremen-germany/",
+   "context": "Doctoral researcher in coral paleoclimatology at University of Bremen/MARUM, Germany. Apply by 18 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-18",
+   "details": "The University of Bremen and MARUM – Center for Marine Environmental Sciences are recruiting a doctoral researcher in coral paleoclimatology within the Cluster of Excellence “The Ocean Floor – Earth’s Uncharted Interface”. The position was shared on LinkedIn and is listed on MARUM’s official doctoral-researcher pages (project EXC2-02), which describe the research topic, requirements and application process in detail. Position at a Glance Position … The work is expected to combine geochemical analysis of coral skeletons, age modelling and interpretation alongside oceanographic and climate data.",
+   "details_checked": true,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Germany",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "e34f9a7e1e62",
@@ -13479,6 +13635,31 @@
    "new": false
   },
   {
+   "id": "97a6c3ab7d67",
+   "title": "Public selection for the recruitment of full professor on external funds ai sensi dell’article 18, paragraph 1, della Legge 240/2010",
+   "url": "https://euraxess.ec.europa.eu/jobs/490448",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-22",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 35,
+   "matched": [],
+   "check_advt": false,
+   "score": 35,
+   "details": "25 Dec 2026 Job Information Organisation/Company Università degli Studi di Milano - Ufficio Concorsi Personale Docente e Ricercatore Research Field Medical sciences » Medicine Researcher Profile Recognised Researcher (R2) Leading Researcher (R4) First Stage Researcher (R1) Established Researcher (R3) Application Deadline 22 Jan 2027 - 12:00 (UTC) Country Italy Type of Contract Permanent Job Status Negotiable Is the job funded through the EU Resea",
+   "details_checked": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "76c3970adb39",
    "title": "EMBO Postdoctoral Fellowships (Winter Edition) – CaixaResearch Institute, Spain",
    "url": "https://researchersjob.com/embo-postdoctoral-fellowships-3/",
@@ -13793,7 +13974,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c0e3a9d07006",
@@ -13895,7 +14076,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "36fb94b43002",
@@ -13945,7 +14126,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "da59781faa9f",
@@ -14125,6 +14306,31 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "542ada2ebb42",
+   "title": "Postdoctoral Fellows in Plant Synthetic Biology at ANU, Australia – Apply by 28 January 2027",
+   "url": "https://researchersjob.com/postdoctoral-plant-synthetic-biology-anu-australia/",
+   "context": "Postdoctoral fellows in plant synthetic biology at ANU, Canberra, Australia. Apply by 28 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-28",
+   "details": "The Australian National University (ANU) in Canberra is recruiting Postdoctoral Fellows for a major project associated with the Plant SynBio Australia facility. The positions, including work in protein engineering and plant transformation alongside ANU and Adelaide node teams, were shared on LinkedIn, with enquiries directed to Associate Professor Simon Williams . ANU’s official jobs pages list the fellowships with a closing date of 28 January 20 … The positions, including work in protein engineering and plant transformation alongside ANU and Adelaide node teams, were shared on LinkedIn, with enquiries directed to Associate Professor Simon Williams .",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Australia",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "a6c03a5c7a18",
@@ -14864,7 +15070,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c967b162d524",
@@ -15472,6 +15678,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "7fd6a17badb5",
+   "title": "PhD in Meso-Scale Actuation Technologies at NTU Singapore – Apply by 31 January 2027",
+   "url": "https://researchersjob.com/phd-meso-scale-actuation-ntu-singapore/",
+   "context": "PhD in meso-scale actuation and biohybrid systems with Dr Ronald Heisser at NTU Singapore. Apply by 31 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-27",
+   "deadline": "2027-01-31",
+   "details": "Nanyang Technological University (NTU) Singapore is recruiting PhD students for the newly established Consolidated Systems Research Group (CSRG) in the School of Electrical and Electronic Engineering. Dr Ronald Heisser , incoming Assistant Professor at NTU, announced on LinkedIn that his group is actively recruiting PhD and postdoctoral researchers to develop meso-scale actuation technologies from living and non-living components. NTU’s official ",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Singapore",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "9d388ce7d1c4",
@@ -16784,7 +17015,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "6c39bafc741b",
@@ -17401,6 +17632,34 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "ff4df8ee35e9",
+   "title": "Postdoc (f/m/x) in Epigenetics",
+   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-02-28",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 65,
+   "matched": [
+    "multi-omics",
+    "single cell"
+   ],
+   "check_advt": false,
+   "score": 65,
+   "details": "25 Dec 2026 Job Information Organisation/Company Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt Research Field Medical sciences Researcher Profile Recognised Researcher (R2) Established Researcher (R3) Application Deadline 28 Feb 2027 - 16:14 (UTC) Country Germany Type of Contract To be defined Job Status Other Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job … 25 Dec 2026 Job Information Organisation/Company Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt Research Field Medical sciences Researcher Profile Recognised Researcher (R2) Established Researcher (R3) Application Deadline 28 Feb 2027 - 16:14 (UTC) Country Germany Type of Contract To be defined Job Status Other Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Area of research: … We use cutting-edge methods (multi-omics, single cell, live cell imaging, modelling, biochemist",
+   "details_checked": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "5cf7032d5346",
@@ -22410,7 +22669,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "df13b423acfe",
@@ -23346,7 +23605,7 @@
    "id": "3b3bc0beb5b5",
    "title": "Bioinformatics Engineer — MRD assay infrastructure",
    "url": "https://careers.questdiagnostics.com/job/baltimore/bioinformatics-engineer-hybrid/38852/97789613264",
-   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-26 Compensation US$95,000–125,000/year Save View source ↗",
+   "context": "Industry / molecular diagnostics Deadline not listed Bioinformatics Engineer — MRD assay infrastructure Quest Diagnostics / Haystack Oncology Baltimore, Maryland, USA · Cloud bioinformatics for tumor-informed minimal residual disease testing Deadline not provided; check current vacancy Eligibility highlights: Bachelor's required; relevant software engineering and bioinformatics experience. Discipline: Computational biology & AI · Molecular diagnostics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-27 Compensation US$95,000–125,000/year Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -25009,7 +25268,7 @@
    "details": "Postdoctoral researcher on the role of the intestine in cardiometabolic disease Login and apply Do you want to contribute to top quality medical research? The Department of Laboratory Medicine consists of 7 divisions and is active in many areas of Laboratory Medicine. The department is one of the largest departments of education at Karolinska Institutet, and is involved in advanced basic scientific, clinical and epidemiological research. The Depa … Results from multiple layers of information derived from bulk RNA and single cell sequencing together with proteomics and metabolomics will be integrated to discover and map novel signaling pathways. … Ideally, prior knowledge in bioinformatics (working with large data sets as e.g. … Flemingsberg Choose to work at KI – Ten reasons why Application An employment application must contain the following documents in English or Swedish:",
    "details_checked": true,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": true,
    "new": false
@@ -28434,7 +28693,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "1bb66bb62518",
@@ -31134,6 +31393,33 @@
    "new": false
   },
   {
+   "id": "ed4b0fdee766",
+   "title": "Senior Regulatory Affairs Consultant — Ad Promo Strategist (R0000043679)",
+   "url": "https://jobs.parexel.com/en/job/ontario/senior-regulatory-affairs-consultant-ad-promo-strategist-manager-ad-promo-health-canada-expertise/877/102900376480",
+   "context": "Industry Deadline not listed Senior Regulatory Affairs Consultant — Ad Promo Strategist (R0000043679) Parexel Ontario, Canada · Canadian pharmaceutical advertising and promotional review Deadline not provided; check current vacancy Eligibility highlights: Science/health-science degree or related field; five years of pharma/biotech regulatory affairs, including two in promotional review. Health Canada and PAAB knowledge. Canada/ Ontario remote listing; broader eligibility and sponsorship not stated. Discipline: Remote · Regulatory & quality Funding: employment Sponsorship: unknown Source checke",
+   "source_id": "biochondrion",
+   "source_name": "Biochondrion Opportunity Explorer",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "Canada",
+   "kw_score": 25,
+   "matched": [
+    "biostatistic"
+   ],
+   "check_advt": false,
+   "score": 25,
+   "details": "I contribute to clinical research with expertise and empathy. And I do it View remote jobs View all jobs Senior Regulatory Affairs Consultant - Ad Promo Strategist (Manager, Ad Promo - Health Canada expertise)) Primary Location: Canada, Ontario, Remote Job ID R0000043679 Category Regulatory / Consulting Date Posted 11/05/2026 Apply Now Save Job Overview As part of Parexel Consulting, you will play a vital role in helping biopharmaceutical and med … Learn More Clinical Data Operations at Parexel Explore career paths through the eyes of our Data Managers, Biostatisticians, and Statistical Programmers. … Director, Health Economics Jitender describes his role as a Director, Health Economics, supporting our clients with strategic recommendations and delivering the value story of new treatments. … Biostatistician II FSP Bob shares about his roles as a Biostatistician II within Parexel FSP, his direct involvement with the client's team and goals, and what is needed to be successful in his role. … Learn More Pediatrics Our dedicated team of pediatric experts brings a patient- and family-cent",
+   "details_checked": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "55f21383f842",
    "title": "From plant biochemistry to sustainable agriculture: the impact of a SMART fellowship SMART mobility fellow from Nigeria, Esan Adewale’s stay in Tunisia resulted in a recent publication in the Springer Nature Discover Plants Journal.",
    "url": "https://www.icgeb.org/from-plant-biochemistry-to-sustainable-agriculture-the-impact-of-a-smart-fellowship/",
@@ -31357,7 +31643,7 @@
    "id": "6b7d1c74da1d",
    "title": "Scientific Associate • Biology (REQ-10095089)",
    "url": "https://www.novartis.com/us-en/careers/career-search/job/details/req-10095089-scientific-associate-biology",
-   "context": "Industry Deadline not listed Scientific Associate • Biology (REQ-10095089) Novartis Cambridge, Massachusetts, USA · Cancer research and molecular biology Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor's or master's, 2–5 years' experience as described; onsite and no relocation offered. Discipline: Cancer biology · Genomics & transcriptomics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-26 Compensation US$66,800–124,000/year Save View source ↗",
+   "context": "Industry Deadline not listed Scientific Associate • Biology (REQ-10095089) Novartis Cambridge, Massachusetts, USA · Cancer research and molecular biology Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor's or master's, 2–5 years' experience as described; onsite and no relocation offered. Discipline: Cancer biology · Genomics & transcriptomics Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-27 Compensation US$66,800–124,000/year Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -33165,7 +33451,7 @@
    "id": "177c232fd6f2",
    "title": "Senior Biostatistician",
    "url": "https://job-boards.greenhouse.io/freenome/jobs/8842728002",
-   "context": "Industry Deadline not listed Senior Biostatistician Freenome United States · Clinical study design, diagnostics and regulatory submissions Deadline not provided; check current vacancy Eligibility highlights: Relevant master’s or higher; 6+ years with MSc or 3+ years with PhD, or equivalent; R required, Python preferred. Employer labels role Remote; US work-authorization questions; no worldwide eligibility or sponsorship promise stated. Discipline: Remote · Clinical research · Regulatory & quality Funding: employment Sponsorship: unknown Source checked 2026-12-26 Compensation US$140,250–200,025",
+   "context": "Industry Deadline not listed Senior Biostatistician Freenome United States · Clinical study design, diagnostics and regulatory submissions Deadline not provided; check current vacancy Eligibility highlights: Relevant master’s or higher; 6+ years with MSc or 3+ years with PhD, or equivalent; R required, Python preferred. Employer labels role Remote; US work-authorization questions; no worldwide eligibility or sponsorship promise stated. Discipline: Remote · Clinical research · Regulatory & quality Funding: employment Sponsorship: unknown Source checked 2026-12-27 Compensation US$140,250–200,025",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -48095,7 +48381,7 @@
    "score": 10,
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false,
@@ -48120,7 +48406,7 @@
    "score": 10,
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false,
@@ -48145,7 +48431,7 @@
    "score": 10,
    "details_checked": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false,
@@ -49158,9 +49444,9 @@
   },
   {
    "id": "e6dc9f4698cf",
-   "title": "/ Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 26 December 2026 Source times and",
+   "title": "/ Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 27 December 2026 Source times and",
    "url": "https://biochondrion.com/",
-   "context": "Home / Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 26 December 2026 Source times and deadline types",
+   "context": "Home / Careers OPPORTUNITY PULSE Opportunity Explorer Discover life-science jobs, international PhD programmes, postdoctoral positions and research funding in one searchable tracker. Listing snapshot 27 December 2026 Source times and deadline types",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -49500,7 +49786,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ecaf0c3589b4",
@@ -55498,7 +55784,7 @@
    "id": "530edce166c6",
    "title": "Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
    "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
-   "context": "13. Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
+   "context": "14. Recruitment to the post of Deputy Registrar against Advertisement No. 411002/8/2026-NFR",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -65637,7 +65923,7 @@
    "id": "f21cbb59a4ef",
    "title": "Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "url": "https://www.iitism.ac.in/storage/notice-documents/notice_6aec71ed3210f1793880557.pdf",
-   "context": "11. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
+   "context": "12. Recruitment to the post of Technical Officer (PL-10) against Advertisement No. 411002/7/2026-NFR dated 05.11.2026",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -79763,7 +80049,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -79786,7 +80072,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -79809,7 +80095,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -81145,7 +81431,7 @@
    "id": "ce08e54e88a7",
    "title": "Notice regarding Shortlisting of candidate for Presentation & Interview to the post Assistant Executive Engineer (PL-10) [UR-01] for promotion through LDCE-2027",
    "url": "https://drive.google.com/file/d/1-08WWzzXoDHdahsiXTAsOZ0rXhbQvEBu/view?usp=sharing",
-   "context": "2. Notice regarding Shortlisting of candidate for Presentation & Interview to the post Assistant Executive Engineer (PL-10) [UR-01] for promotion through LDCE-2027",
+   "context": "3. Notice regarding Shortlisting of candidate for Presentation & Interview to the post Assistant Executive Engineer (PL-10) [UR-01] for promotion through LDCE-2027",
    "source_id": "iit-ism",
    "source_name": "IIT (ISM) Dhanbad",
    "published": null,
@@ -83194,7 +83480,7 @@
    "id": "4431ec593ec9",
    "title": "View source ↗",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
-   "context": "Research award Rolling · check source Career Development Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Mid-career researchers; eligible not-for-profit host in UK or specified countries in Africa, South Asia and South-East Asia. Full scheme rules apply. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-26 Compensation Research expenses and eligible salary support; see scheme Save Vie",
+   "context": "Research award Rolling · check source Career Development Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Mid-career researchers; eligible not-for-profit host in UK or specified countries in Africa, South Asia and South-East Asia. Full scheme rules apply. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-27 Compensation Research expenses and eligible salary support; see scheme Save Vie",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -83217,7 +83503,7 @@
    "id": "72142e7faacb",
    "title": "View source ↗",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
-   "context": "Research award Rolling · check source Discovery Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Established investigators or teams led by one; location and host rules apply. Check complete eligibility conditions. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-26 Compensation Research expenses and eligible salary support; see scheme Save View source ↗",
+   "context": "Research award Rolling · check source Discovery Awards Wellcome UK and eligible low-/middle-income host countries · Health-related discovery research Rolling applications; check source for review dates Eligibility highlights: Established investigators or teams led by one; location and host rules apply. Check complete eligibility conditions. Discipline: Biomedical research · Interdisciplinary life science Funding: research grant Sponsorship: unknown Source checked 2026-12-27 Compensation Research expenses and eligible salary support; see scheme Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -83401,7 +83687,7 @@
    "id": "b5af23874162",
    "title": "Junior Research Fellow / Project Associate — sorghum yield under environmental stress",
    "url": "https://www.jnu.ac.in/career",
-   "context": "",
+   "context": "Senior Research Fellow Closes in 5 days Senior Research Fellow — plant root development and abiotic stress Jawaharlal Nehru University New Delhi, India · Plant molecular and developmental biology 2027-01-01; time not stated Eligibility highlights: Relevant master’s in life sciences, biotechnology or botany and at least two years of relevant post-MSc research. Prof. Ananda K. Sarkar, School of Life Sciences. Email one file up to 1 MB with biodata, certificates and publication front pages. Discipline: Plant & agricultural science Funding: employment Sponsorship: unknown Source checked 2026-12-27",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -84316,7 +84602,7 @@
    "id": "f9a448dcf72e",
    "title": "Principal Medical Writer (R0000047834)",
    "url": "https://jobs.parexel.com/en/job/ontario/principal-medical-writer/877/103173085248",
-   "context": "Industry Deadline not listed Principal Medical Writer (R0000047834) Parexel Ontario, Canada · Clinical and regulatory writing for drug development Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor’s or equivalent; extensive clinical and regulatory documentation and project leadership experience. Fully remote, Canada-based. Discipline: Remote · Regulatory & quality · Clinical research Funding: employment Sponsorship: unknown Source checked 2026-12-26 Compensation Not stated Save View source ↗",
+   "context": "Industry Deadline not listed Principal Medical Writer (R0000047834) Parexel Ontario, Canada · Clinical and regulatory writing for drug development Deadline not provided; check current vacancy Eligibility highlights: Relevant bachelor’s or equivalent; extensive clinical and regulatory documentation and project leadership experience. Fully remote, Canada-based. Discipline: Remote · Regulatory & quality · Clinical research Funding: employment Sponsorship: unknown Source checked 2026-12-27 Compensation Not stated Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -84376,7 +84662,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -84399,7 +84685,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -84470,7 +84756,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
    "new": false
@@ -84519,7 +84805,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "068b31b9b360",
@@ -84542,7 +84828,7 @@
    "last_seen": "2026-12-27",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "501b7a68cf7e",
