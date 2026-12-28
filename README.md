@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-28 15:53
+## Live stats · updated 2026-12-29 04:31
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **496** |
-| 🏛️ Permanent posts — India | **85** |
-| 🔬 Postdocs / fellowships — India | **23** |
+| 🎯 Open matches | **500** |
+| 🏛️ Permanent posts — India | **82** |
+| 🔬 Postdocs / fellowships — India | **24** |
 | ✈️ Postdocs / fellowships — abroad | **242** |
-| 🌍 Permanent / faculty — abroad | **64** |
-| ⏰ Closing within 14 days | **126** |
-| 🆕 New this run | **2** |
-| 📡 Sources working | **160 / 209** |
+| 🌍 Permanent / faculty — abroad | **66** |
+| ⏰ Closing within 14 days | **137** |
+| 🆕 New this run | **11** |
+| 📡 Sources working | **162 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **2d** | [Postdoctoral Position in Pulmonary - Belperio Lab 2026-2027 University of California, Los ](https://www.openpostdoc.org/position/c6e9be34-d19d-4d89-bcb6-f34961f8bd26) | postdoc | United States | 2026-12-30 |
-| 🔴 **2d** | [Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Pla](https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74) | project | United States | 2026-12-30 |
-| 🔴 **2d** | [Junior Research Fellow/Project Associate](https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua) | junior | India | 2026-12-30 |
-| 🔴 **2d** | [Junior Research Fellow / Project Associate at University of Hyderabad / Bioinformatics, Bi](https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/) | junior | India | 2026-12-30 |
-| 🔴 **2d** | [Adv. 27/2026 :Project Research Scientist-II (Non-Medical)](https://rgcb.res.in/adv-2026-27) | project | India | 2026-12-30 |
-| 🔴 **2d** | [01 Dec 2026 Adv. 27/2026:Project Research Scientist-II (Non-Medical) Applications are invi](https://www.rgcb.res.in/adv-2026-27) | project | India | 2026-12-30 |
-| 🔴 **2d** | [Junior doctoral researcher_WiSe - Investigador Junior](https://euraxess.ec.europa.eu/jobs/487686) | postdoc | Europe | 2026-12-30 |
-| 🔴 **2d** | [IISER Thiruvananthapuram Postdoc & JRF in Plant Genome Editing / PhD Biochemistry or PG Bi](https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/) | postdoc | India | 2026-12-30 |
-| 🔴 **3d** | [Research Fellow (CBDS/SXY) National University of Singapore · Singapore ·](https://www.openpostdoc.org/position/f6255658-0049-453c-b735-624e72b0b89b) | postdoc | Singapore | 2026-12-31 |
-| 🔴 **3d** | [Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure](https://www.timeshighereducation.com/unijobs/listing/418180/senior-researcher-staff-scientist-in-federated-genomic-data-infrastructure/?LinkSource=PremiumListing) | permanent | Czech Republic | 2026-12-31 |
-| 🔴 **3d** | [NIBMG Kalyani Hiring Project Research Scientist / Single-Cell Cancer & Dengue Projects](https://www.biotecnika.org/2026/12/nibmg-kalyani-project-research-scientist-ii-job-2026/) | project | India | 2026-12-31 |
-| 🔴 **3d** | [Postdoctoral Associate Cornell University, School of Integrative Plant Science - Section o](https://www.openpostdoc.org/position/86c2a614-8c4d-4584-885b-c3e326097bdf) | postdoc | United States | 2026-12-31 |
-| 🔴 **3d** | [Postdoctoral Associate Broad Institute of MIT and Harvard, GaMBiT Initiative · United Stat](https://www.openpostdoc.org/position/a5acb1be-d77f-4a68-a0f5-3a7d1a4b2206) | postdoc | United States | 2026-12-31 |
-| 🔴 **3d** | [Institute of Advanced Virology Kerala Project Research Scientist-I / PhD Virology / Biotec](https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/) | project | India | 2026-12-31 |
-| 🔴 **3d** | [BRIC-CDFD Hyderabad Recruitment 2026 / Earn Rs 1.6 Lakh Per Month](https://www.biotecnika.org/2026/10/cdfd-recruitment-2026-scientist-iv-iii-hyderabad/) | permanent | India | 2026-12-31 |
+| 🔴 **1d** | [Postdoctoral Position in Pulmonary - Belperio Lab 2026-2027 University of California, Los ](https://www.openpostdoc.org/position/c6e9be34-d19d-4d89-bcb6-f34961f8bd26) | postdoc | United States | 2026-12-30 |
+| 🔴 **1d** | [Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Pla](https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74) | project | United States | 2026-12-30 |
+| 🔴 **1d** | [Junior Research Fellow/Project Associate](https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua) | junior | India | 2026-12-30 |
+| 🔴 **1d** | [Junior Research Fellow / Project Associate at University of Hyderabad / Bioinformatics, Bi](https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/) | junior | India | 2026-12-30 |
+| 🔴 **1d** | [Adv. 27/2026 :Project Research Scientist-II (Non-Medical)](https://rgcb.res.in/adv-2026-27) | project | India | 2026-12-30 |
+| 🔴 **1d** | [01 Dec 2026 Adv. 27/2026:Project Research Scientist-II (Non-Medical) Applications are invi](https://www.rgcb.res.in/adv-2026-27) | project | India | 2026-12-30 |
+| 🔴 **1d** | [Junior doctoral researcher_WiSe - Investigador Junior](https://euraxess.ec.europa.eu/jobs/487686) | postdoc | Europe | 2026-12-30 |
+| 🔴 **1d** | [IISER Thiruvananthapuram Postdoc & JRF in Plant Genome Editing / PhD Biochemistry or PG Bi](https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/) | postdoc | India | 2026-12-30 |
+| 🔴 **2d** | [Research Fellow (CBDS/SXY) National University of Singapore · Singapore ·](https://www.openpostdoc.org/position/f6255658-0049-453c-b735-624e72b0b89b) | postdoc | Singapore | 2026-12-31 |
+| 🔴 **2d** | [Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure](https://www.timeshighereducation.com/unijobs/listing/418180/senior-researcher-staff-scientist-in-federated-genomic-data-infrastructure/?LinkSource=PremiumListing) | permanent | Czech Republic | 2026-12-31 |
+| 🔴 **2d** | [NIBMG Kalyani Hiring Project Research Scientist / Single-Cell Cancer & Dengue Projects](https://www.biotecnika.org/2026/12/nibmg-kalyani-project-research-scientist-ii-job-2026/) | project | India | 2026-12-31 |
+| 🔴 **2d** | [Postdoctoral Associate Cornell University, School of Integrative Plant Science - Section o](https://www.openpostdoc.org/position/86c2a614-8c4d-4584-885b-c3e326097bdf) | postdoc | United States | 2026-12-31 |
+| 🔴 **2d** | [Postdoctoral Associate Broad Institute of MIT and Harvard, GaMBiT Initiative · United Stat](https://www.openpostdoc.org/position/a5acb1be-d77f-4a68-a0f5-3a7d1a4b2206) | postdoc | United States | 2026-12-31 |
+| 🔴 **2d** | [Institute of Advanced Virology Kerala Project Research Scientist-I / PhD Virology / Biotec](https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/) | project | India | 2026-12-31 |
+| 🔴 **2d** | [BRIC-CDFD Hyderabad Recruitment 2026 / Earn Rs 1.6 Lakh Per Month](https://www.biotecnika.org/2026/10/cdfd-recruitment-2026-scientist-iv-iii-hyderabad/) | permanent | India | 2026-12-31 |
 <!-- STATS:END -->
 
 ---
