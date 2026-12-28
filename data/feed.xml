@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-27T18:15:14Z</updated>
+  <updated>2026-12-28T10:23:22Z</updated>
+  <entry>
+    <title>Project Research Scientist-II Position at NBRC Manesar, India, Apply by 10 January 2027</title>
+    <link href="https://researchersjob.com/nbrc-project-research-scientist-ii-2027/"/>
+    <id>urn:jobwatch:f22ee5db32f0</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>[project] Researchersjob.com · India · Deadline 2027-01-10 · score 67</summary>
+  </entry>
+  <entry>
+    <title>Associate Professor (Infectious Diseases Modelling)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490483"/>
+    <id>urn:jobwatch:3a39c550cb42</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-23 · score 55</summary>
+  </entry>
   <entry>
     <title>PhD in Prokaryotic Immunity at Wageningen University, Netherlands – Apply by 18 January 2027</title>
     <link href="https://researchersjob.com/phd-prokaryotic-immunity-wageningen-university-netherlands/"/>
@@ -106,7 +120,7 @@
     <link href="https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/"/>
     <id>urn:jobwatch:a2fe00a17b5a</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>[postdoc] Biochondrion Opportunity Explorer · United Kingdom · Deadline 2027-01-04 · score 69</summary>
+    <summary>[postdoc] Biochondrion Opportunity Explorer · United Kingdom · Deadline 2027-01-04 · score 77</summary>
   </entry>
   <entry>
     <title>RCB Faridabad Research Associate-I Job | PhD Biotechnology / Life Sciences / Bioinformatics, Microalgae in Space Project, by 5 Jan</title>
@@ -366,13 +380,6 @@
     <id>urn:jobwatch:f0920ef4c0e1</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 50</summary>
-  </entry>
-  <entry>
-    <title>Project Research Scientist-II (Non-Medical) in Radiogenomics and AI at IIT Hyderabad</title>
-    <link href="https://researchersjob.com/project-research-scientist-ii-iit-hyderabad/"/>
-    <id>urn:jobwatch:4bf3c491493d</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>[project] Researchersjob.com · India · Deadline 2026-12-27 · score 44</summary>
   </entry>
   <entry>
     <title>Research Associate-I in Bioinformatics and EV Therapeutics at BRIC-ILS Bhubaneswar</title>
@@ -1045,12 +1052,5 @@
     <id>urn:jobwatch:3c0f3cb330a9</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-31 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Computational Postdoctoral Position (m/f/d)</title>
-    <link href="https://www.mpg.de/27150435/computational-postdoctoral-position-858"/>
-    <id>urn:jobwatch:5e08c5926932</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary>[postdoc] Max Planck Society job board · Germany · Deadline: see advert · score 63</summary>
   </entry>
 </feed>
