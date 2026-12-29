@@ -2,7 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-29T10:01:35Z</updated>
+  <updated>2026-12-29T20:29:30Z</updated>
+  <entry>
+    <title>Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)</title>
+    <link href="https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf"/>
+    <id>urn:jobwatch:fdae09e47508</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline 2026-12-31 · score 93</summary>
+  </entry>
+  <entry>
+    <title>Research Fellowship_AGROECOPONICS_BI_1</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490654"/>
+    <id>urn:jobwatch:a1d4f5ea3937</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-18 · score 43</summary>
+  </entry>
+  <entry>
+    <title>Staff Scientist — Bioinformatics / Real-World Data (6128396004)</title>
+    <link href="https://job-boards.greenhouse.io/natera/jobs/6128396004"/>
+    <id>urn:jobwatch:8e11a05beda0</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[permanent] Biochondrion Opportunity Explorer · United States · Deadline: see advert · score 97</summary>
+  </entry>
+  <entry>
+    <title>Senior Scientist — Functional Reprogramming (R00146327)</title>
+    <link href="https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556"/>
+    <id>urn:jobwatch:1fbe26f95008</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[permanent] Biochondrion Opportunity Explorer · United Kingdom · Deadline: see advert · score 59</summary>
+  </entry>
+  <entry>
+    <title>Project Associate-I — ARID1A / chromatin in cancer (Adv 322)</title>
+    <link href="https://www.nibmg.ac.in/uploads/9189ac3eb96dc7836955528b2a6c8e59.pdf"/>
+    <id>urn:jobwatch:eef6626e7274</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 48</summary>
+  </entry>
   <entry>
     <title>Project Research Scientist-I at Regional Centre for Biotechnology (RCB), Faridabad, India</title>
     <link href="https://researchersjob.com/project-research-scientist-i-at-regional-centre-for-biotechnology-rcb-faridabad-india/"/>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:01902db389bc</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-08 · score 50</summary>
-  </entry>
-  <entry>
-    <title>100+ Faculty Opening 2026 at National Institute of Technology Andhra Pradesh | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/12/nit-andhra-faculty-jobs-2026/"/>
-    <id>urn:jobwatch:83fbbb1e9508</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline 2027-01-10 · score 48</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Genomic Data Science and Genetic Epidemiology 3571126AF</title>
-    <link href="https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af"/>
-    <id>urn:jobwatch:5b0f4fd776d1</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-12 · score 100</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow in Genomic Data Science and Genetic Epidemiology</title>
-    <link href="https://www.timeshighereducation.com/unijobs/listing/418696/research-fellow-in-genomic-data-science-and-genetic-epidemiology/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:4eff3c81b124</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] Times Higher Education Jobs · United Kingdom · Deadline 2027-01-12 · score 100</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts Swedish University of Agricultural Sciences (SLU) · Sweden ·</title>
-    <link href="https://www.openpostdoc.org/position/865dc416-376d-443e-b32f-58967b8de8f3"/>
-    <id>urn:jobwatch:50dce250943d</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · Sweden · Deadline 2027-01-20 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Tenured Full Professor in Medical Microbiology</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487894"/>
-    <id>urn:jobwatch:9d834f8d6678</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-07 · score 49</summary>
   </entry>
 </feed>

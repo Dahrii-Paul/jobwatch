@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T15:31+05:30",
+  "updated": "2026-12-30T01:59+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5380,
-   "open_matches": 503,
-   "urgent": 138,
-   "new_this_run": 3,
+   "total_indexed": 5386,
+   "open_matches": 508,
+   "urgent": 143,
+   "new_this_run": 5,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 24,
-   "postdoc_abroad": 244,
-   "permanent_abroad": 67,
-   "sources_ok": 159,
+   "postdoc_abroad": 245,
+   "permanent_abroad": 69,
+   "sources_ok": 163,
    "sources_total": 209
   }
  },
@@ -31,7 +31,7 @@
    "url": "https://fellowships.gov.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -41,7 +41,7 @@
    "url": "https://anrf.gov.in/",
    "deadline": null,
    "status": "closed",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "last_deadline": "2026-12-02",
    "ok": true
   },
@@ -52,7 +52,7 @@
    "url": "https://www.iisc.ac.in/careers/",
    "deadline": null,
    "status": "closed",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "last_deadline": "2024-02-08",
    "ok": true
   },
@@ -63,7 +63,7 @@
    "url": "https://apply.iiserkol.ac.in/career.html",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -73,7 +73,7 @@
    "url": "https://serbonline.in/ANRF/npdf",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -83,9 +83,8 @@
    "url": "https://anrfonline.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
-   "ok": false,
-   "error": "ConnectionError"
+   "checked": "2026-12-30",
+   "ok": true
   },
   {
    "id": "inspire-fac",
@@ -94,7 +93,7 @@
    "url": "https://online-inspire.gov.in/",
    "deadline": null,
    "status": "closed",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "last_deadline": "2026-12-14",
    "ok": true
   },
@@ -105,9 +104,8 @@
    "url": "https://rcb.res.in/DBTRA/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
-   "ok": false,
-   "error": "ConnectionError"
+   "checked": "2026-12-30",
+   "ok": true
   },
   {
    "id": "india-alliance",
@@ -116,7 +114,7 @@
    "url": "https://www.indiaalliance.org/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -126,7 +124,7 @@
    "url": "https://csirhrdg.res.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -136,7 +134,7 @@
    "url": "https://www.icmr.gov.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -146,7 +144,7 @@
    "url": "https://www.ugc.gov.in/",
    "deadline": null,
    "status": "closed",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "last_deadline": "2023-03-21",
    "ok": true
   },
@@ -157,7 +155,7 @@
    "url": "https://www.icts.res.in/opportunities",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -167,7 +165,7 @@
    "url": "https://fellowships.gov.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -177,7 +175,7 @@
    "url": "https://dbtindia.gov.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": false,
    "error": "ConnectionError"
   },
@@ -188,7 +186,7 @@
    "url": "https://www.ugc.gov.in/",
    "deadline": null,
    "status": "closed",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "last_deadline": "2023-03-21",
    "ok": true
   },
@@ -199,7 +197,7 @@
    "url": "https://dae.gov.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -209,7 +207,7 @@
    "url": "https://www.iist.ac.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -219,7 +217,7 @@
    "url": "https://www.prl.res.in/",
    "deadline": "2027-01-31",
    "status": "open",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -230,7 +228,7 @@
    "url": "https://www.hfsp.org/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -241,7 +239,7 @@
    "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
    "deadline": "2027-01-14",
    "status": "open",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -252,7 +250,7 @@
    "url": "https://ibro.org/",
    "deadline": "2027-04-15",
    "status": "open",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -263,7 +261,7 @@
    "url": "https://www.daad.de/en/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": false,
    "error": "HTTP 403"
   },
@@ -275,7 +273,7 @@
    "url": "https://www.kaust.edu.sa/en/about/careers",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -286,7 +284,7 @@
    "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -297,7 +295,7 @@
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -308,7 +306,7 @@
    "url": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
    "deadline": "2027-03-10",
    "status": "open",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -319,7 +317,7 @@
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -330,7 +328,7 @@
    "url": "https://www.jsps.go.jp/english/e-fellow/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -341,7 +339,7 @@
    "url": "https://www.scilifelab.se/research/pulse/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -352,7 +350,7 @@
    "url": "https://www.embl.org/about/info/eipod/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": false,
    "error": "HTTP 404"
   },
@@ -364,7 +362,7 @@
    "url": "https://royalsociety.org/grants/newton-international/",
    "deadline": "2027-03-10",
    "status": "open",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -375,7 +373,7 @@
    "url": "https://www.sbfi.admin.ch/scholarships_eng",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   },
   {
@@ -386,7 +384,7 @@
    "url": "https://www.usief.org.in/",
    "deadline": null,
    "status": "check",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "ok": true
   }
  ]
