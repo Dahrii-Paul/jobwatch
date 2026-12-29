@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-28T23:01:30Z</updated>
+  <updated>2026-12-29T10:01:35Z</updated>
   <entry>
     <title>Project Research Scientist-I at Regional Centre for Biotechnology (RCB), Faridabad, India</title>
     <link href="https://researchersjob.com/project-research-scientist-i-at-regional-centre-for-biotechnology-rcb-faridabad-india/"/>
@@ -32,11 +32,32 @@
     <summary>[permanent] AcademicTransfer (Netherlands) · Netherlands · Deadline 2027-01-09 · score 50</summary>
   </entry>
   <entry>
+    <title>Data scientist | Novel data &amp; AI tools to accelerate the clinical development of novel therapies for rare diseases</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490571"/>
+    <id>urn:jobwatch:2f94b45812f5</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-09 · score 50</summary>
+  </entry>
+  <entry>
     <title>Postdoctoral Researcher in Chemical Biology and Protein Engineering at CEITEC Masaryk University, Czechia</title>
     <link href="https://researchersjob.com/postdoc-protein-engineering-ceitec-czechia/"/>
     <id>urn:jobwatch:1a293cdace8f</id>
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · abroad · Deadline 2027-01-10 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher (f/m/d) on CNS T cell biology 1600/2026/12</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490574"/>
+    <id>urn:jobwatch:4bdda0e6d7fa</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-25 · score 88</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Researcher in CNS Regeneration at Karolinska Institutet, Sweden</title>
+    <link href="https://researchersjob.com/postdoctoral-researcher-in-cns-regeneration-at-karolinska-institutet-sweden/"/>
+    <id>urn:jobwatch:42b937f17be0</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Sweden · Deadline 2027-01-31 · score 59</summary>
   </entry>
   <entry>
     <title>Interview for ‘Research Associate-I ’ Position(Advt. No. 53/Project/2026/HR)</title>
@@ -1031,26 +1052,5 @@
     <id>urn:jobwatch:9d834f8d6678</id>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-07 · score 49</summary>
-  </entry>
-  <entry>
-    <title>Bioinformatics Job at Takeda Bengaluru | Apply Online Here</title>
-    <link href="https://www.biotecnika.org/2026/12/takeda-data-scientist-job-bengaluru/"/>
-    <id>urn:jobwatch:311cd6145012</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 74</summary>
-  </entry>
-  <entry>
-    <title>Research engineer within antibody technology and cellular therapies (PA2026/3701)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:1001750/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:73d2fe313e33</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[project] Lund University · Sweden · Deadline: see advert · score 55</summary>
-  </entry>
-  <entry>
-    <title>Research Fellow - Cancer and Genomics University of Birmingham · United Kingdom ·</title>
-    <link href="https://www.openpostdoc.org/position/2dccf216-ff19-40ec-9c18-fa729dd4dec8"/>
-    <id>urn:jobwatch:3b9d823751eb</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-04 · score 65</summary>
   </entry>
 </feed>

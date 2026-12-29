@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T04:31+05:30",
+  "updated": "2026-12-29T15:31+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5362,
-   "open_matches": 500,
-   "urgent": 137,
-   "new_this_run": 11,
+   "total_indexed": 5380,
+   "open_matches": 503,
+   "urgent": 138,
+   "new_this_run": 3,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 24,
-   "postdoc_abroad": 242,
-   "permanent_abroad": 66,
-   "sources_ok": 162,
+   "postdoc_abroad": 244,
+   "permanent_abroad": 67,
+   "sources_ok": 159,
    "sources_total": 209
   }
  },
@@ -1384,7 +1384,7 @@
    "id": "a2fe00a17b5a",
    "title": "Postdoctoral Scientist — Machine Learning (MI/26/55)",
    "url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "context": "Postdoc Closes in 7 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
+   "context": "Postdoc Closes in 6 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1912,7 +1912,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "a78c656fadab",
@@ -2553,7 +2553,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "5de0cb0ccf26",
@@ -2663,7 +2663,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ad768cdee677",
@@ -3089,7 +3089,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 49 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 50 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3171,7 +3171,7 @@
    "id": "a329e65a2b67",
    "title": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development",
    "url": "https://www.academictransfer.com/en/jobs/366833/data-scientist-novel-data-ai-tools-to-accelerate-the-clinical-development-of-novel-therapies-for-rare-diseases/",
-   "context": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases. You will collaborate with researchers in the clinical domain to prioritize … Deadline 9 Jan ’27 Published today Nijmegen Radboud University Medical Center (Radboudumc)",
+   "context": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases. You will collaborate with researchers in the clinical domain to prioritize … Deadline 9 Jan ’27 Published yesterday Nijmegen Radboud University Medical Center (Radboudumc)",
    "source_id": "academictransfer",
    "source_name": "AcademicTransfer (Netherlands)",
    "published": null,
@@ -3187,6 +3187,33 @@
    "check_advt": false,
    "score": 50,
    "details": "For candidates For employers For members AcademicTransfer en Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Deadline 9 Jan ’27 Published today Vacancy ID 401549 Apply now 11 days remaining Save Research fields Medical sciences; Computer science Job types Research, development, innovation Education level University graduate Weekly hours 32—36 hours per week Salary indication €3724 … We aim to establish and communicate a basic framework that can be used by researchers for evaluating novel outcomes (including biomarkers) and building on ongoing research projects (Horizon Europe and other). … In parallel, biomarkers can be explored as surrogate outcome measures. … Together, these approaches will facilitate biomarker discovery, increase the sensitivity of therapeutic response assessment, and improve the interpretation of trial data. … Explore the use of laboratory, imaging and digital biomarkers as outcome measures for therapy evaluation.",
+   "details_checked": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "2f94b45812f5",
+   "title": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases",
+   "url": "https://euraxess.ec.europa.eu/jobs/490571",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-09",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 50,
+   "matched": [
+    "biomarker"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "29 Dec 2026 Job Information Organisation/Company Radboud University Medical Center (Radboudumc) Research Field Medical sciences » Medicine Computer science » Programming Computer science » Informatics Researcher Profile Recognised Researcher (R2) Application Deadline 9 Jan 2027 - 23:00 (UTC) Country Netherlands Type of Contract Temporary Job Status Not Applicable Hours Per Week 36.0 Is the job funded through the EU Research Framework Programme? N … We aim to establish and communicate a basic framework that can be used by researchers for evaluating novel outcomes (including biomarkers) and building on ongoing research projects (Horizon Europe and other). … In parallel, biomarkers can be explored as surrogate outcome measures. … Together, these approaches will facilitate biomarker discovery, increase the sensitivity of therapeutic response assessment, and improve the interpretation of trial data. … Explore the use of laboratory, imaging and digital biomarkers as outcome measures for therapy evaluation.",
    "details_checked": true,
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
@@ -3257,7 +3284,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 17 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 18 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3508,7 +3535,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b33ec153477c",
@@ -5110,6 +5137,35 @@
    "new": false
   },
   {
+   "id": "4bdda0e6d7fa",
+   "title": "Postdoctoral Researcher (f/m/d) on CNS T cell biology 1600/2026/12",
+   "url": "https://euraxess.ec.europa.eu/jobs/490574",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-25",
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 88,
+   "matched": [
+    "single-cell",
+    "spatial transcriptomics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 88,
+   "details": "29 Dec 2026 Job Information Organisation/Company Deutsches Zentrum für Neurodegenerative Erkrankungen Research Field Neurosciences Researcher Profile Recognised Researcher (R2) Established Researcher (R3) Application Deadline 25 Jan 2027 - 07:52 (UTC) Country Germany Type of Contract To be defined Job Status Other Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position withi … Profile the transcriptional, epigenetic and clonotypic states of T cells and other immune cell populations from CNS and peripheral tissues using single-cell (multi-)omics approaches. … Integrate your experimental data with spatial transcriptomics and with the single-cell multi-omic datasets of the group, which cover both mouse models and human patient cohorts. … PhD in immunology, neurobiology, molecular or cell biology, systems biology, or a similar topic Strong hands-on experience in cellular and molecular biology, ideally with a background in immunology Experience with multi-parameter flow cytometry and FACS, including the analysis of c",
+   "details_checked": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "57f9000f09e3",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/?LinkSource=PremiumListing",
@@ -5140,7 +5196,7 @@
    "id": "b15b5f5a7287",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/",
-   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 32 days ago",
+   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 33 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5194,7 +5250,7 @@
    "id": "da59781faa9f",
    "title": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS",
    "url": "https://www.nature.com/naturecareers/job/12866156/department-of-molecular-and-human-genetics-tenured-and-tenure-track-research-faculty-positions/?LinkSource=PremiumListing",
-   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 61 days ago",
+   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 62 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5747,6 +5803,35 @@
    "details_checked": true
   },
   {
+   "id": "42b937f17be0",
+   "title": "Postdoctoral Researcher in CNS Regeneration at Karolinska Institutet, Sweden",
+   "url": "https://researchersjob.com/postdoctoral-researcher-in-cns-regeneration-at-karolinska-institutet-sweden/",
+   "context": "Apply for a postdoctoral researcher position in CNS regeneration at Karolinska Institutet, Sweden. Deadline: 31 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2026-12-29",
+   "deadline": "2027-01-31",
+   "details": "Summary Karolinska Institutet, Sweden, invites applications for a postdoctoral researcher position in central nervous system regeneration, identified from a LinkedIn post by Dr Enric Llorens Bobadilla. The application deadline is 31 January 2027. This postdoctoral opportunity in neuroscience, stem cell biology and regenerative medicine will suit candidates with a PhD in neuroscience, developmental biology, molecular biology or a related field. Ab … Karolinska Institutet is one of the world’s leading medical universities, closely linked to Karolinska University Hospital in Stockholm, with outstanding core facilities in genomics, imaging and animal research. … Experience with neural stem cells, in vivo models, single-cell genomics, lineage tracing, confocal microscopy or bioinformatics will be advantages.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 59,
+   "matched": [
+    "bioinformatic",
+    "genomics",
+    "single-cell"
+   ],
+   "check_advt": false,
+   "score": 59,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "fb27d54ae9fc",
    "title": "InGA Postdoc position– Faculty of Medicine, Masaryk University",
    "url": "https://euraxess.ec.europa.eu/jobs/483199",
@@ -6025,7 +6110,7 @@
    "id": "55d285b1086f",
    "title": "Senior Bioinformatics Research Scientist",
    "url": "https://www.nature.com/naturecareers/job/12867509/senior-bioinformatics-research-scientist/",
-   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 22 days ago",
+   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 23 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6136,7 +6221,7 @@
    "id": "b7077d700592",
    "title": "Faculty positions in International Center for Aging and Cancer",
    "url": "https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/?LinkSource=PremiumListing",
-   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 21 days ago",
+   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 22 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6389,7 +6474,7 @@
    "id": "903aca38bea2",
    "title": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1",
    "url": "https://www.nature.com/naturecareers/job/12866917/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/",
-   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 40 days ago",
+   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 41 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6752,7 +6837,7 @@
    "id": "18a84d720397",
    "title": "Postdoctoral Research Position in Computational Biology",
    "url": "https://www.nature.com/naturecareers/job/12867660/postdoctoral-research-position-in-computational-biology-/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 18 days ago",
+   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 19 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6806,7 +6891,7 @@
    "id": "a599d5d87f05",
    "title": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix)",
    "url": "https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/?LinkSource=PremiumListing",
-   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 11 days ago",
+   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 12 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6835,7 +6920,7 @@
    "id": "6a55cee374d6",
    "title": "Postdoc Research Associate",
    "url": "https://www.nature.com/naturecareers/job/12867891/postdoc-research-associate-/?LinkSource=PremiumListing",
-   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 11 days ago",
+   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 12 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -6884,7 +6969,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "30298f233242",
@@ -6939,7 +7024,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "65d7a4779b63",
@@ -7079,7 +7164,7 @@
    "id": "1c76637fc9d9",
    "title": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University",
    "url": "https://www.nature.com/naturecareers/job/12856823/faculty-positions-in-center-of-bioelectronic-medicine-school-of-life-sciences-westlake-university/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 32 days ago",
+   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 33 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -7108,7 +7193,7 @@
    "id": "4b70b5548d34",
    "title": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine",
    "url": "https://www.nature.com/naturecareers/job/12856821/faculty-positions-aging-and-neurodegeneration-westlake-laboratory-of-life-sciences-and-biomedicine/?LinkSource=PremiumListing",
-   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 32 days ago",
+   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 33 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -7195,7 +7280,7 @@
    "id": "1b2bb4c3003f",
    "title": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents",
    "url": "https://www.nature.com/naturecareers/job/12860964/china-national-center-for-bioinformation-announces-global-recruitment-for-high-level-talents/?LinkSource=PremiumListing",
-   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents 5 days ago",
+   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents 6 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -7488,7 +7573,7 @@
    "id": "e6546611639d",
    "title": "Faculty Positions (Life Science and Technology)",
    "url": "https://www.nature.com/naturecareers/job/12864473/faculty-positions-life-science-and-technology-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 11 days ago",
+   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 12 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -7518,7 +7603,7 @@
    "id": "695c593f9ee3",
    "title": "Multiple Positions Open in the Stomatology Hospital, ZJUSS",
    "url": "https://www.nature.com/naturecareers/job/12865129/multiple-positions-open-in-the-stomatology-hospital-zjuss/?LinkSource=PremiumListing",
-   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 29 days ago",
+   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 30 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -8408,7 +8493,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "a09ff6d1307c",
@@ -8440,7 +8525,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "52303ff28cd3",
@@ -9205,7 +9290,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ece03c223513",
@@ -11119,7 +11204,7 @@
    "check_advt": false,
    "score": 53,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
    "new": false
@@ -13935,7 +14020,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   }
  ]
 }

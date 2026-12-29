@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T04:31+05:30",
+  "updated": "2026-12-29T15:31+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5362,
-   "open_matches": 500,
-   "urgent": 137,
-   "new_this_run": 11,
+   "total_indexed": 5380,
+   "open_matches": 503,
+   "urgent": 138,
+   "new_this_run": 3,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 24,
-   "postdoc_abroad": 242,
-   "permanent_abroad": 66,
-   "sources_ok": 162,
+   "postdoc_abroad": 244,
+   "permanent_abroad": 67,
+   "sources_ok": 159,
    "sources_total": 209
   }
  },
@@ -84,7 +84,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-29",
-   "ok": true
+   "ok": false,
+   "error": "ConnectionError"
   },
   {
    "id": "inspire-fac",
@@ -105,7 +106,8 @@
    "deadline": null,
    "status": "check",
    "checked": "2026-12-29",
-   "ok": true
+   "ok": false,
+   "error": "ConnectionError"
   },
   {
    "id": "india-alliance",

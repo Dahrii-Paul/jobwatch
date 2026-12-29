@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T04:31+05:30",
+  "updated": "2026-12-29T15:31+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5362,
-   "open_matches": 500,
-   "urgent": 137,
-   "new_this_run": 11,
+   "total_indexed": 5380,
+   "open_matches": 503,
+   "urgent": 138,
+   "new_this_run": 3,
    "saved": 0,
    "permanent_india": 82,
    "postdoc_india": 24,
-   "postdoc_abroad": 242,
-   "permanent_abroad": 66,
-   "sources_ok": 162,
+   "postdoc_abroad": 244,
+   "permanent_abroad": 67,
+   "sources_ok": 159,
    "sources_total": 209
   }
  },
@@ -1384,7 +1384,7 @@
    "id": "a2fe00a17b5a",
    "title": "Postdoctoral Scientist — Machine Learning (MI/26/55)",
    "url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "context": "Postdoc Closes in 7 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
+   "context": "Postdoc Closes in 6 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1912,7 +1912,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "a78c656fadab",
@@ -2553,7 +2553,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "5de0cb0ccf26",
@@ -2663,7 +2663,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ad768cdee677",
@@ -3089,7 +3089,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 49 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 50 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3171,7 +3171,7 @@
    "id": "a329e65a2b67",
    "title": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development",
    "url": "https://www.academictransfer.com/en/jobs/366833/data-scientist-novel-data-ai-tools-to-accelerate-the-clinical-development-of-novel-therapies-for-rare-diseases/",
-   "context": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases. You will collaborate with researchers in the clinical domain to prioritize … Deadline 9 Jan ’27 Published today Nijmegen Radboud University Medical Center (Radboudumc)",
+   "context": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Job description We’re looking for a motivated data scientist who is eager to develop novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases. You will collaborate with researchers in the clinical domain to prioritize … Deadline 9 Jan ’27 Published yesterday Nijmegen Radboud University Medical Center (Radboudumc)",
    "source_id": "academictransfer",
    "source_name": "AcademicTransfer (Netherlands)",
    "published": null,
@@ -3187,6 +3187,33 @@
    "check_advt": false,
    "score": 50,
    "details": "For candidates For employers For members AcademicTransfer en Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases Deadline 9 Jan ’27 Published today Vacancy ID 401549 Apply now 11 days remaining Save Research fields Medical sciences; Computer science Job types Research, development, innovation Education level University graduate Weekly hours 32—36 hours per week Salary indication €3724 … We aim to establish and communicate a basic framework that can be used by researchers for evaluating novel outcomes (including biomarkers) and building on ongoing research projects (Horizon Europe and other). … In parallel, biomarkers can be explored as surrogate outcome measures. … Together, these approaches will facilitate biomarker discovery, increase the sensitivity of therapeutic response assessment, and improve the interpretation of trial data. … Explore the use of laboratory, imaging and digital biomarkers as outcome measures for therapy evaluation.",
+   "details_checked": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "2f94b45812f5",
+   "title": "Data scientist | Novel data & AI tools to accelerate the clinical development of novel therapies for rare diseases",
+   "url": "https://euraxess.ec.europa.eu/jobs/490571",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-09",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 50,
+   "matched": [
+    "biomarker"
+   ],
+   "check_advt": false,
+   "score": 50,
+   "details": "29 Dec 2026 Job Information Organisation/Company Radboud University Medical Center (Radboudumc) Research Field Medical sciences » Medicine Computer science » Programming Computer science » Informatics Researcher Profile Recognised Researcher (R2) Application Deadline 9 Jan 2027 - 23:00 (UTC) Country Netherlands Type of Contract Temporary Job Status Not Applicable Hours Per Week 36.0 Is the job funded through the EU Research Framework Programme? N … We aim to establish and communicate a basic framework that can be used by researchers for evaluating novel outcomes (including biomarkers) and building on ongoing research projects (Horizon Europe and other). … In parallel, biomarkers can be explored as surrogate outcome measures. … Together, these approaches will facilitate biomarker discovery, increase the sensitivity of therapeutic response assessment, and improve the interpretation of trial data. … Explore the use of laboratory, imaging and digital biomarkers as outcome measures for therapy evaluation.",
    "details_checked": true,
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
@@ -3257,7 +3284,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 17 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 18 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3508,7 +3535,7 @@
    "last_seen": "2026-12-29",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "b33ec153477c",
