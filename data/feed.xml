@@ -2,7 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-30T09:54:15Z</updated>
+  <updated>2026-12-30T19:55:50Z</updated>
+  <entry>
+    <title>Computational Scientist — Integrative and Evolutionary Biology of Centrosomes</title>
+    <link href="https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes"/>
+    <id>urn:jobwatch:58678914eb86</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[permanent] Biochondrion Opportunity Explorer · Spain · Deadline 2027-01-05 · score 73</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Fellow in Generative Genomics at Wellcome Sanger Institute, UK</title>
+    <link href="https://researchersjob.com/postdoctoral-fellow-in-generative-genomics-at-wellcome-sanger-institute-uk/"/>
+    <id>urn:jobwatch:f839dca21136</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-24 · score 63</summary>
+  </entry>
   <entry>
     <title>Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)</title>
     <link href="https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf"/>
@@ -373,13 +387,6 @@
     <id>urn:jobwatch:7c1c31baf28c</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <summary>[permanent] Biotecnika (life-science job news) · India · Deadline: see advert · score 57</summary>
-  </entry>
-  <entry>
-    <title>IISER Thiruvananthapuram Postdoc &amp; JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/"/>
-    <id>urn:jobwatch:7dc079461858</id>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2026-12-30 · score 43</summary>
   </entry>
   <entry>
     <title>Freshers Molecular Biology Job at Thermo Fisher Scientific, Bangalore | Apply Online Here</title>
@@ -879,20 +886,6 @@
     <summary>[junior] Biotecnika (life-science job news) · India · Deadline: see advert · score 43</summary>
   </entry>
   <entry>
-    <title>Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·</title>
-    <link href="https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74"/>
-    <id>urn:jobwatch:822533f3996d</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[project] OpenPostdoc — bioinformatics · United States · Deadline 2026-12-30 · score 69</summary>
-  </entry>
-  <entry>
-    <title>01 Dec 2026 Adv. 27/2026:Project Research Scientist-II (Non-Medical) Applications are invited from suitable candidates (Indian Citizens) for one position of Project Research Scientist-II (Non-Medical) in the ICMR Small grant project.</title>
-    <link href="https://www.rgcb.res.in/adv-2026-27"/>
-    <id>urn:jobwatch:a811d4675c92</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[project] BRIC-RGCB Thiruvananthapuram · India · Deadline 2026-12-30 · score 48</summary>
-  </entry>
-  <entry>
     <title>Research Fellow - Immunology and Immunotherapy</title>
     <link href="https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy"/>
     <id>urn:jobwatch:be15544c98ea</id>
@@ -1050,6 +1043,13 @@
     <title>Dr. Krishna Khairnar Scientist &amp; Head, EE&amp;PM Division and Dr. Nidheesh P. V. Deliver Scientist-F CSIR-NEERI Deliver Lectures on Research Grant Writing at Gajra Raja Medical College , Gwalior</title>
     <link href="https://neeri.res.in/file_homes/9d02a0ab69b175e8365eb8b38c2510d0.pdf"/>
     <id>urn:jobwatch:d5d50527fe6b</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
+  </entry>
+  <entry>
+    <title>Dr. Ritesh Vijay, Scientist F and Chair, Wastewater Management and Er. Abhishek Bisarya, Scientist D from CSIR-NEERI, were invited by Wainganga College of Engineering and Management (WCEM) for an interaction on liquid waste management</title>
+    <link href="https://neeri.res.in/file_homes/4c2c937e9bccd06468eed7fcb2b0cf5e.pdf"/>
+    <id>urn:jobwatch:add49818f5bd</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
   </entry>
