@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-29T20:29:30Z</updated>
+  <updated>2026-12-30T09:54:15Z</updated>
   <entry>
     <title>Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)</title>
     <link href="https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf"/>
     <id>urn:jobwatch:fdae09e47508</id>
     <updated>2026-12-30T00:00:00Z</updated>
     <summary>[project] Biochondrion Opportunity Explorer · International · Deadline 2026-12-31 · score 93</summary>
+  </entry>
+  <entry>
+    <title>IIIT-Delhi Project Research Scientist-I (Non-Medical) | PG in Biotechnology, Molecular Biology or Life Sciences, Gut Microbiome Project, Rs 72,800, Apply by 31 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiit-delhi-project-research-scientist-i-2026/"/>
+    <id>urn:jobwatch:a67bf916c3fd</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 75</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral Scientist in Phage Biology at Helmholtz HZI, Germany</title>
+    <link href="https://researchersjob.com/postdoctoral-scientist-in-phage-biology-at-helmholtz-hzi-germany/"/>
+    <id>urn:jobwatch:ba9d8a9809da</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Germany · Deadline 2027-01-10 · score 67</summary>
+  </entry>
+  <entry>
+    <title>CSIR-CFTRI Mysuru Project Research Scientist-I, Cancer Muscle Health Project | PG in Biochemistry, Biotechnology or Life Sciences, Rs 56,000 + HRA, Apply by 11 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/csir-cftri-project-research-scientist-i-2027/"/>
+    <id>urn:jobwatch:ee65c275ddfc</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-11 · score 64</summary>
+  </entry>
+  <entry>
+    <title>Recruitment: Engagement to the position of Project Research Scientist-I under GAP000683 (Advertisement No. PAT 71/2026) – Advertisement (PDF, 318.97 KB)</title>
+    <link href="https://cftri.res.in/sites/default/files/recruitments/2026-12/GAP000683.pdf"/>
+    <id>urn:jobwatch:23ea2d7a1a5d</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] CSIR-CFTRI Mysuru · India · Deadline 2027-01-11 · score 52</summary>
+  </entry>
+  <entry>
+    <title>AIIMS Bilaspur VRDL Research Assistant &amp; Project Research Scientist-I | M.Sc Microbiology / Virology / Biotechnology, Apply by 11 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/aiims-bilaspur-vrdl-jobs-2027/"/>
+    <id>urn:jobwatch:991357672c40</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-11 · score 49</summary>
+  </entry>
+  <entry>
+    <title>THSTI Faridabad Walk-In 12 to 15 Jan | 8 Posts: Project Associate-I &amp; II, Research Associate-I &amp; II, Life Sciences / Biotechnology</title>
+    <link href="https://www.biotecnika.org/2026/12/thsti-faridabad-walk-in-2027-project-posts-2/"/>
+    <id>urn:jobwatch:13c8f0435b39</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-15 · score 87</summary>
   </entry>
   <entry>
     <title>Research Fellowship_AGROECOPONICS_BI_1</title>
@@ -32,11 +74,39 @@
     <summary>[permanent] Biochondrion Opportunity Explorer · United Kingdom · Deadline: see advert · score 59</summary>
   </entry>
   <entry>
+    <title>BRIC-THSTI Faridabad Walk-In 8 to 12 Jan | Project Research Scientist-I, Senior Technical Assistant &amp; Postdoctoral Associate, Life Sciences</title>
+    <link href="https://www.biotecnika.org/2026/12/thsti-faridabad-walk-in-2027-project-posts/"/>
+    <id>urn:jobwatch:1ce23d2b9241</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 54</summary>
+  </entry>
+  <entry>
+    <title>SLN Medical College Koraput VRDL Walk-In on 6 &amp; 7 Jan | Project Research Scientist-I &amp; Research Assistant, M.Sc Microbiology / Virology / Biotechnology</title>
+    <link href="https://www.biotecnika.org/2026/12/sln-medical-college-koraput-vrdl-jobs-2027/"/>
+    <id>urn:jobwatch:532687c462f3</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 53</summary>
+  </entry>
+  <entry>
+    <title>Proposal to add Biostatistics in the essential qualification for the post of Asstt.Professor of Statistics and Demography in the Dept. of Obstetrics &amp; Gynecology</title>
+    <link href="https://www.aiims.edu/index.php/en/notices/notices?id=25547"/>
+    <id>urn:jobwatch:c757d8b01cb6</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[permanent] AIIMS New Delhi · India · Deadline: see advert · score 50</summary>
+  </entry>
+  <entry>
     <title>Project Associate-I — ARID1A / chromatin in cancer (Adv 322)</title>
     <link href="https://www.nibmg.ac.in/uploads/9189ac3eb96dc7836955528b2a6c8e59.pdf"/>
     <id>urn:jobwatch:eef6626e7274</id>
     <updated>2026-12-30T00:00:00Z</updated>
     <summary>[project] Biochondrion Opportunity Explorer · International · Deadline: see advert · score 48</summary>
+  </entry>
+  <entry>
+    <title>BRIC-NIPGR New Delhi Project Associate-II Walk-In on 5 Jan | Master’s in Bioinformatics, Natural or Agricultural Sciences, 2 Years’ Research Experience</title>
+    <link href="https://www.biotecnika.org/2026/12/bric-nipgr-recruitment-project-associate-ii-2027/"/>
+    <id>urn:jobwatch:a4ef48a7b982</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline: see advert · score 40</summary>
   </entry>
   <entry>
     <title>Project Research Scientist-I at Regional Centre for Biotechnology (RCB), Faridabad, India</title>
@@ -982,75 +1052,5 @@
     <id>urn:jobwatch:d5d50527fe6b</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. Ritesh Vijay, Scientist F and Chair, Wastewater Management and Er. Abhishek Bisarya, Scientist D from CSIR-NEERI, were invited by Wainganga College of Engineering and Management (WCEM) for an interaction on liquid waste management</title>
-    <link href="https://neeri.res.in/file_homes/4c2c937e9bccd06468eed7fcb2b0cf5e.pdf"/>
-    <id>urn:jobwatch:add49818f5bd</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. Padma S. Rao, Chief Scientist and Chair, EIAAP Division, CSIR-NEERI, was the Chief Guest at the 80th Independence Day Celebration held at NEERI Modern School, Nagpur city</title>
-    <link href="https://neeri.res.in/file_homes/427b191f85a538cb73b016efe5ea3689.pdf"/>
-    <id>urn:jobwatch:97d13cbe0ed4</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. B. Padma S. Rao, Scientist G and Chair, Environmental Impact Assessment, Audit &amp; Planning (EIAAP) Division, CSIR-NEERI, participated as a panelist at the BRICS Transport Working Group Side Event organized by the Ministry of Road Transport and Highways</title>
-    <link href="https://neeri.res.in/file_homes/4643d9f04a5c9c09b5e97634c35c7c08.pdf"/>
-    <id>urn:jobwatch:0819ca2e6ff9</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>On the occasion of World Environment Day 2026, CSIR-NEERI released the book “Fungal Diversity in CSIR-NEERI Nagpur”, authored by Dr. Shalini Dhyani, Scientist E &amp; Head, Centre for Ecological Systems &amp; Resilience Design, with Ms. Saraniya Swaminathan as co</title>
-    <link href="https://neeri.res.in/file_homes/58dab35f129fa6cd66a17bf9c2734bdf.pdf"/>
-    <id>urn:jobwatch:c80a00b1cfb4</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Junior Research Fellow/Project Associate</title>
-    <link href="https://zoombio.org/jobs/junior-research-fellow-project-associate-university-of-hyderabad-hyderabad-rbambua"/>
-    <id>urn:jobwatch:6cf25b470025</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[junior] Zoombio — bioinformatics jobs India · India · Deadline 2026-12-30 · score 67</summary>
-  </entry>
-  <entry>
-    <title>Junior Research Fellow / Project Associate at University of Hyderabad | Bioinformatics, Biotechnology | Diabetes Data Project</title>
-    <link href="https://www.biotecnika.org/2026/12/university-hyderabad-jrf-project-associate-job-2026/"/>
-    <id>urn:jobwatch:06f0178a4a07</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[junior] Biotecnika (life-science job news) · India · Deadline 2026-12-30 · score 55</summary>
-  </entry>
-  <entry>
-    <title>Junior doctoral researcher_WiSe - Investigador Junior</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487686"/>
-    <id>urn:jobwatch:3df629454da5</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2026-12-30 · score 43</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral scholarship - regeneration competence in plant protoplasts</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487736"/>
-    <id>urn:jobwatch:146b1a457201</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-04 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Senior Postdoctoral Research Assistant in Bioinformatics</title>
-    <link href="https://www.jobs.ac.uk/job/DTZ130/senior-postdoctoral-research-assistant-in-bioinformatics"/>
-    <id>urn:jobwatch:c3e5b2d729fa</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-06 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoc position in quasi-solid electrolytes for lithium-ion batteries</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487742"/>
-    <id>urn:jobwatch:01902db389bc</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-08 · score 50</summary>
   </entry>
 </feed>
