@@ -6,38 +6,38 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2026-12-31 15:22
+## Live stats · updated 2027-01-01 01:47
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **519** |
-| 🏛️ Permanent posts — India | **83** |
+| 🎯 Open matches | **506** |
+| 🏛️ Permanent posts — India | **72** |
 | 🔬 Postdocs / fellowships — India | **23** |
-| ✈️ Postdocs / fellowships — abroad | **247** |
-| 🌍 Permanent / faculty — abroad | **72** |
-| ⏰ Closing within 14 days | **146** |
-| 🆕 New this run | **8** |
+| ✈️ Postdocs / fellowships — abroad | **243** |
+| 🌍 Permanent / faculty — abroad | **73** |
+| ⏰ Closing within 14 days | **142** |
+| 🆕 New this run | **5** |
 | 📡 Sources working | **161 / 209** |
 
 ### ⏳ Closing within 30 days
 
 | Left | Position | Type | Where | Deadline |
 |---|---|---|---|---|
-| 🔴 **0d** | [Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)](https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf) | project | International | 2026-12-31 |
-| 🔴 **0d** | [Research Fellow (CBDS/SXY) National University of Singapore · Singapore ·](https://www.openpostdoc.org/position/f6255658-0049-453c-b735-624e72b0b89b) | postdoc | Singapore | 2026-12-31 |
-| 🔴 **0d** | [Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure](https://www.timeshighereducation.com/unijobs/listing/418180/senior-researcher-staff-scientist-in-federated-genomic-data-infrastructure/?LinkSource=PremiumListing) | permanent | Czech Republic | 2026-12-31 |
-| 🔴 **0d** | [IIIT-Delhi Project Research Scientist-I (Non-Medical) / PG in Biotechnology, Molecular Bio](https://www.biotecnika.org/2026/12/iiit-delhi-project-research-scientist-i-2026/) | project | India | 2026-12-31 |
-| 🔴 **0d** | [NIBMG Kalyani Hiring Project Research Scientist / Single-Cell Cancer & Dengue Projects](https://www.biotecnika.org/2026/12/nibmg-kalyani-project-research-scientist-ii-job-2026/) | project | India | 2026-12-31 |
-| 🔴 **0d** | [Postdoctoral Associate Cornell University, School of Integrative Plant Science - Section o](https://www.openpostdoc.org/position/86c2a614-8c4d-4584-885b-c3e326097bdf) | postdoc | United States | 2026-12-31 |
-| 🔴 **0d** | [Postdoctoral Associate Broad Institute of MIT and Harvard, GaMBiT Initiative · United Stat](https://www.openpostdoc.org/position/a5acb1be-d77f-4a68-a0f5-3a7d1a4b2206) | postdoc | United States | 2026-12-31 |
-| 🔴 **0d** | [Institute of Advanced Virology Kerala Project Research Scientist-I / PhD Virology / Biotec](https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/) | project | India | 2026-12-31 |
-| 🔴 **0d** | [BRIC-CDFD Hyderabad Recruitment 2026 / Earn Rs 1.6 Lakh Per Month](https://www.biotecnika.org/2026/10/cdfd-recruitment-2026-scientist-iv-iii-hyderabad/) | permanent | India | 2026-12-31 |
-| 🔴 **0d** | [Earn Upto 2,45,410/Month as Research Scientist at BRIC-CDFD / Apply Online Here](https://www.biotecnika.org/2026/11/cdfd-scientist-recruitment-2026/) | permanent | India | 2026-12-31 |
-| 🔴 **0d** | [Post-doctoral Fellow in the Department of Obstetrics and Gynaecology, School of Clinical M](https://www.timeshighereducation.com/unijobs/listing/418188/post-doctoral-fellow-in-the-department-of-obstetrics-and-gynaecology-school-of-clinical-medicine/?LinkSource=PremiumListing) | postdoc | Hong Kong | 2026-12-31 |
-| 🔴 **0d** | [Applications are invited for Research Associate-I-01(One) against Advertisement No. NIBMG/](https://www.nibmg.ac.in/uploads/5c47aab1ed66b60ce5420d76ce692bb0.pdf) | postdoc | India | 2026-12-31 |
-| 🔴 **0d** | [Assistant, Associate & Full Professor — Biochemical Engineering, Biotechnology & Biologica](https://zoombio.org/jobs/assistant-associate-and-full-professor-biochemical-engineering-biotechnology-and-iitdbio) | permanent | India | 2026-12-31 |
-| 🔴 **0d** | [Assistant, Associate & Full Professor — Department of Biosciences & Bioengineering (BSBE) ](https://zoombio.org/jobs/assistant-associate-and-full-professor-department-of-biosciences-and-bioengineering-bsbe-iitbbsb) | permanent | India | 2026-12-31 |
-| 🔴 **0d** | [Rolling Faculty Positions — Department of Biological Sciences and Bioengineering (BSBE)](https://zoombio.org/jobs/rolling-faculty-positions-department-of-biological-sciences-and-bioengineering-bsbe-iit-iitkbsb) | permanent | India | 2026-12-31 |
+| 🔴 **0d** | [Assistant Researcher in Neurodegenerative Disease](https://euraxess.ec.europa.eu/jobs/488852) | permanent | Sweden | 2027-01-01 |
+| 🔴 **0d** | [COLCOM - Postdoctoral Researcher in Genomic Language Models for Bacterial Genomes](https://www.timeshighereducation.com/unijobs/listing/418222/colcom-postdoctoral-researcher-in-genomic-language-models-for-bacterial-genomes/?LinkSource=PremiumListing) | postdoc | International | 2027-01-01 |
+| 🔴 **0d** | [Postdoctoral Scholar: Translational Cancer Biomarkers and Molecular Assay Development Univ](https://www.openpostdoc.org/position/66e3ccb3-d9de-4550-987a-b61fb31e23a3) | postdoc | International | 2027-01-01 |
+| 🔴 **0d** | [Postdoctoral researcher in Rheumatology](https://euraxess.ec.europa.eu/jobs/478780) | postdoc | Sweden | 2027-01-01 |
+| 🔴 **0d** | [Postdoc: Digital Phenotyping for Plant Breeding Want to see how crops respond to drought, ](https://www.academictransfer.com/en/jobs/366172/postdoc-digital-phenotyping-for-plant-breeding/) | postdoc | Netherlands | 2027-01-01 |
+| 🔴 **0d** | [Postdoctoral researcher in Rheumatology (PA2026/3023)](https://lu.varbi.com/en/what:job/jobID:981309/type:job/where:4/apply:1) | postdoc | Sweden | 2027-01-01 |
+| 🔴 **1d** | [Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group](https://euraxess.ec.europa.eu/jobs/482855) | postdoc | Europe | 2027-01-02 |
+| 🔴 **1d** | [Postdoctoral position: study of a membrane transceptor (M/F)](https://euraxess.ec.europa.eu/jobs/487210) | postdoc | France | 2027-01-02 |
+| 🔴 **1d** | [Senior Bioinformatics Analyst](https://www.nature.com/naturecareers/job/12866342/senior-bioinformatics-analyst/) | other | International | 2027-01-02 |
+| 🔴 **2d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2027-01-03 |
+| 🔴 **2d** | [Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de ](https://www.openpostdoc.org/position/6b4167ec-d38a-421c-b7ef-8485daaa6cdb) | postdoc | International | 2027-01-03 |
+| 🔴 **2d** | [KGMU Lucknow Project Research Scientist-I / PG Biotechnology / Bioinformatics / Cancer Bio](https://www.biotecnika.org/2026/12/kgmu-project-research-scientist-job-2027/) | project | India | 2027-01-03 |
+| 🔴 **2d** | ['Data Scientist / Research Software Developer’ Are you passionate about data science and p](https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/) | permanent | Netherlands | 2027-01-03 |
+| 🔴 **2d** | [Research Fellow - Immunology and Immunotherapy](https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy) | postdoc | United Kingdom | 2027-01-03 |
+| 🔴 **2d** | ['Data Scientist / Research Software Developer’](https://euraxess.ec.europa.eu/jobs/485496) | permanent | Netherlands | 2027-01-03 |
 <!-- STATS:END -->
 
 ---

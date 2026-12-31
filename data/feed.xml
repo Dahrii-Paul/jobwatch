@@ -2,7 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-31T09:52:47Z</updated>
+  <updated>2026-12-31T20:17:22Z</updated>
+  <entry>
+    <title>PhD in Microbial Ecology and Evolution at Ghent University, Belgium</title>
+    <link href="https://researchersjob.com/phd-in-microbial-ecology-and-evolution-at-ghent-university-belgium/"/>
+    <id>urn:jobwatch:33a3a3498a0f</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[permanent] Researchersjob.com · Belgium · Deadline 2027-01-03 · score 73</summary>
+  </entry>
+  <entry>
+    <title>PhD in Data-Driven Cardiovascular Biology at Uppsala University, Sweden</title>
+    <link href="https://researchersjob.com/phd-in-data-driven-cardiovascular-biology-at-uppsala-university-sweden/"/>
+    <id>urn:jobwatch:1c7b6c4244d7</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[permanent] Researchersjob.com · Sweden · Deadline 2027-01-07 · score 52</summary>
+  </entry>
+  <entry>
+    <title>Convergence of Biotechnology, Microbiology &amp; Artificial Intelligence (CoBMAI 2027) | Register Now</title>
+    <link href="https://www.biotecnika.org/2026/12/cobmai-2027-biotechnology-microbiology-ai-conference/"/>
+    <id>urn:jobwatch:24a15e5fe23a</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[other] Biotecnika (life-science job news) · India · Deadline 2027-01-11 · score 50</summary>
+  </entry>
+  <entry>
+    <title>Two Post-doctoral Research Associate Positions in (1) Molecular Bacterial Pathogenesis and (2) Bacterial Pathogen Genomics &amp; AMR Imperial College London · United Kingdom ·</title>
+    <link href="https://www.openpostdoc.org/position/42841ec2-b9e6-4389-af48-b292ebf468b7"/>
+    <id>urn:jobwatch:208989cf24cc</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-13 · score 65</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in RNA Biology at Karolinska Institutet, Sweden</title>
+    <link href="https://researchersjob.com/postdoc-in-rna-biology-at-karolinska-institutet-sweden/"/>
+    <id>urn:jobwatch:f68a564135d7</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Sweden · Deadline 2027-01-19 · score 63</summary>
+  </entry>
   <entry>
     <title>Computational Scientist — Integrative and Evolutionary Biology of Centrosomes</title>
     <link href="https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes"/>
@@ -43,7 +78,7 @@
     <link href="https://euraxess.ec.europa.eu/jobs/490779"/>
     <id>urn:jobwatch:e61a07c54934</id>
     <updated>2026-12-31T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-19 · score 43</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-19 · score 43</summary>
   </entry>
   <entry>
     <title>Postdoctoral Fellow in Generative Genomics at Wellcome Sanger Institute, UK</title>
@@ -72,20 +107,6 @@
     <id>urn:jobwatch:3fd479b72717</id>
     <updated>2026-12-31T00:00:00Z</updated>
     <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-12-29 · score 77</summary>
-  </entry>
-  <entry>
-    <title>Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)</title>
-    <link href="https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf"/>
-    <id>urn:jobwatch:fdae09e47508</id>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary>[project] Biochondrion Opportunity Explorer · International · Deadline 2026-12-31 · score 93</summary>
-  </entry>
-  <entry>
-    <title>IIIT-Delhi Project Research Scientist-I (Non-Medical) | PG in Biotechnology, Molecular Biology or Life Sciences, Gut Microbiome Project, Rs 72,800, Apply by 31 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iiit-delhi-project-research-scientist-i-2026/"/>
-    <id>urn:jobwatch:a67bf916c3fd</id>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 75</summary>
   </entry>
   <entry>
     <title>Postdoctoral Scientist in Phage Biology at Helmholtz HZI, Germany</title>
@@ -128,6 +149,13 @@
     <id>urn:jobwatch:a1d4f5ea3937</id>
     <updated>2026-12-30T00:00:00Z</updated>
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-18 · score 43</summary>
+  </entry>
+  <entry>
+    <title>IIIT-Delhi Project Research Scientist-I (Non-Medical) | PG in Biotechnology, Molecular Biology or Life Sciences, Gut Microbiome Project, Rs 72,800, Apply by 31 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiit-delhi-project-research-scientist-i-2026/"/>
+    <id>urn:jobwatch:a67bf916c3fd</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-12-31 · score 75</summary>
   </entry>
   <entry>
     <title>Staff Scientist — Bioinformatics / Real-World Data (6128396004)</title>
@@ -375,13 +403,6 @@
     <summary>[other] Biochondrion Opportunity Explorer · United States · Deadline: see advert · score 53</summary>
   </entry>
   <entry>
-    <title>Institute of Advanced Virology Kerala Project Research Scientist-I | PhD Virology / Biotechnology / Microbiology, by 31 Dec</title>
-    <link href="https://www.biotecnika.org/2026/12/iav-kerala-project-research-scientist-i-job-2026/"/>
-    <id>urn:jobwatch:51e00dafac8a</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 68</summary>
-  </entry>
-  <entry>
     <title>KGMU Lucknow Project Research Scientist-I | PG Biotechnology / Bioinformatics / Cancer Biology, Rs 67,200, Apply by 3 Jan</title>
     <link href="https://www.biotecnika.org/2026/12/kgmu-project-research-scientist-job-2027/"/>
     <id>urn:jobwatch:1aabdc9abdc9</id>
@@ -485,6 +506,13 @@
     <id>urn:jobwatch:63db3f3ee6ab</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>[permanent] jobs.ac.uk (UK) · China · Deadline 2027-01-31 · score 69</summary>
+  </entry>
+  <entry>
+    <title>IISER Thiruvananthapuram Postdoc &amp; JRF in Plant Genome Editing | PhD Biochemistry or PG Biology, Apply by 30 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiser-thiruvananthapuram-jobs-postdoc-jrf-2026/"/>
+    <id>urn:jobwatch:7dc079461858</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2027-12-30 · score 43</summary>
   </entry>
   <entry>
     <title>Lead Bioinformatics &amp; Machine Learning Scientist (Epigenomics)</title>
@@ -648,13 +676,6 @@
     <summary>[postdoc] Karolinska Institutet · Sweden · Deadline: see advert · score 50</summary>
   </entry>
   <entry>
-    <title>Research Associate-I in Bioinformatics and EV Therapeutics at BRIC-ILS Bhubaneswar</title>
-    <link href="https://researchersjob.com/research-associate-i-ils-bhubaneswar/"/>
-    <id>urn:jobwatch:bab5fc579e8f</id>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>[postdoc] Researchersjob.com · India · Deadline 2026-12-31 · score 44</summary>
-  </entry>
-  <entry>
     <title>Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de São Paulo (FSP-USP) · Brazil ·</title>
     <link href="https://www.openpostdoc.org/position/6b4167ec-d38a-421c-b7ef-8485daaa6cdb"/>
     <id>urn:jobwatch:fb04598e6df1</id>
@@ -816,20 +837,6 @@
     <summary>[other] Karolinska Institutet · Sweden · Deadline: see advert · score 49</summary>
   </entry>
   <entry>
-    <title>NIBMG Kalyani Hiring Project Research Scientist | Single-Cell Cancer &amp; Dengue Projects</title>
-    <link href="https://www.biotecnika.org/2026/12/nibmg-kalyani-project-research-scientist-ii-job-2026/"/>
-    <id>urn:jobwatch:bc50900e4cb9</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 74</summary>
-  </entry>
-  <entry>
-    <title>NIBMG Kalyani Project Associate-I | Cancer Chromatin Biology, Life Science Graduates Apply</title>
-    <link href="https://www.biotecnika.org/2026/12/nibmg-kalyani-project-associate-i-job-2026/"/>
-    <id>urn:jobwatch:422856de7faa</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2026-12-31 · score 43</summary>
-  </entry>
-  <entry>
     <title>PhD Student in Molecular Biology at Umeå University, Sweden</title>
     <link href="https://researchersjob.com/phd-student-in-molecular-biology-2/"/>
     <id>urn:jobwatch:744b517f81ee</id>
@@ -891,6 +898,20 @@
     <id>urn:jobwatch:6a55cee374d6</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>[postdoc] Nature Careers · International · Deadline 2027-03-17 · score 58</summary>
+  </entry>
+  <entry>
+    <title>AIIMS Rishikesh Project Research Scientist-I Job | Life Sciences/Biotech PG with 3 Years or PhD, Rs 56,000 Apply by 19 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/aiims-rishikesh-project-research-scientist/"/>
+    <id>urn:jobwatch:c726ca2b4277</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-12-19 · score 58</summary>
+  </entry>
+  <entry>
+    <title>IISER Bhopal Project Research Scientist-I Job | M.Sc Biochemistry/Biotechnology, miRNA Oral Cancer Biosensor ICMR Project Apply by 23 Dec</title>
+    <link href="https://www.biotecnika.org/2026/12/iiser-bhopal-project-research-scientist-i-job-2026/"/>
+    <id>urn:jobwatch:e8a69922a06c</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-12-23 · score 64</summary>
   </entry>
   <entry>
     <title>Research engineer with focus on functional cell assays (PA2026/3704)</title>
@@ -1031,26 +1052,5 @@
     <id>urn:jobwatch:ceeb916edb5d</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 50</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral fellow potition in cardiovascular pathophysiology</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/488161"/>
-    <id>urn:jobwatch:962c9d6d1618</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-03-01 · score 84</summary>
-  </entry>
-  <entry>
-    <title>Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix)</title>
-    <link href="https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/?LinkSource=PremiumListing"/>
-    <id>urn:jobwatch:a599d5d87f05</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] Nature Careers · International · Deadline 2027-03-17 · score 87</summary>
-  </entry>
-  <entry>
-    <title>Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:991326/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:36bcdc2d8ed4</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 85</summary>
   </entry>
 </feed>
