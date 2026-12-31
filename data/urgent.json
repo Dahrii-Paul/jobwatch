@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T01:25+05:30",
+  "updated": "2026-12-31T15:22+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5454,
-   "open_matches": 511,
-   "urgent": 143,
-   "new_this_run": 2,
+   "total_indexed": 5502,
+   "open_matches": 519,
+   "urgent": 146,
+   "new_this_run": 8,
    "saved": 0,
    "permanent_india": 83,
    "postdoc_india": 23,
-   "postdoc_abroad": 245,
-   "permanent_abroad": 69,
-   "sources_ok": 163,
+   "postdoc_abroad": 247,
+   "permanent_abroad": 72,
+   "sources_ok": 161,
    "sources_total": 209
   }
  },
@@ -1223,7 +1223,7 @@
    "id": "a2fe00a17b5a",
    "title": "Postdoctoral Scientist — Machine Learning (MI/26/55)",
    "url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "context": "Postdoc Closes in 5 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
+   "context": "Postdoc Closes in 4 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1916,7 +1916,7 @@
    "id": "58678914eb86",
    "title": "Computational Scientist — Integrative and Evolutionary Biology of Centrosomes",
    "url": "https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes",
-   "context": "Researcher Closes in 6 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
+   "context": "Researcher Closes in 5 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1940,7 +1940,7 @@
    "last_seen": "2026-12-31",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "c70d4f8e4020",
@@ -2141,6 +2141,35 @@
    "new": false
   },
   {
+   "id": "38797e778f10",
+   "title": "SGPGIMS Lucknow Project Research Scientist-II (Nephrology) | PhD Biotechnology / Life Sciences, Rs 80,400 per Month, Apply by 5 Jan",
+   "url": "https://www.biotecnika.org/2026/12/sgpgims-lucknow-project-research-scientist-ii-recruitment-2027/",
+   "context": "Project Research Scientist-II (Nephrology) at SGPGIMS Lucknow SGPGIMS Lucknow recruitment is open in the Department of Nephrology for one Project Research Scientist-II (Non-Medical) position. Essential qualification: PhD in Biotechnology / Life Sciences. Salary: Rs 80,400 per month. Apply by 5 January 2027. SGPGIMS Lucknow Recruitment: Job Details Organization: Department of Nephrology, SGPGIMS, Lucknow Principal Investigator: […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-29",
+   "deadline": "2027-01-05",
+   "details": "Table of Contents Toggle Project Research Scientist-II (Nephrology) at SGPGIMS Lucknow SGPGIMS Lucknow Recruitment: Job Details Project Details Key Responsibilities SGPGIMS Lucknow Recruitment: Eligibility Criteria Documents Required How to Apply Project Research Scientist-II (Nephrology) at SGPGIMS Lucknow SGPGIMS Lucknow recruitment is open in the Department of Nephrology for one Project Research Scientist-II (Non-Medical) position. Essential q … Towards Prognostic Biomarkers and Targeted Therapeutic Strategies Funding Agency:",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 45,
+   "matched": [
+    "biomarker",
+    "biotechnology",
+    "life sciences"
+   ],
+   "check_advt": false,
+   "score": 45,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "744b517f81ee",
    "title": "PhD Student in Molecular Biology at Umeå University, Sweden",
    "url": "https://researchersjob.com/phd-student-in-molecular-biology-2/",
@@ -2275,6 +2304,36 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "93f19bccb6ff",
+   "title": "NIMHANS Neurovirology Project Technical Support-II | Microbiology / Virology Graduates with 2 Years Experience, ICMR Metagenomics Project",
+   "url": "https://www.biotecnika.org/2026/12/nimhans-project-technical-support-ii-job-2027/",
+   "context": "NIMHANS Project Technical Support-II | Microbiology / Virology Graduates | Neurovirology, Bengaluru The National Institute of Mental Health and Neuro Sciences (NIMHANS), Bengaluru, invites applications for one Project Technical Support-II post on contract in the ICMR-funded Neurovirology project. This NIMHANS Project Technical Support-II opening requires a three-year graduate degree in Microbiology / Virology with two […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-31",
+   "deadline": "2027-01-06",
+   "details": "Table of Contents Toggle NIMHANS Project Technical Support-II | Microbiology / Virology Graduates | Neurovirology, Bengaluru NIMHANS Project Technical Support-II Job Details Project Details Eligibility Criteria Desirable Skills Salary Tenure Documents Required How to Apply NIMHANS Project Technical Support-II | Microbiology / Virology Graduates | Neurovirology, Bengaluru The National Institute of Mental Health and Neuro Sciences (NIMHANS), Bengal … ICMR-funded project “Characterization of respiratory microbiomes and antimicrobial resistance patterns using metagenomic sequencing approach, and biomarker profiling in ventilator associated pneumonia” Reporting To: … Dr Ashwini M A, Assistant Professor of Neurovirology Project Details The NIMHANS Technical Support-II role is under the ICMR-funded project “Characterization of respiratory microbiomes and antimicrobial resistance patterns using metagenomic sequencing approach, and biomarker profiling in ventilator associated pneumonia” at NIMHANS, Bengaluru. … Desirable Skills Experience in a BSL-2 laboratory ELISA Real-time PCR NGS techniqu",
+   "details_checked": true,
+   "category": "junior",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 55,
+   "matched": [
+    "biomarker",
+    "metagenomic",
+    "microbiology",
+    "ngs"
+   ],
+   "check_advt": false,
+   "score": 55,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "match": true,
+   "new": true
   },
   {
    "id": "c3b3d97169d5",
@@ -2958,7 +3017,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 51 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 52 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3091,6 +3150,37 @@
    "new": false
   },
   {
+   "id": "3e985580c598",
+   "title": "IMS-BHU Varanasi MRU Project Research Scientist-II & I | PhD Biotechnology / Biochemistry / Genetics / Molecular Biology, Up to Rs 67,000 + HRA, Apply by 9 Jan",
+   "url": "https://www.biotecnika.org/2026/12/ims-bhu-research-scientist-jobs-2027/",
+   "context": "IMS-BHU Varanasi ICMR-DHR MRU Project Research Scientist-II & I | PhD Biotechnology / Biochemistry / Genetics / Molecular Biology The IMS BHU Research Scientist recruitment at ICMR-DHR Multidisciplinary Research Unit (MRU), Institute of Medical Sciences, Banaras Hindu University (IMS-BHU), Varanasi, has two Research Scientist positions: Scientist-II and Scientist-I. Qualifications: PhD in Biotechnology, Biochemistry, Genetics or […]",
+   "source_id": "biotecnika",
+   "source_name": "Biotecnika (life-science job news)",
+   "published": "2026-12-31",
+   "deadline": "2027-01-09",
+   "details": "Table of Contents Toggle IMS-BHU Varanasi ICMR-DHR MRU Project Research Scientist-II & I | PhD Biotechnology / Biochemistry / Genetics / Molecular Biology Job Details Key Responsibilities Post 1: Project Research Scientist-II (Scientist C) Post 2: Project Research Scientist-I (Scientist B, Non-Medical) Eligibility Criteria for BHU MRU Scientist Posts Project Research Scientist-II (Scientist C) Project Research Scientist-I (Scientist B, Non-Medica … 35 years, relaxable as per rules Required Skills Project Research Scientist-I (Scientist B, Non-Medical) Experience in molecular genetics, Sanger sequencing and NGS wet lab , with 2 years of R&D, is desirable Salary For the IMS BHU Research Scientist positions, Project Research Scientist-II (Scientist C):",
+   "details_checked": true,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 45,
+   "matched": [
+    "biochemistry",
+    "biotechnology",
+    "genetics",
+    "molecular biology",
+    "ngs"
+   ],
+   "check_advt": false,
+   "score": 45,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "f2f30b232588",
    "title": "Postdoctoral Fellow in Statistical Genomics and Multiomics at Wellcome Sanger Institute, UK",
    "url": "https://researchersjob.com/postdoctoral-fellow-in-statistical-genomics/",
@@ -3153,7 +3243,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 19 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 20 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,

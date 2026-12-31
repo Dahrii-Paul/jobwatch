@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-30T19:55:50Z</updated>
+  <updated>2026-12-31T09:52:47Z</updated>
   <entry>
     <title>Computational Scientist — Integrative and Evolutionary Biology of Centrosomes</title>
     <link href="https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes"/>
@@ -11,11 +11,67 @@
     <summary>[permanent] Biochondrion Opportunity Explorer · Spain · Deadline 2027-01-05 · score 73</summary>
   </entry>
   <entry>
+    <title>SGPGIMS Lucknow Project Research Scientist-II (Nephrology) | PhD Biotechnology / Life Sciences, Rs 80,400 per Month, Apply by 5 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/sgpgims-lucknow-project-research-scientist-ii-recruitment-2027/"/>
+    <id>urn:jobwatch:38797e778f10</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-05 · score 45</summary>
+  </entry>
+  <entry>
+    <title>NIMHANS Neurovirology Project Technical Support-II | Microbiology / Virology Graduates with 2 Years Experience, ICMR Metagenomics Project</title>
+    <link href="https://www.biotecnika.org/2026/12/nimhans-project-technical-support-ii-job-2027/"/>
+    <id>urn:jobwatch:93f19bccb6ff</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[junior] Biotecnika (life-science job news) · India · Deadline 2027-01-06 · score 55</summary>
+  </entry>
+  <entry>
+    <title>IMS-BHU Varanasi MRU Project Research Scientist-II &amp; I | PhD Biotechnology / Biochemistry / Genetics / Molecular Biology, Up to Rs 67,000 + HRA, Apply by 9 Jan</title>
+    <link href="https://www.biotecnika.org/2026/12/ims-bhu-research-scientist-jobs-2027/"/>
+    <id>urn:jobwatch:3e985580c598</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-09 · score 45</summary>
+  </entry>
+  <entry>
+    <title>Postdoc in Childhood Cancer Research at St. Anna CCRI, Vienna, Austria</title>
+    <link href="https://researchersjob.com/postdoc-in-childhood-cancer-research-at-st-anna-ccri-vienna-austria/"/>
+    <id>urn:jobwatch:bea93d7e5d24</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Austria · Deadline 2027-01-15 · score 52</summary>
+  </entry>
+  <entry>
+    <title>Postdoctoral studies in RNA Biology (scholarship)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490779"/>
+    <id>urn:jobwatch:e61a07c54934</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-19 · score 43</summary>
+  </entry>
+  <entry>
     <title>Postdoctoral Fellow in Generative Genomics at Wellcome Sanger Institute, UK</title>
     <link href="https://researchersjob.com/postdoctoral-fellow-in-generative-genomics-at-wellcome-sanger-institute-uk/"/>
     <id>urn:jobwatch:f839dca21136</id>
     <updated>2026-12-31T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · United Kingdom · Deadline 2027-01-24 · score 63</summary>
+  </entry>
+  <entry>
+    <title>[AY26-27] Faculty of Health Sciences - Precision Medicine and Health Tech</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490788"/>
+    <id>urn:jobwatch:ec271cfd1268</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-12-29 · score 100</summary>
+  </entry>
+  <entry>
+    <title>[AY26-27] Faculty of Health Sciences – Population Health</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490786"/>
+    <id>urn:jobwatch:37442b17a64c</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-12-29 · score 77</summary>
+  </entry>
+  <entry>
+    <title>[AY26-27] Faculty of Health Sciences - Regenerative Medicine</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490787"/>
+    <id>urn:jobwatch:3fd479b72717</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-12-29 · score 77</summary>
   </entry>
   <entry>
     <title>Project Research Scientist-II — oral SCC multiomics (Adv 321 Part A)</title>
@@ -996,61 +1052,5 @@
     <id>urn:jobwatch:36bcdc2d8ed4</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 85</summary>
-  </entry>
-  <entry>
-    <title>Assistant Researcher in Neurodegenerative Disease (PA2026/3691)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:1001512/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:596c4d4494a9</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] Lund University · Sweden · Deadline: see advert · score 67</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:1003176/type:job/where:4/apply:1"/>
-    <id>urn:jobwatch:c7d12b9297d2</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] Lund University · Sweden · Deadline: see advert · score 65</summary>
-  </entry>
-  <entry>
-    <title>CSIR-NEERI scientist Dr Meganathan selected for Indian Antarctic expedition</title>
-    <link href="https://neeri.res.in/file_homes/bf4397dd863b87cfcdf8d41ff3d7c2fa.pdf"/>
-    <id>urn:jobwatch:fafc71c34f6f</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. Debishree Khan, Scientist-D at CSIR–National Environmental Engineering Research Institute (CSIR-NEERI), Nagpur, was nominated by the Ministry of Environment, Forest and Climate Change (MoEFCC), Government of India, to represent India at the SACEP Regional </title>
-    <link href="https://neeri.res.in/file_homes/9d5abf9072c70835f000f09c526d83b1.pdf"/>
-    <id>urn:jobwatch:6fb428b5b814</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. A Ramesh Kumar, Scientist-F, CSIR-NEERI, Presents India’s National Implementation Plan and Legacy POPs Inventory Update at the India-Norway Dialogue</title>
-    <link href="https://neeri.res.in/file_homes/6833f975503011167e658c47449b44b2.pdf"/>
-    <id>urn:jobwatch:2d47ded52ec0</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>CSIR-NEERI Scientist Er. Jowin Joseph Highlights Waste Segregation And Resource Recovery At NIT Trichy</title>
-    <link href="https://neeri.res.in/file_homes/c4236fa2d81048f4e390e7373e2f1979.pdf"/>
-    <id>urn:jobwatch:e6f933e167e1</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. Krishna Khairnar Scientist &amp; Head, EE&amp;PM Division and Dr. Nidheesh P. V. Deliver Scientist-F CSIR-NEERI Deliver Lectures on Research Grant Writing at Gajra Raja Medical College , Gwalior</title>
-    <link href="https://neeri.res.in/file_homes/9d02a0ab69b175e8365eb8b38c2510d0.pdf"/>
-    <id>urn:jobwatch:d5d50527fe6b</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
-  </entry>
-  <entry>
-    <title>Dr. Ritesh Vijay, Scientist F and Chair, Wastewater Management and Er. Abhishek Bisarya, Scientist D from CSIR-NEERI, were invited by Wainganga College of Engineering and Management (WCEM) for an interaction on liquid waste management</title>
-    <link href="https://neeri.res.in/file_homes/4c2c937e9bccd06468eed7fcb2b0cf5e.pdf"/>
-    <id>urn:jobwatch:add49818f5bd</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] CSIR-NEERI Nagpur · India · Deadline: see advert · score 40</summary>
   </entry>
 </feed>
