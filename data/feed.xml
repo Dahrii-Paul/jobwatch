@@ -2,7 +2,49 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2027-01-01T10:15:09Z</updated>
+  <updated>2027-01-01T20:32:15Z</updated>
+  <entry>
+    <title>Application Form (Hindi) ( 688.77 KB) View</title>
+    <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801214_applicationform-hindiversion2.pdf"/>
+    <id>urn:jobwatch:2b88e6146897</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[permanent] ICMR employment opportunities (all institutes) · India · Deadline 2027-01-04 · score 40</summary>
+  </entry>
+  <entry>
+    <title>MG University Kottayam CoE-KISTI Project Associate | Master’s in Bioinformatics, Bacterial Genome &amp; Metagenomics Work, Apply by 5 Jan</title>
+    <link href="https://www.biotecnika.org/2027/01/mg-university-kottayam-bioinformatics-project-associate-2027/"/>
+    <id>urn:jobwatch:92a146371871</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[project] Biotecnika (life-science job news) · India · Deadline 2027-01-05 · score 85</summary>
+  </entry>
+  <entry>
+    <title>TIFR Hyderabad Postdoctoral Researcher in Metabolomics | PhD Life Sciences / Computational Biology, Apply by 31 Jan</title>
+    <link href="https://www.biotecnika.org/2027/01/tifr-hyderabad-postdoctoral-researcher-metabolomics-2027/"/>
+    <id>urn:jobwatch:29c9644586ea</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2027-01-31 · score 58</summary>
+  </entry>
+  <entry>
+    <title>Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees</title>
+    <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-629-apply online.pdf"/>
+    <id>urn:jobwatch:024ea1992cc9</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 44</summary>
+  </entry>
+  <entry>
+    <title>Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees</title>
+    <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-651-pay fees.pdf"/>
+    <id>urn:jobwatch:0f913d84fbbc</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 40</summary>
+  </entry>
+  <entry>
+    <title>( 264.71 KB )</title>
+    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist Advertisement 2027.pdf"/>
+    <id>urn:jobwatch:68906e9b34bb</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 40</summary>
+  </entry>
   <entry>
     <title>PhD in Microbial Ecology and Evolution at Ghent University, Belgium</title>
     <link href="https://researchersjob.com/phd-in-microbial-ecology-and-evolution-at-ghent-university-belgium/"/>
@@ -57,7 +99,7 @@
     <link href="https://euraxess.ec.europa.eu/jobs/490849"/>
     <id>urn:jobwatch:45252a813533</id>
     <updated>2027-01-01T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-19 · score 54</summary>
+    <summary>[postdoc] EURAXESS (EU-wide) · Netherlands · Deadline 2027-01-19 · score 54</summary>
   </entry>
   <entry>
     <title>Computational Scientist — Integrative and Evolutionary Biology of Centrosomes</title>
@@ -795,13 +837,6 @@
     <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 69</summary>
   </entry>
   <entry>
-    <title>Assistant Researcher in Neurodegenerative Disease</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/488852"/>
-    <id>urn:jobwatch:d4bb077ec96a</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Sweden · Deadline 2027-01-01 · score 92</summary>
-  </entry>
-  <entry>
     <title>Research Associate – BBSRC DrEAMTiME (865184)</title>
     <link href="https://www.jobs.ac.uk/job/DUA235/research-associate-bbsrc-dreamtime-865184"/>
     <id>urn:jobwatch:eea5d3b3fffc</id>
@@ -1017,40 +1052,5 @@
     <id>urn:jobwatch:086f4c61505f</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[other] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-11 · score 89</summary>
-  </entry>
-  <entry>
-    <title>Bioinformatician</title>
-    <link href="https://www.jobs.ac.uk/job/DTZ654/bioinformatician"/>
-    <id>urn:jobwatch:00ad894e7bd4</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 99</summary>
-  </entry>
-  <entry>
-    <title>Research Associate - Human NK Cell Development and Disease (Fixed Term)</title>
-    <link href="https://www.jobs.ac.uk/job/DTZ889/research-associate-human-nk-cell-development-and-disease-fixed-term"/>
-    <id>urn:jobwatch:89280e0e6834</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-13 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow in Microbial Evolution Stockholm University</title>
-    <link href="https://www.scilifelab.se/career/postdoctoral-fellow-in-microbial-evolution-3/"/>
-    <id>urn:jobwatch:cdb4fdb050b8</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] SciLifeLab Careers (Sweden) · Sweden · Deadline 2027-01-15 · score 65</summary>
-  </entry>
-  <entry>
-    <title>ADJUNCT in the group of research staff on a full-time basis in the Laboratory of Applied Biomedical Spectroscopy at the Faculty of Pharmacy of the Jagiellonian University Medical College</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/488152"/>
-    <id>urn:jobwatch:e60c7d00e671</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-01-18 · score 45</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Fellow in Cancer Genomics</title>
-    <link href="https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics"/>
-    <id>urn:jobwatch:470f993f9354</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-28 · score 69</summary>
   </entry>
 </feed>
