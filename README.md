@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2027-01-01 01:47
+## Live stats · updated 2027-01-01 15:45
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **506** |
-| 🏛️ Permanent posts — India | **72** |
+| 🎯 Open matches | **509** |
+| 🏛️ Permanent posts — India | **73** |
 | 🔬 Postdocs / fellowships — India | **23** |
-| ✈️ Postdocs / fellowships — abroad | **243** |
+| ✈️ Postdocs / fellowships — abroad | **245** |
 | 🌍 Permanent / faculty — abroad | **73** |
-| ⏰ Closing within 14 days | **142** |
-| 🆕 New this run | **5** |
-| 📡 Sources working | **161 / 209** |
+| ⏰ Closing within 14 days | **144** |
+| 🆕 New this run | **3** |
+| 📡 Sources working | **159 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -33,11 +33,11 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **1d** | [Postdoctoral position: study of a membrane transceptor (M/F)](https://euraxess.ec.europa.eu/jobs/487210) | postdoc | France | 2027-01-02 |
 | 🔴 **1d** | [Senior Bioinformatics Analyst](https://www.nature.com/naturecareers/job/12866342/senior-bioinformatics-analyst/) | other | International | 2027-01-02 |
 | 🔴 **2d** | [Postdoc - Stem Cell Disease Modeling and Precision Medicine - Innovative Genomics Institut](https://www.openpostdoc.org/position/954b2f2c-b870-474d-842e-e719387ec589) | postdoc | International | 2027-01-03 |
+| 🔴 **2d** | [PhD in Microbial Ecology and Evolution at Ghent University, Belgium](https://researchersjob.com/phd-in-microbial-ecology-and-evolution-at-ghent-university-belgium/) | permanent | Belgium | 2027-01-03 |
 | 🔴 **2d** | [Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de ](https://www.openpostdoc.org/position/6b4167ec-d38a-421c-b7ef-8485daaa6cdb) | postdoc | International | 2027-01-03 |
 | 🔴 **2d** | [KGMU Lucknow Project Research Scientist-I / PG Biotechnology / Bioinformatics / Cancer Bio](https://www.biotecnika.org/2026/12/kgmu-project-research-scientist-job-2027/) | project | India | 2027-01-03 |
 | 🔴 **2d** | ['Data Scientist / Research Software Developer’ Are you passionate about data science and p](https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/) | permanent | Netherlands | 2027-01-03 |
 | 🔴 **2d** | [Research Fellow - Immunology and Immunotherapy](https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy) | postdoc | United Kingdom | 2027-01-03 |
-| 🔴 **2d** | ['Data Scientist / Research Software Developer’](https://euraxess.ec.europa.eu/jobs/485496) | permanent | Netherlands | 2027-01-03 |
 <!-- STATS:END -->
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2026-12-31T20:17:22Z</updated>
+  <updated>2027-01-01T10:15:09Z</updated>
   <entry>
     <title>PhD in Microbial Ecology and Evolution at Ghent University, Belgium</title>
     <link href="https://researchersjob.com/phd-in-microbial-ecology-and-evolution-at-ghent-university-belgium/"/>
@@ -25,6 +25,13 @@
     <summary>[other] Biotecnika (life-science job news) · India · Deadline 2027-01-11 · score 50</summary>
   </entry>
   <entry>
+    <title>01 Jan, 2027 Online applications are invited for deployment through outsourcing agency, M/s. GA Digital Web Word Pvt Ltd, for the temporary position of Scientist ‘D’ (Medical or Non-Medical) [1 No.] for the Project Study “Regional Resource Hub at NIRRH for Hea</title>
+    <link href="https://nirwoh.icmr.gov.in/wp-content/uploads/2027/01/Final-Requisition-20-Dr-BJ.pdf"/>
+    <id>urn:jobwatch:a1a292bfb7e0</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[permanent] ICMR-NIRRCH Mumbai · India · Deadline 2027-01-12 · score 40</summary>
+  </entry>
+  <entry>
     <title>Two Post-doctoral Research Associate Positions in (1) Molecular Bacterial Pathogenesis and (2) Bacterial Pathogen Genomics &amp; AMR Imperial College London · United Kingdom ·</title>
     <link href="https://www.openpostdoc.org/position/42841ec2-b9e6-4389-af48-b292ebf468b7"/>
     <id>urn:jobwatch:208989cf24cc</id>
@@ -32,11 +39,25 @@
     <summary>[postdoc] OpenPostdoc — bioinformatics · United Kingdom · Deadline 2027-01-13 · score 65</summary>
   </entry>
   <entry>
+    <title>Postdoctoral Researcher in DNA Methylation and Multiomics at Sant Pau, Spain</title>
+    <link href="https://researchersjob.com/postdoc-epigenetics-and-multiomics-sant-pau-research-institute-spain/"/>
+    <id>urn:jobwatch:86b5e97a3cf1</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[postdoc] Researchersjob.com · Spain · Deadline 2027-01-15 · score 40</summary>
+  </entry>
+  <entry>
     <title>Postdoc in RNA Biology at Karolinska Institutet, Sweden</title>
     <link href="https://researchersjob.com/postdoc-in-rna-biology-at-karolinska-institutet-sweden/"/>
     <id>urn:jobwatch:f68a564135d7</id>
     <updated>2027-01-01T00:00:00Z</updated>
     <summary>[postdoc] Researchersjob.com · Sweden · Deadline 2027-01-19 · score 63</summary>
+  </entry>
+  <entry>
+    <title>Postdoc Regulatory Science for Advanced Therapies</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490849"/>
+    <id>urn:jobwatch:45252a813533</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-19 · score 54</summary>
   </entry>
   <entry>
     <title>Computational Scientist — Integrative and Evolutionary Biology of Centrosomes</title>
@@ -1031,26 +1052,5 @@
     <id>urn:jobwatch:470f993f9354</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary>[postdoc] jobs.ac.uk (UK) · United Kingdom · Deadline 2027-01-28 · score 69</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Fellow (f/m/d) Institute of Clinical Chemistry</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/488375"/>
-    <id>urn:jobwatch:978a5ad29164</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] EURAXESS (EU-wide) · Europe · Deadline 2027-01-31 · score 73</summary>
-  </entry>
-  <entry>
-    <title>Postdoctoral Research Associate_Functional Genomics The University of Sydney · Sydney ·</title>
-    <link href="https://www.openpostdoc.org/position/775c3dd9-d227-4ef0-af04-1445d97090df"/>
-    <id>urn:jobwatch:577f83647066</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[postdoc] OpenPostdoc — bioinformatics · International · Deadline 2027-01-31 · score 65</summary>
-  </entry>
-  <entry>
-    <title>Research Scientist: Organic Chemistry &amp; High-Throughput Dye Development | Deep Tech Spin-off</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/488352"/>
-    <id>urn:jobwatch:ceeb916edb5d</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>[permanent] EURAXESS (EU-wide) · Europe · Deadline 2027-02-01 · score 50</summary>
   </entry>
 </feed>

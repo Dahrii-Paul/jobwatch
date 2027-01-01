@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T01:47+05:30",
+  "updated": "2027-01-01T15:45+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5502,
-   "open_matches": 506,
-   "urgent": 142,
-   "new_this_run": 5,
+   "total_indexed": 5547,
+   "open_matches": 509,
+   "urgent": 144,
+   "new_this_run": 3,
    "saved": 0,
-   "permanent_india": 72,
+   "permanent_india": 73,
    "postdoc_india": 23,
-   "postdoc_abroad": 243,
+   "postdoc_abroad": 245,
    "permanent_abroad": 73,
-   "sources_ok": 161,
+   "sources_ok": 159,
    "sources_total": 209
   }
  },
@@ -322,7 +322,7 @@
    "last_seen": "2027-01-01",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "fb04598e6df1",
@@ -581,7 +581,7 @@
    "id": "a2fe00a17b5a",
    "title": "Postdoctoral Scientist — Machine Learning (MI/26/55)",
    "url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "context": "Postdoc Closes in 4 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
+   "context": "Postdoc Closes in 3 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -983,7 +983,7 @@
    "id": "53042426bebc",
    "title": "Advertisement (English) ( 537.80 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
-   "context": "Serial Number: 9 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 10 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1218,7 +1218,7 @@
    "id": "a2764d3547e7",
    "title": "Advertisement (Hindi) ( 940.01 KB) View",
    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
-   "context": "Serial Number: 9 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
+   "context": "Serial Number: 10 | Title: Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 | Institute Name: ICMR-CHAMP, Keylong | Status: Open | Category: Permanent Posts | Last/Interview Date: Jan. 4, 2027 | Document: Advertisement (English) ( 537.80 KB) View Download Advertisement (Hindi) ( 940.01 KB) View Download",
    "source_id": "icmr-emp",
    "source_name": "ICMR employment opportunities (all institutes)",
    "published": null,
@@ -1274,7 +1274,7 @@
    "id": "58678914eb86",
    "title": "Computational Scientist — Integrative and Evolutionary Biology of Centrosomes",
    "url": "https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes",
-   "context": "Researcher Closes in 5 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
+   "context": "Researcher Closes in 4 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -2088,7 +2088,7 @@
    "last_seen": "2027-01-01",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "d2b6205210cb",
@@ -2403,7 +2403,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 52 days ago",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 7 days left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -2430,7 +2430,7 @@
    "id": "24544471feab",
    "title": "Postdoctoral researcher • Molecular plant pathology",
    "url": "https://www.academictransfer.com/en/jobs/366087/postdoctoral-researcher-in-molecular-plant-pathology/",
-   "context": "Postdoc Deadline: 2027-01-08 Postdoctoral researcher • Molecular plant pathology University of Amsterdam Amsterdam, Netherlands · Plant immunity and molecular plant biology 2027-01-08 (time not stated) Eligibility highlights: PhD in molecular plant biology and relevant experimental skills. Discipline: Plant & agricultural science · Immunology Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation €3,706–5,760 gross/month based on full-time work Save View source ↗",
+   "context": "Postdoc Closes in 7 days Postdoctoral researcher • Molecular plant pathology University of Amsterdam Amsterdam, Netherlands · Plant immunity and molecular plant biology 2027-01-08 (time not stated) Eligibility highlights: PhD in molecular plant biology and relevant experimental skills. Discipline: Plant & agricultural science · Immunology Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation €3,706–5,760 gross/month based on full-time work Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -2629,7 +2629,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 20 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 21 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -3112,7 +3112,7 @@
    "last_seen": "2027-01-01",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "991357672c40",
@@ -3345,6 +3345,31 @@
    "new": false
   },
   {
+   "id": "a1a292bfb7e0",
+   "title": "01 Jan, 2027 Online applications are invited for deployment through outsourcing agency, M/s. GA Digital Web Word Pvt Ltd, for the temporary position of Scientist ‘D’ (Medical or Non-Medical) [1 No.] for the Project Study “Regional Resource Hub at NIRRH for Hea",
+   "url": "https://nirwoh.icmr.gov.in/wp-content/uploads/2027/01/Final-Requisition-20-Dr-BJ.pdf",
+   "context": "01 Jan, 2027 Online applications are invited for deployment through outsourcing agency, M/s. GA Digital Web Word Pvt Ltd, for the temporary position of Scientist ‘D’ (Medical or Non-Medical) [1 No.] for the Project Study “Regional Resource Hub at NIRRH for Health Technology Assessment in India” funded by the Department of Health Research (DHR); Last date of Application: 12th January 2027.",
+   "source_id": "nirrch",
+   "source_name": "ICMR-NIRRCH Mumbai",
+   "published": null,
+   "deadline": "2027-01-12",
+   "category": "permanent",
+   "contract": true,
+   "region": "india",
+   "country": "India",
+   "kw_score": 40,
+   "matched": [],
+   "check_advt": true,
+   "score": 40,
+   "details": "    \nOnline Applications through outsourcing agency, M/s. GA Digital Web Word Pvt. Ltd., are invited on or before                 \n12th January, 2027 for the following vacancies for the “Regional Resource Hub at NIRRH for Health Technology Assessment \nin India” funded by the Department of Health Research (DHR), to be filled on purely temporary basis.  All applications will \nbe screened and only shortlisted candidates will be invited for interview",
+   "details_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "status": "open",
+   "match": true,
+   "new": true
+  },
+  {
    "id": "92fbb522f9f8",
    "title": "Post-doctoral Fellow in the School of Biomedical Sciences",
    "url": "https://www.timeshighereducation.com/unijobs/listing/416605/post-doctoral-fellow-in-the-school-of-biomedical-sciences/?LinkSource=PremiumListing",
@@ -3479,7 +3504,7 @@
    "last_seen": "2027-01-01",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "ffd503157ec2",
@@ -3989,6 +4014,33 @@
    "status": "open",
    "match": true,
    "new": false
+  },
+  {
+   "id": "86b5e97a3cf1",
+   "title": "Postdoctoral Researcher in DNA Methylation and Multiomics at Sant Pau, Spain",
+   "url": "https://researchersjob.com/postdoc-epigenetics-and-multiomics-sant-pau-research-institute-spain/",
+   "context": "Postdoctoral Researcher in DNA Methylation and Multiomics at Sant Pau, Spain. Apply by 15 January 2027 through the official EURAXESS notification. Check eligibility, documents and steps.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-01",
+   "deadline": "2027-01-15",
+   "details": "Sant Pau Research Institute invites applications for a postdoctoral position in Epigenetics and Multiomics in Spain . This is an excellent opportunity for motivated STEM researchers who want an international career in DNA methylation, epigenetics and integrative multiomics. The official notification is on EURAXESS, the European Commission researcher careers portal. Read the complete advertisement carefully before applying. The last date is 15 Jan … Sant Pau Research Institute invites applications for a postdoctoral position in Epigenetics and Multiomics in Spain . … This is an excellent opportunity for motivated STEM researchers who want an international career in DNA methylation, epigenetics and integrative multiomics. … About the Opportunity The selected researcher will join Sant Pau Research Institute and contribute to Epigenetics and Multiomics, focusing on DNA methylation, epigenetics and integrative multiomics. … The researcher may join group meetings, seminars, training and partner collaborations.",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Spain",
+   "kw_score": 40,
+   "matched": [
+    "multiomics"
+   ],
+   "check_advt": false,
+   "score": 40,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "status": "open",
+   "match": true,
+   "new": true
   }
  ]
 }
