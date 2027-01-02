@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-02T02:02+05:30",
+  "updated": "2027-01-02T15:06+05:30",
   "repo": "Dahrii-Paul/jobwatch",
   "match_threshold": 40,
   "include_categories": [
@@ -10,16 +10,16 @@
    "project"
   ],
   "counts": {
-   "total_indexed": 5565,
-   "open_matches": 508,
+   "total_indexed": 5577,
+   "open_matches": 509,
    "urgent": 140,
-   "new_this_run": 6,
+   "new_this_run": 0,
    "saved": 0,
    "permanent_india": 77,
    "postdoc_india": 24,
    "postdoc_abroad": 239,
    "permanent_abroad": 72,
-   "sources_ok": 162,
+   "sources_ok": 163,
    "sources_total": 209
   }
  },
@@ -340,34 +340,6 @@
    "new": false
   },
   {
-   "id": "d9e2ce8cf1ab",
-   "title": "'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position.",
-   "url": "https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/",
-   "context": "'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position. Deadline 3 Jan ’27 Published 4 Dec ’26 Utrecht Utrecht University",
-   "source_id": "academictransfer",
-   "source_name": "AcademicTransfer (Netherlands)",
-   "published": null,
-   "deadline": "2027-01-03",
-   "category": "permanent",
-   "contract": false,
-   "region": "abroad",
-   "country": "Netherlands",
-   "kw_score": 64,
-   "matched": [
-    "bioinformatic",
-    "data science"
-   ],
-   "check_advt": false,
-   "score": 64,
-   "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) 'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position. Deadline 3 Jan ’27 Published today Vacancy ID 5873 Apply now 30 days remaining Save Research fields Biological sciences; Computer science Job types Postdoc; Marketing and communications; Resear … Degree or equivalent experience in data management, data engineering, bioinformatics, research software development or a related field. … Clinical Sciences At the Department of Clinical Sciences , you will work alongside approximately 150 veterinarians and a similar number of support staff.",
-   "details_checked": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2027-01-02",
-   "status": "open",
-   "match": true,
-   "new": false
-  },
-  {
    "id": "be15544c98ea",
    "title": "Research Fellow - Immunology and Immunotherapy",
    "url": "https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy",
@@ -636,7 +608,7 @@
    "id": "855b33635990",
    "title": "View source ↗",
    "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
-   "context": "Internship Closes in 2 days AI Research Scientist Intern — summer 2027 Biohub New York or Redwood City, United States · AI models and research tools for biology 2027-01-03 23:59 PST; review/interviews December–January Eligibility highlights: Current PhD student in AI/ML, computational biology or related quantitative field with research accomplishments. Hybrid: at least 60% onsite; at least 12 weeks. Application asks about US authorization and sponsorship; offer not stated. Discipline: AI & Life Sciences · Hybrid · Computational biology & AI Funding: paid internship Sponsorship: unknown Source ",
+   "context": "Internship Closes in 1 day AI Research Scientist Intern — summer 2027 Biohub New York or Redwood City, United States · AI models and research tools for biology 2027-01-03 23:59 PST; review/interviews December–January Eligibility highlights: Current PhD student in AI/ML, computational biology or related quantitative field with research accomplishments. Hybrid: at least 60% onsite; at least 12 weeks. Application asks about US authorization and sponsorship; offer not stated. Discipline: AI & Life Sciences · Hybrid · Computational biology & AI Funding: paid internship Sponsorship: unknown Source c",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -899,7 +871,7 @@
    "id": "a2fe00a17b5a",
    "title": "Postdoctoral Scientist — Machine Learning (MI/26/55)",
    "url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "context": "Postdoc Closes in 3 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
+   "context": "Postdoc Closes in 2 days Postdoctoral Scientist — Machine Learning (MI/26/55) Cancer Research UK Manchester Institute / University of Manchester Manchester, United Kingdom · Cancer Dynamics Lab / MANIFEST: multi-omics predictors of immunotherapy response and toxicity 2027-01-04 18:00 (Manchester; source does not label time zone) Eligibility highlights: Relevant quantitative PhD; ML on cancer genomics or immuno-oncology and single-cell/spatial omics experience advantageous; three referees. Prof. Samra Turajlić is the contact. Discipline: AI & Life Sciences · Computational biology & AI · Oncolog",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1580,13 +1552,13 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "4c2a10756eb6",
    "title": "View source ↗",
    "url": "https://www.wur.nl/en/vacancy/researcher-microbiome-bioinformatician",
-   "context": "Researcher Closes in 3 days Researcher — Microbiome Bioinformatician (4235) Wageningen University & Research Wageningen, Netherlands · Human gut microbiome, nutrition and multi-omics 2027-01-04 inclusive; internal preference before 2026-12-02; cutoff hour not stated (time not stated) Eligibility highlights: PhD and demonstrated microbiology, bioinformatics or genomics expertise; several years of project management. Food & Health group; contact Mark Bouwens. Remote not stated. Discipline: AI & Life Sciences · Computational biology & AI · Microbiology Funding: employment Sponsorship: unknown Sou",
+   "context": "Researcher Closes in 2 days Researcher — Microbiome Bioinformatician (4235) Wageningen University & Research Wageningen, Netherlands · Human gut microbiome, nutrition and multi-omics 2027-01-04 inclusive; internal preference before 2026-12-02; cutoff hour not stated (time not stated) Eligibility highlights: PhD and demonstrated microbiology, bioinformatics or genomics expertise; several years of project management. Food & Health group; contact Mark Bouwens. Remote not stated. Discipline: AI & Life Sciences · Computational biology & AI · Microbiology Funding: employment Sponsorship: unknown Sou",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -1769,7 +1741,7 @@
    "id": "c182e4ee70bb",
    "title": "Cell engineering for cultivated meat",
    "url": "https://www.academictransfer.com/en/jobs/366273/postdoc-cell-engineering-for-cultivated-meat/",
-   "context": "Postdoc Closes in 3 days Cell engineering for cultivated meat TU Delft Netherlands · Postdoctoral research 2027-01-04 (time not stated) Discipline: Cell biology · Biotechnology & drug development Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation See notice Save View source ↗",
+   "context": "Postdoc Closes in 2 days Cell engineering for cultivated meat TU Delft Netherlands · Postdoctoral research 2027-01-04 (time not stated) Discipline: Cell biology · Biotechnology & drug development Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation See notice Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -2641,13 +2613,13 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "58678914eb86",
    "title": "Computational Scientist — Integrative and Evolutionary Biology of Centrosomes",
    "url": "https://recruitment.crg.eu/content/jobs/position/computational-scientist-integrative-and-evolutionary-biology-centrosomes",
-   "context": "Researcher Closes in 4 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
+   "context": "Researcher Closes in 3 days Computational Scientist — Integrative and Evolutionary Biology of Centrosomes Centre for Genomic Regulation Barcelona, Spain · CENTROSTASIS ATRAE project; centrosome proteostasis and evolutionary comparative genomics 2027-01-05; time not stated Eligibility highlights: PhD in bioinformatics/computational biology/CS or related, or outstanding substantial research experience; comparative genomics, orthology, phylogenetics, Python/R, statistics and English. Three-year estimated project contract. Dr Mónica Bettencourt-Dias; institution confirms affiliation. Flexible work",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -5182,7 +5154,7 @@
    "id": "0c0b47cf757d",
    "title": "Faculty Positions in Systems Hub, HKUST (GZ)",
    "url": "https://www.nature.com/naturecareers/job/12866237/faculty-positions-in-systems-hub-hkust-gz-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 7 days left",
+   "context": "Faculty Positions in Systems Hub, HKUST (GZ) The university is situated in the heart of the Guangdong-Hong Kong-Macau Greater Bay Area, a highly active and vibrant region in the world. Salary is highly competitive of international standard and will be commensurate with qualifications and experience. The Hong Kong University of Science and Technology (Guangzhou) Tenure-track and tenured faculty positions at all ranks (Assistant Professor/Associate Professor/Professor) View details Faculty Positions in Systems Hub, HKUST (GZ) 6 days left",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -5209,7 +5181,7 @@
    "id": "24544471feab",
    "title": "Postdoctoral researcher • Molecular plant pathology",
    "url": "https://www.academictransfer.com/en/jobs/366087/postdoctoral-researcher-in-molecular-plant-pathology/",
-   "context": "Postdoc Closes in 7 days Postdoctoral researcher • Molecular plant pathology University of Amsterdam Amsterdam, Netherlands · Plant immunity and molecular plant biology 2027-01-08 (time not stated) Eligibility highlights: PhD in molecular plant biology and relevant experimental skills. Discipline: Plant & agricultural science · Immunology Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation €3,706–5,760 gross/month based on full-time work Save View source ↗",
+   "context": "Postdoc Closes in 6 days Postdoctoral researcher • Molecular plant pathology University of Amsterdam Amsterdam, Netherlands · Plant immunity and molecular plant biology 2027-01-08 (time not stated) Eligibility highlights: PhD in molecular plant biology and relevant experimental skills. Discipline: Plant & agricultural science · Immunology Funding: employment; pay not always stated Sponsorship: unknown Source checked 2026-12-30 Compensation €3,706–5,760 gross/month based on full-time work Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -6100,7 +6072,7 @@
    "id": "36975db04b89",
    "title": "ISTA PhD programme • 2027 intake",
    "url": "https://phd.ist.ac.at/phd-application-admission/",
-   "context": "PhD Closes in 7 days ISTA PhD programme • 2027 intake Institute of Science and Technology Austria Austria · Life sciences and interdisciplinary research 2027-01-08 15:00 CET (application); references due 12 Jan 2027 23:59 CET Eligibility highlights: Relevant bachelor's or master's degree; check current recruiting research groups. Discipline: Interdisciplinary life science Funding: funded employment Sponsorship: unknown Source checked 2026-12-30 Compensation See programme Save View source ↗",
+   "context": "PhD Closes in 6 days ISTA PhD programme • 2027 intake Institute of Science and Technology Austria Austria · Life sciences and interdisciplinary research 2027-01-08 15:00 CET (application); references due 12 Jan 2027 23:59 CET Eligibility highlights: Relevant bachelor's or master's degree; check current recruiting research groups. Discipline: Interdisciplinary life science Funding: funded employment Sponsorship: unknown Source checked 2026-12-30 Compensation See programme Save View source ↗",
    "source_id": "biochondrion",
    "source_name": "Biochondrion Opportunity Explorer",
    "published": null,
@@ -6342,7 +6314,7 @@
    "id": "51309011b756",
    "title": "Associate or Senior Editor, Nature Genetics",
    "url": "https://www.nature.com/naturecareers/job/12867671/associate-or-senior-editor-nature-genetics/?LinkSource=PremiumListing",
-   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 21 days ago",
+   "context": "Associate or Senior Editor, Nature Genetics Shanghai, Beijing, Milan, or Pune, Hybrid working model Competitive salary + excellent benefits package Springer Nature Ltd Job Title: Associate or Senior Editor, Nature Genetics Location: Shanghai, Beijing, Milan, or Pune, Hybrid working model Application Deadline: Ja... View details Associate or Senior Editor, Nature Genetics 22 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -8763,7 +8735,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ffd503157ec2",
@@ -9126,7 +9098,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "801ce2059ef1",
@@ -9289,6 +9261,34 @@
    "details_checked": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "822533f3996d",
+   "title": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·",
+   "url": "https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74",
+   "context": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · closes 2027-01-15",
+   "source_id": "openpostdoc",
+   "source_name": "OpenPostdoc — bioinformatics",
+   "published": null,
+   "deadline": "2027-01-15",
+   "category": "project",
+   "contract": false,
+   "region": "abroad",
+   "country": "United States",
+   "kw_score": 69,
+   "matched": [
+    "bioinformatic",
+    "genomics"
+   ],
+   "check_advt": false,
+   "score": 69,
+   "details": "← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position p … ← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. … Percent t … Full description on the original posting ↗ Research topics Genomics Distributed Systems Data Systems Bioinformatics Compiled from the institution's own careers or faculty pages.",
+   "details_checked": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
    "new": false
@@ -9994,6 +9994,35 @@
    "new": false
   },
   {
+   "id": "81543e7a85b9",
+   "title": "PhD in Neuroscience and Immunology on Parkinson’s Disease at University of Liège, Belgium 2027",
+   "url": "https://researchersjob.com/phd-in-neuroscience-and-immunology-on-parkinsons-disease-at-university-of-liege-belgium-2027/",
+   "context": "Apply for a PhD in neuroscience and immunology on Parkinson’s disease at the University of Liège, Belgium. Deadline 15 January 2027.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": "2027-01-15",
+   "details": "The GIGA Institute at the University of Liège in Belgium is inviting applications for a PhD position in neuroscience and immunology focused on Parkinson’s disease . This doctoral opportunity is part of the EU-funded DATAROC project and is suitable for candidates with a background in neuroscience, immunology, molecular biology, biomedical sciences, or a related STEM field. The application deadline is 15 January 2027 . About the Project Parkinson’s … Experience with cell culture, molecular biology, immunology assays, animal models, microscopy, transcriptomics, bioinformatics, or neurodegeneration research may be advantageous depending on the project work package.",
+   "details_checked": true,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Belgium",
+   "kw_score": 33,
+   "matched": [
+    "bioinformatic",
+    "immunology",
+    "transcriptomic"
+   ],
+   "check_advt": false,
+   "score": 33,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "1a451f40f11f",
    "title": "University of Hyderabad Project Associate 1B, Antidiabetic Research | M.Sc Life Sciences / Biochemistry, Rs 30,000, Apply by 15 Jan",
    "url": "https://www.biotecnika.org/2026/12/university-hyderabad-project-associate-1b-2027/",
@@ -10073,7 +10102,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "2b68fde57501",
@@ -10782,7 +10811,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "078b97538792",
@@ -10805,7 +10834,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "7a8208a15ab4",
@@ -11945,6 +11974,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "c8c6f18c4565",
+   "title": "Position at the University Jaume I for research support specialists staff. Main project researcher: Ferran Esteve Franch del Departamento de Química Inorgánica y Orgánica",
+   "url": "https://euraxess.ec.europa.eu/jobs/490860",
+   "context": "",
+   "source_id": "euraxess",
+   "source_name": "EURAXESS (EU-wide)",
+   "published": null,
+   "deadline": "2027-01-18",
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Europe",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "1 Jan 2027 Job Information Organisation/Company Universitat Jaume I Department Department of Inorganic and Organic Chemistry Research Field Chemistry » Other Researcher Profile Other Profession Positions Research Support Positions Application Deadline 18 Jan 2027 - 22:59 (UTC) Country Spain Type of Contract Permanent Job Status Full-time Hours Per Week 35 Offer Starting Date 1 Jan 2027 Is the job funded through the EU Research Framework Programme",
+   "details_checked": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "a59b4d9e8ac7",
@@ -13516,7 +13570,7 @@
    "id": "b15b5f5a7287",
    "title": "Faculty Position in Microbial Systems Bioinformatics",
    "url": "https://www.nature.com/naturecareers/job/12867232/faculty-position-in-microbial-systems-bioinformatics/",
-   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 36 days ago",
+   "context": "Faculty Position in Microbial Systems Bioinformatics Laval University, Quebec, Canada (CA) Annual salary (12 months) ranging from $102,030 to $183,063 Laval University Faculty Position in Microbial Systems Bioinformatics View details Faculty Position in Microbial Systems Bioinformatics 37 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -13820,7 +13874,7 @@
    "id": "da59781faa9f",
    "title": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS",
    "url": "https://www.nature.com/naturecareers/job/12866156/department-of-molecular-and-human-genetics-tenured-and-tenure-track-research-faculty-positions/?LinkSource=PremiumListing",
-   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 65 days ago",
+   "context": "DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS Houston, Texas (US) Commensurate with experience Baylor College of Medicine (BCM) DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS View details DEPARTMENT OF MOLECULAR AND HUMAN GENETICS TENURED AND TENURE-TRACK RESEARCH FACULTY POSITIONS 66 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -14169,6 +14223,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "9d2366d4d9ab",
+   "title": "Assistant Professor Jobs at Chandra Shekhar Azad University of Agriculture and Technology, Kanpur, India 2027",
+   "url": "https://researchersjob.com/assistant-professor-csauat-kanpur-agriculture-technology/",
+   "context": "CSAUAT Kanpur invites online applications for 8 Assistant Professor posts in Mathematics, English, Mechanical and Agricultural Engineering and Soil Science. Master’s 55% plus NET/SET/SLET or PhD. Apply by 28 January 2027 at csauk.ac.in.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": "2027-01-28",
+   "details": "Chandra Shekhar Azad University of Agriculture and Technology (CSAUAT), Kanpur, has invited online applications for eight Assistant Professor posts under Advertisement No. 18/2026 . The vacancies span science, engineering and agriculture-related subjects, making this a relevant faculty opening in India for PhD holders as well as candidates who have qualified NET, SET or SLET in the concerned subject. The posts are at the College of Agriculture an",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "887cba7e951f",
@@ -14681,7 +14760,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5c7f7e2a5bd0",
@@ -15130,7 +15209,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "fb27d54ae9fc",
@@ -15687,6 +15766,33 @@
    "new": false
   },
   {
+   "id": "91c385ff81e0",
+   "title": "23 PhD Positions at Faculty of Medicine, University of Bergen, Norway 2027",
+   "url": "https://researchersjob.com/23-phd-positions-at-faculty-of-medicine-university-of-bergen-norway-2027/",
+   "context": "Apply for 23 PhD positions at the Faculty of Medicine, University of Bergen, Norway. Check eligibility and the 31 January 2027 deadline.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": "2027-01-31",
+   "details": "The Faculty of Medicine at the University of Bergen in Norway has announced 23 PhD positions for candidates who want to pursue doctoral research in medicine, biomedical sciences, public health, and related STEM fields. This is a major opportunity for master’s graduates seeking structured doctoral training in a strong Scandinavian research environment. The application deadline is 31 January 2027 . About the Opportunity The University of Bergen is  … Project-specific skills such as laboratory methods, clinical research, statistics, bioinformatics, imaging, or epidemiology.",
+   "details_checked": true,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Norway",
+   "kw_score": 12,
+   "matched": [
+    "bioinformatic"
+   ],
+   "check_advt": false,
+   "score": 12,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
    "id": "50fbfaf6f9b0",
    "title": "Professor of Entrepreneurship and Design-Led Innovation",
    "url": "https://apply.interfolio.com/184177",
@@ -16055,7 +16161,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "9d388ce7d1c4",
@@ -16419,6 +16525,37 @@
    "new": false
   },
   {
+   "id": "68906e9b34bb",
+   "title": "( 264.71 KB )",
+   "url": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist Advertisement 2027.pdf",
+   "context": "S.No: 1 | Details: Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees | Last Date for Application Submission: 01 Feb 2027 05:30 PM | Download: ( 264.71 KB )",
+   "source_id": "nabi",
+   "source_name": "BRIC-NABI Mohali",
+   "published": null,
+   "deadline": "2027-02-01",
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 67,
+   "matched": [
+    "bioinformatic",
+    "computational biology",
+    "multi-omics",
+    "proteomics",
+    "systems biology"
+   ],
+   "check_advt": false,
+   "score": 67,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": true,
+   "new": false,
+   "details": " \n    राष्ट्रीय कृ षि-खाद्य एवं जैवषवनिर्ााण संस्थाि  \nNATIONAL AGRI-FOOD AND BIOMANUFACTURING INSTITUTE \n(Formerly National Agri-Food Biotechnology Institute & \nCenter of Innovative & Applied Bioprocessing) \n(Deptt. of Biotechnology, Ministry of Science & Technology, Govt. Of India) \nKnowledge City, Sector-81, Mohali \n \n \n \n \n \n \n \n \nBRIC-National Agri-Food and Biomanufacturing Institute (formerly National Agri-Food Biotechnology Institute & \nCe … Computational Biology, Artificial Intelligence and Data Sciences: … Computational and systems biology, bioinformatics, biological data \nintegration, artificial intelligence and machine learning, predictive \nmodelling, and digital twin technologies for agri-food and \nbiomanufacturing applications. … Advanced Analytical Sciences, Multi-Omics and Molecular Farming: … Advanced analytical technologies, metabolomics, proteomics, molecular \ncharacterisation, biomolecular discovery, and plant-based production of \nhigh-value biomolecules.",
+   "details_checked": true
+  },
+  {
    "id": "ceeb916edb5d",
    "title": "Research Scientist: Organic Chemistry & High-Throughput Dye Development | Deep Tech Spin-off",
    "url": "https://euraxess.ec.europa.eu/jobs/488352",
@@ -16468,7 +16605,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "0f913d84fbbc",
@@ -16493,30 +16630,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
-   "new": true
-  },
-  {
-   "id": "68906e9b34bb",
-   "title": "( 264.71 KB )",
-   "url": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist Advertisement 2027.pdf",
-   "context": "S.No: 1 | Details: Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees | Last Date for Application Submission: 01 Feb 2027 05:30 PM | Download: ( 264.71 KB )",
-   "source_id": "nabi",
-   "source_name": "BRIC-NABI Mohali",
-   "published": null,
-   "deadline": "2027-02-01",
-   "category": "permanent",
-   "contract": false,
-   "region": "india",
-   "country": "India",
-   "kw_score": 40,
-   "matched": [],
-   "check_advt": true,
-   "score": 40,
-   "first_seen": "2027-01-02",
-   "last_seen": "2027-01-02",
-   "status": "open",
-   "match": true,
-   "new": true
+   "new": false
   },
   {
    "id": "aa18d2b7fc5a",
@@ -17053,7 +17167,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0dd4552fd8b5",
@@ -17087,7 +17201,7 @@
    "id": "55d285b1086f",
    "title": "Senior Bioinformatics Research Scientist",
    "url": "https://www.nature.com/naturecareers/job/12867509/senior-bioinformatics-research-scientist/",
-   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 26 days ago",
+   "context": "Senior Bioinformatics Research Scientist Memphis, Tennessee $104,000 - $186,160 per year St Jude Children's Research Hospital The Senior Bioinformatics Research Scientist performs data analysis, data visualization, statistical analysis, experimental design, database develo... View details Senior Bioinformatics Research Scientist 27 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -17248,7 +17362,7 @@
    "id": "b7077d700592",
    "title": "Faculty positions in International Center for Aging and Cancer",
    "url": "https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/?LinkSource=PremiumListing",
-   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 25 days ago",
+   "context": "Faculty positions in International Center for Aging and Cancer Haikou, Hainan (CN) Internationally competitive salary package International Center for Aging and Cancer, ICAC Faculty positions in International Center for Aging and Cancer Hainan Medical University (Hainan Academy of Medical Sciences) View details Faculty positions in International Center for Aging and Cancer 26 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -17577,7 +17691,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "5b4944fbf5f5",
@@ -17930,7 +18044,7 @@
    "id": "903aca38bea2",
    "title": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1",
    "url": "https://www.nature.com/naturecareers/job/12866917/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/",
-   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 44 days ago",
+   "context": "Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 Bethesda, Maryland n National Institutes of Health/National Library of Medicine We are seeking a Virus Bioinformatics Lead with expertise in virology and bioinformatics tool development. View details Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1 45 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -18908,7 +19022,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "4f8223962c67",
@@ -19051,7 +19165,7 @@
    "id": "18a84d720397",
    "title": "Postdoctoral Research Position in Computational Biology",
    "url": "https://www.nature.com/naturecareers/job/12867660/postdoctoral-research-position-in-computational-biology-/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 22 days ago",
+   "context": "Postdoctoral Research Position in Computational Biology Dallas, Texas (US) Commensurate with experience The University of Texas Southwestern Medical Center (UT Southwestern Medical Center) Postdoctoral Research Position in Computational Biology View details Postdoctoral Research Position in Computational Biology 23 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -19182,7 +19296,7 @@
    "id": "a599d5d87f05",
    "title": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix)",
    "url": "https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/?LinkSource=PremiumListing",
-   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 15 days ago",
+   "context": "Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Phoenix, Arizona Competitive University of Arizona Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) Posting Number: req26296 Department: COM Phx Bio... View details Assistant, Associate or Full Professor, Biomedical Informatics (TT) (MD, PhD , MD/PhD) (Phoenix) 16 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -19211,7 +19325,7 @@
    "id": "6a55cee374d6",
    "title": "Postdoc Research Associate",
    "url": "https://www.nature.com/naturecareers/job/12867891/postdoc-research-associate-/?LinkSource=PremiumListing",
-   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 15 days ago",
+   "context": "Postdoc Research Associate Providence, Rhode Island (US) NIH guidelines Brown University Postdoc Position in Virology and Innate Immunology: Sanghyun Lee Lab at Brown University View details Postdoc Research Associate 16 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -19475,7 +19589,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "fdefe03036b7",
@@ -20002,7 +20116,7 @@
    "id": "1c76637fc9d9",
    "title": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University",
    "url": "https://www.nature.com/naturecareers/job/12856823/faculty-positions-in-center-of-bioelectronic-medicine-school-of-life-sciences-westlake-university/?LinkSource=PremiumListing",
-   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 36 days ago",
+   "context": "Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science SLS invites applications for multiple tenure-track/tenured faculty positions at all academic ranks. View details Faculty Positions in Center of Bioelectronic Medicine, School of Life Sciences, Westlake University 37 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -20031,7 +20145,7 @@
    "id": "4b70b5548d34",
    "title": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine",
    "url": "https://www.nature.com/naturecareers/job/12856821/faculty-positions-aging-and-neurodegeneration-westlake-laboratory-of-life-sciences-and-biomedicine/?LinkSource=PremiumListing",
-   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 36 days ago",
+   "context": "Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine Hangzhou, Zhejiang, China Internationally competitive salary and startup package Westlake University School of Life Science Applicants with expertise in aging and neurodegeneration and related areas are particularly encouraged to apply. View details Faculty Positions, Aging and Neurodegeneration, Westlake Laboratory of Life Sciences and Biomedicine 37 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -20268,7 +20382,7 @@
    "id": "1b2bb4c3003f",
    "title": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents",
    "url": "https://www.nature.com/naturecareers/job/12860964/china-national-center-for-bioinformation-announces-global-recruitment-for-high-level-talents/?LinkSource=PremiumListing",
-   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents 9 days ago",
+   "context": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents Beijing (CN) Case-by-case. Internationally competitive salary and benefits China National Center for Bioinformation Cluster hire of senior and junior scientists and postdocs in bioinformatics, genomics, AI, math, computer science, technology and related fields. View details China National Center for Bioinformation Announces Global Recruitment for High-Level Talents 10 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -20869,7 +20983,7 @@
    "id": "e6546611639d",
    "title": "Faculty Positions (Life Science and Technology)",
    "url": "https://www.nature.com/naturecareers/job/12864473/faculty-positions-life-science-and-technology-/?LinkSource=PremiumListing",
-   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 15 days ago",
+   "context": "Faculty Positions (Life Science and Technology) Shanghai (CN) Competitive salary ShanghaiTech University The School of Life Science and Technology (SLST) invites applications for numerous tenure-track and tenured positions. View details Faculty Positions (Life Science and Technology) 16 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -20951,7 +21065,7 @@
    "id": "695c593f9ee3",
    "title": "Multiple Positions Open in the Stomatology Hospital, ZJUSS",
    "url": "https://www.nature.com/naturecareers/job/12865129/multiple-positions-open-in-the-stomatology-hospital-zjuss/?LinkSource=PremiumListing",
-   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 33 days ago",
+   "context": "Multiple Positions Open in the Stomatology Hospital, ZJUSS Hangzhou, Zhejiang (CN) You can bid it! The Stomatology Hospital, Zhejiang University School of Medicine Leaders or Principal Investigators, Faculty and Postdoc positions are open all year View details Multiple Positions Open in the Stomatology Hospital, ZJUSS 34 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -21982,6 +22096,34 @@
    "check_advt": false,
    "score": 70,
    "first_seen": "2026-12-03",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": true,
+   "new": false
+  },
+  {
+   "id": "d9e2ce8cf1ab",
+   "title": "'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position.",
+   "url": "https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/",
+   "context": "'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position. Deadline tomorrow Published 4 Dec ’26 Utrecht Utrecht University",
+   "source_id": "academictransfer",
+   "source_name": "AcademicTransfer (Netherlands)",
+   "published": null,
+   "deadline": "2027-12-04",
+   "category": "permanent",
+   "contract": false,
+   "region": "abroad",
+   "country": "Netherlands",
+   "kw_score": 64,
+   "matched": [
+    "bioinformatic",
+    "data science"
+   ],
+   "check_advt": false,
+   "score": 64,
+   "details": "For candidates For employers For members AcademicTransfer en English (EN) Nederlands (NL) 'Data Scientist / Research Software Developer’ Are you passionate about data science and pushing the boundaries of animal-free research? Then apply for this position. Deadline 3 Jan ’27 Published today Vacancy ID 5873 Apply now 30 days remaining Save Research fields Biological sciences; Computer science Job types Postdoc; Marketing and communications; Resear … Degree or equivalent experience in data management, data engineering, bioinformatics, research software development or a related field. … Clinical Sciences At the Department of Clinical Sciences , you will work alongside approximately 150 veterinarians and a similar number of support staff.",
+   "details_checked": true,
+   "first_seen": "2026-12-05",
    "last_seen": "2027-01-02",
    "status": "open",
    "match": true,
@@ -32980,7 +33122,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "55f21383f842",
@@ -36231,6 +36373,31 @@
    "status": "open",
    "match": false,
    "new": false
+  },
+  {
+   "id": "7ab4c209c5b0",
+   "title": "Postdoctoral Research Openings at IISER Pune, India 2027",
+   "url": "https://researchersjob.com/postdoctoral-research-openings-at-iiser-pune-india-2027/",
+   "context": "Apply for postdoctoral research openings at IISER Pune, India, across biology, chemistry, physics, mathematics, and earth science.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": null,
+   "details": "The Indian Institute of Science Education and Research Pune (IISER Pune) regularly announces postdoctoral research openings in biological sciences, chemistry, physics, mathematics, earth and climate science, and interdisciplinary STEM areas. These opportunities are for PhD holders who want to pursue advanced research with leading faculty groups in India. Candidates should check the official openings page for current projects, deadlines, and appli … The Indian Institute of Science Education and Research Pune (IISER Pune) regularly announces postdoctoral research openings in biological sciences, chemistry, physics, mathematics, earth and climate science, and interdisciplinary STEM areas. … Candidates should check the official openings page for current projects, deadlines, and application instructions. … Openings may be project-specific and linked to individual faculty laboratories or centres. … Position Summary Institution IISER Pune Location Pune, Maharashtra, India Position Postdoctoral Researcher / Research Associate Fields Biology, Chemistry, Physics, Mathematics, Earth and Climate",
+   "details_checked": true,
+   "category": "postdoc",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 14,
+   "matched": [],
+   "check_advt": false,
+   "score": 14,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
   },
   {
    "id": "7c6f62a8dc3b",
@@ -40805,7 +40972,7 @@
    "check_advt": false,
    "score": 10,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false,
@@ -40832,7 +40999,7 @@
    "details": "Breadcrumb Postdoctoral Scholar or Staff Scientist Algebraic Combinatorics and Fundamental Physics Unit The position We invite applications for one Postdoctoral Scholar or Staff Scientist to join the Algebraic Combinatorics and Fundamental Physics Unit , led by Matteo Parisi , at OIST in Okinawa, Japan. The successful candidate will develop independent and collaborative research in a growing group working across mathematics and theoretical physic … You will join three postdoctoral researchers , alongside research interns and rotation students. … OIST is a dynamic new graduate university of science and technology in Okinawa Prefecture, Japan which offers a 5-year PhD program and brings together outstanding researchers from across the country and across disciplines to conduct cutting-edge scientific research.",
    "details_checked": true,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -48986,7 +49153,7 @@
    "details": "A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. … This may be due to a browser extension, network issues, or browser settings.",
    "details_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -50886,7 +51053,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "0b9e53ceaea9",
@@ -50906,6 +51073,81 @@
    "check_advt": false,
    "score": 10,
    "details": "आवेदन-पᮢ \nयुवा पेशेवर-I/ युवा पेशेवर-II/पराम[शक  \n᮰ेणी:  \n                   सामा᭠य     एससी      एसटी      ओबीसी    ईड᭣लयूएस \n1. आवेदक का नाम (सु᭭प᳥ अᭃरᲂ मᱶ):  \n2. ᳲलग :   पुᱧष         मिहला           ᮝांसजᱶडर \n3. वैवािहक ि᭭थित :     िववािहत           अिववािहत           तलाकशुदा/ िवधवा/ िवधुर \n4. िपता का नाम :  \n5. पित/प᳀ी का नाम :  \n6. ज᭠म ितिथ (ᳰदन/माह/वषᭅ) :  \n7. िव᭄ापन के  अनुसार आवेदन ᮧा᳙ करने कᳱ अंितम तारीख तक आयु :  \n8. पᮢाचार हेतु वतᭅमान",
+   "details_checked": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "63965ef96a23",
+   "title": "Rolling Faculty Recruitment at IISER Kolkata, India: Assistant Professor Positions 2027",
+   "url": "https://researchersjob.com/rolling-faculty-recruitment-at-iiser-kolkata-india-assistant-professor-positions-2027/",
+   "context": "Apply under rolling faculty recruitment at IISER Kolkata, India, for Assistant Professor positions in science. Check eligibility and application process.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": null,
+   "details": "The Indian Institute of Science Education and Research Kolkata (IISER Kolkata) invites applications under its rolling faculty recruitment for Assistant Professor and higher faculty positions in science and related STEM disciplines. This is an important opportunity for PhD holders with strong research records who want to build independent research groups and teach at a leading Indian research institute. About IISER Kolkata IISER Kolkata is a premi",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "a1c80240b9f5",
+   "title": "Postdoctoral studies in Translational Cardiology (scholarship)",
+   "url": "https://ki.varbi.com/en/what:job/jobID:1003599/type:job/where:4/apply:1",
+   "context": "Position: Postdoctoral studies in Translational Cardiology (scholarship) | Organisation: Department of Medicine, Solna | Last application date Sort descending: 2027-01-07",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "postdoc",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Postdoctoral studies in Translational Cardiology (scholarship) Login and apply Postdoctoral studies in (scholarship) Do you want to contribute to top quality medical research? Chronic inflammation is a critical residual risk for the health to CVD transition with limited possibilities to stop it without causing immunosuppression. To tackle this issue, the research group Translational Cardiology at the Department of Medicine Solna propose to identi",
+   "details_checked": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "2df453b0cf47",
+   "title": "Advertisement for Project Research Scientist II, Project Associate II and Project Technical Support III in DIAMOnDS-R Scheme, Department of…",
+   "url": "https://jipmer.edu.in/announcement/advertisement-project-research-scientist-ii-project-associate-ii-and-project-technical",
+   "context": "Jobs: Advertisement for Project Research Scientist II, Project Associate II and Project Technical Support III in DIAMOnDS-R Scheme, Department of Pathology,JIPMER.",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "project",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 10,
+   "matched": [],
+   "check_advt": false,
+   "score": 10,
+   "details": "Download (356.45 KB)  \nJAWAHARLAL INSTITUTE OF POST GRADUATE MEDICAL EDUCATION & RESEARCH (JIPMER) \nPUDUCHERRY-605006.Ph:0413-2272380,2272390 \nFORM 7 \nFOR ORGAN OR TISSUE PLEDGING  \n(To be filled by individual of age 18 year or above) \n[Refer rule 5(4)(a)] \nORGAN(S) AND TISSUE(S) DONOR FORM  \n(To be filled in triplicate)  \n \n                                                            JIPMER/OD/2018/ \nRegistration Number (To be allotted by Organ D … Please tick as applicable \n(Following organs can only be donated after brain stem death) \n          (Following tissues can also be donated after \nbrain stem death as well as cardiac death)  \n \nHeart  \nLungs \nKidneys \nLiver  \nPancreas  \n \nCorneas/Eye Balls \nSkin  \nBones \nHeart Valves  \nBlood Vessels  \n \nAny Other Organ (Pl.",
    "details_checked": true,
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02",
@@ -51215,7 +51457,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "c289e8ffa975",
@@ -68274,7 +68516,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -68297,7 +68539,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -68320,7 +68562,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -72804,7 +73046,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -74203,7 +74445,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -82667,7 +82909,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -84345,7 +84587,7 @@
    "check_advt": false,
    "score": 0,
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
    "new": false
@@ -84421,9 +84663,9 @@
   },
   {
    "id": "b29534de186a",
-   "title": "Advertisement for Recruitment to the Post of Project Technical Support-III under ICMR-DHR Project – Department of Obstetrics and Gynaecology, JIPMER,…",
+   "title": "Advertisement for Recruitment to the Post of Project Technical Support-III under ICMR-DHR Project – Department of…",
    "url": "https://jipmer.edu.in/announcement/advertisement-recruitment-post-project-technical-support-iii-under-icmr-dhr-project",
-   "context": "Announcement Jobs Advertisement for Recruitment to the Post of Project Technical Support-III under ICMR-DHR Project – Department of Obstetrics and Gynaecology, JIPMER,…",
+   "context": "",
    "source_id": "jipmer",
    "source_name": "JIPMER Puducherry",
    "published": null,
@@ -84511,7 +84753,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "ed21e5cfcadb",
@@ -84534,7 +84776,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "f83657cb6cfb",
@@ -84557,7 +84799,7 @@
    "last_seen": "2027-01-02",
    "status": "open",
    "match": false,
-   "new": true
+   "new": false
   },
   {
    "id": "97f32c8d2111",
@@ -84570,6 +84812,100 @@
    "deadline": null,
    "category": "other",
    "contract": true,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": false
+  },
+  {
+   "id": "a3d52385d11e",
+   "title": "Faculty Positions in Earth and Environmental Sciences at IISER Mohali, India 2027",
+   "url": "https://researchersjob.com/faculty-positions-in-earth-and-environmental-sciences-at-iiser-mohali-india-2027/",
+   "context": "Apply for faculty positions in Earth and Environmental Sciences at IISER Mohali, India. Check eligibility, research areas, and application process.",
+   "source_id": "researchersjob",
+   "source_name": "Researchersjob.com",
+   "published": "2027-01-02",
+   "deadline": null,
+   "details": "The Indian Institute of Science Education and Research Mohali (IISER Mohali) invites applications for faculty positions in Earth and Environmental Sciences . This opportunity is for PhD holders with strong research records in earth science, environmental science, climate science, geology, atmospheric science, or related STEM disciplines who want to build independent research groups and teach at a leading Indian institute. About IISER Mohali IISER",
+   "details_checked": true,
+   "category": "permanent",
+   "contract": false,
+   "region": "india",
+   "country": "India",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "cf0766e7942c",
+   "title": "Doktorandplats inom CD8-T-cellssvar",
+   "url": "https://kidoktorand.varbi.com/en/what:job/jobID:1000494/type:job/where:4/apply:1",
+   "context": "Position: Doktorandplats inom CD8-T-cellssvar | Organisation: Department of Medicine, Solna | Last application date Sort descending: 2027-01-07",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "phd",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "777816c4e628",
+   "title": "Research Specialist in Experimental Psychopharmacology",
+   "url": "https://ki.varbi.com/en/what:job/jobID:1002797/type:job/where:4/apply:1",
+   "context": "Position: Research Specialist in Experimental Psychopharmacology | Organisation: Department of Physiology and Pharmacology | Last application date Sort descending: 2027-01-07",
+   "source_id": "ki",
+   "source_name": "Karolinska Institutet",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
+   "region": "abroad",
+   "country": "Sweden",
+   "kw_score": 0,
+   "matched": [],
+   "check_advt": false,
+   "score": 0,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "status": "open",
+   "match": false,
+   "new": true
+  },
+  {
+   "id": "5a515d7e5564",
+   "title": "Final Recruitment Results for Various Project Posts under the HUMANE Study – Department of Preventive and Social Medicine, JIPMER, Puducherry",
+   "url": "https://jipmer.edu.in/announcement/final-recruitment-results-various-project-posts-under-humane-study-department",
+   "context": "Announcement Jobs Final Recruitment Results for Various Project Posts under the HUMANE Study – Department of Preventive and Social Medicine, JIPMER, Puducherry",
+   "source_id": "jipmer",
+   "source_name": "JIPMER Puducherry",
+   "published": null,
+   "deadline": null,
+   "category": "other",
+   "contract": false,
    "region": "india",
    "country": "India",
    "kw_score": 0,
@@ -94176,7 +94512,7 @@
    "id": "9351a5c171c6",
    "title": "Open PI Positions at Shenzhen Bay Laboratory",
    "url": "https://www.nature.com/naturecareers/job/12839812/open-pi-positions-at-shenzhen-bay-laboratory/?LinkSource=PremiumListing",
-   "context": "Open PI Positions at Shenzhen Bay Laboratory Shenzhen, Guangdong (CN) Competitive salary Shenzhen Bay Laboratory Faculty/Independent PI positions at Shenzhen Bay Laboratory View details Open PI Positions at Shenzhen Bay Laboratory 157 days ago",
+   "context": "Open PI Positions at Shenzhen Bay Laboratory Shenzhen, Guangdong (CN) Competitive salary Shenzhen Bay Laboratory Faculty/Independent PI positions at Shenzhen Bay Laboratory View details Open PI Positions at Shenzhen Bay Laboratory 158 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -94548,7 +94884,7 @@
    "id": "39685b3653ff",
    "title": "Postdoctoral Fellows Recruitment Announcement at Shenzhen Bay Laboratory",
    "url": "https://www.nature.com/naturecareers/job/12865128/postdoctoral-fellows-recruitment-announcement-at-shenzhen-bay-laboratory/?LinkSource=PremiumListing",
-   "context": "Postdoctoral Fellows Recruitment Announcement at Shenzhen Bay Laboratory Shenzhen, Guangdong (CN) Competitive salary Shenzhen Bay Laboratory Substantial Funding for Postdoctoral Research View details Postdoctoral Fellows Recruitment Announcement at Shenzhen Bay Laboratory 94 days ago",
+   "context": "Postdoctoral Fellows Recruitment Announcement at Shenzhen Bay Laboratory Shenzhen, Guangdong (CN) Competitive salary Shenzhen Bay Laboratory Substantial Funding for Postdoctoral Research View details Postdoctoral Fellows Recruitment Announcement at Shenzhen Bay Laboratory 95 days ago",
    "source_id": "naturecareers",
    "source_name": "Nature Careers",
    "published": null,
@@ -111873,34 +112209,6 @@
    "last_seen": "2027-01-02",
    "status": "closed",
    "match": false,
-   "new": false
-  },
-  {
-   "id": "822533f3996d",
-   "title": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley ·",
-   "url": "https://www.openpostdoc.org/position/9fe29d29-7c49-4822-987a-d538658d4c74",
-   "context": "Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · closes 2026-12-30",
-   "source_id": "openpostdoc",
-   "source_name": "OpenPostdoc — bioinformatics",
-   "published": null,
-   "deadline": "2026-12-30",
-   "category": "project",
-   "contract": false,
-   "region": "abroad",
-   "country": "United States",
-   "kw_score": 69,
-   "matched": [
-    "bioinformatic",
-    "genomics"
-   ],
-   "check_advt": false,
-   "score": 69,
-   "details": "← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. Accurate when collected; not submitted by the hiring group. View the original posting ↗ Share About this position p … ← Positions Assistant/Associate/Full Project Scientist – Protist Genome Annotation – Department of Plant and Microbial Biology University of California, Berkeley · Berkeley · 🇺🇸 United States Biology Bioinformatics Microbiology Deadline 2026-12-30 · 13 days left ↗ Aggregated listing Collected from the institution's own careers page. … Percent t … Full description on the original posting ↗ Research topics Genomics Distributed Systems Data Systems Bioinformatics Compiled from the institution's own careers or faculty pages.",
-   "details_checked": true,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
-   "status": "closed",
-   "match": true,
    "new": false
   },
   {

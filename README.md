@@ -6,18 +6,18 @@ It watches Indian recruitment portals (ICMR, DBT/BRIC, DST, CSIR, ICAR/ASRB, UPS
 Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, and opens a GitHub issue (which GitHub e-mails you) whenever new matches appear.
 
 <!-- STATS:START -->
-## Live stats · updated 2027-01-02 02:02
+## Live stats · updated 2027-01-02 15:06
 
 | Metric | Count |
 |---|---|
-| 🎯 Open matches | **508** |
+| 🎯 Open matches | **509** |
 | 🏛️ Permanent posts — India | **77** |
 | 🔬 Postdocs / fellowships — India | **24** |
 | ✈️ Postdocs / fellowships — abroad | **239** |
 | 🌍 Permanent / faculty — abroad | **72** |
 | ⏰ Closing within 14 days | **140** |
-| 🆕 New this run | **6** |
-| 📡 Sources working | **162 / 209** |
+| 🆕 New this run | **0** |
+| 📡 Sources working | **163 / 209** |
 
 ### ⏳ Closing within 30 days
 
@@ -30,7 +30,6 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **1d** | [PhD in Microbial Ecology and Evolution at Ghent University, Belgium](https://researchersjob.com/phd-in-microbial-ecology-and-evolution-at-ghent-university-belgium/) | permanent | Belgium | 2027-01-03 |
 | 🔴 **1d** | [Post-Doctoral Fellowship in Transfer Learning Faculdade de Saúde Pública, Universidade de ](https://www.openpostdoc.org/position/6b4167ec-d38a-421c-b7ef-8485daaa6cdb) | postdoc | International | 2027-01-03 |
 | 🔴 **1d** | [KGMU Lucknow Project Research Scientist-I / PG Biotechnology / Bioinformatics / Cancer Bio](https://www.biotecnika.org/2026/12/kgmu-project-research-scientist-job-2027/) | project | India | 2027-01-03 |
-| 🔴 **1d** | ['Data Scientist / Research Software Developer’ Are you passionate about data science and p](https://www.academictransfer.com/en/jobs/366154/data-scientist-research-software-developer/) | permanent | Netherlands | 2027-01-03 |
 | 🔴 **1d** | [Research Fellow - Immunology and Immunotherapy](https://www.jobs.ac.uk/job/DUA030/research-fellow-immunology-and-immunotherapy) | postdoc | United Kingdom | 2027-01-03 |
 | 🔴 **1d** | ['Data Scientist / Research Software Developer’](https://euraxess.ec.europa.eu/jobs/485496) | permanent | Netherlands | 2027-01-03 |
 | 🔴 **1d** | [Postdoc in Artificial Intelligence, Digital Methods and Social Science](https://euraxess.ec.europa.eu/jobs/483851) | postdoc | Europe | 2027-01-03 |
@@ -38,6 +37,7 @@ Runs free on GitHub Actions twice a day, publishes a dashboard on GitHub Pages, 
 | 🔴 **2d** | [Research Fellow in Computational Biology](https://www.timeshighereducation.com/unijobs/listing/418565/research-fellow-in-computational-biology/?LinkSource=PremiumListing) | postdoc | United Kingdom | 2027-01-04 |
 | 🔴 **2d** | [Postdoctoral scholarship - regeneration competence in plant protoplasts](https://euraxess.ec.europa.eu/jobs/487736) | postdoc | Europe | 2027-01-04 |
 | 🔴 **2d** | [Postdoctoral Scientist — Machine Learning (MI/26/55)](https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/) | postdoc | United Kingdom | 2027-01-04 |
+| 🔴 **2d** | [Computational Biology Research Software Engineer](https://www.jobs.ac.uk/job/DTW275/computational-biology-research-software-engineer) | permanent | United Kingdom | 2027-01-04 |
 <!-- STATS:END -->
 
 ---

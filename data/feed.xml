@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>JobWatch — Bioinformatics &amp; Computational Biology</title>
   <id>urn:jobwatch:feed</id>
-  <updated>2027-01-01T20:32:15Z</updated>
+  <updated>2027-01-02T09:36:29Z</updated>
   <entry>
     <title>Application Form (Hindi) ( 688.77 KB) View</title>
     <link href="https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801214_applicationform-hindiversion2.pdf"/>
@@ -25,6 +25,13 @@
     <summary>[postdoc] Biotecnika (life-science job news) · India · Deadline 2027-01-31 · score 58</summary>
   </entry>
   <entry>
+    <title>( 264.71 KB )</title>
+    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist Advertisement 2027.pdf"/>
+    <id>urn:jobwatch:68906e9b34bb</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 67</summary>
+  </entry>
+  <entry>
     <title>Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees</title>
     <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-629-apply online.pdf"/>
     <id>urn:jobwatch:024ea1992cc9</id>
@@ -35,13 +42,6 @@
     <title>Recruitment of Scientist - Direct Recruitment Basis Apply Online Pay Fees</title>
     <link href="https://nabi.res.in/backend/web/img/jobs/addendum/jobs-651-pay fees.pdf"/>
     <id>urn:jobwatch:0f913d84fbbc</id>
-    <updated>2027-01-02T00:00:00Z</updated>
-    <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 40</summary>
-  </entry>
-  <entry>
-    <title>( 264.71 KB )</title>
-    <link href="https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist Advertisement 2027.pdf"/>
-    <id>urn:jobwatch:68906e9b34bb</id>
     <updated>2027-01-02T00:00:00Z</updated>
     <summary>[permanent] BRIC-NABI Mohali · India · Deadline 2027-02-01 · score 40</summary>
   </entry>
